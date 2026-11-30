@@ -1,0 +1,1209 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OKKO-Service\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-26 09:40+0100\n"
+"PO-Revision-Date: 2026-11-26 09:40+0100\n"
+"Language-Team: lt_LT\n"
+"Language: lt_LT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Domain: okko\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.6\n"
+
+#: footer.php:23 footer.php:26 front-page.php:13 front-page.php:20 templates/page-booking.php:19 templates/page-booking.php:26
+msgid "Get directions"
+msgstr "Gauti maršrutą"
+
+#: footer.php:40
+#, php-format
+msgid "Call OKKO-Service: %s"
+msgstr "Skambinti OKKO-Service: %s"
+
+#: footer.php:42
+msgid "24/7, 7 days a week"
+msgstr "24/7, 7 dienas per savaitę"
+
+#: footer.php:68 templates/page-about.php:15
+msgid "Mon–Fri 08:00–18:00"
+msgstr "Pr–Pn 08:00–18:00"
+
+#: footer.php:70
+msgid "Emergency assistance — 24/7, 7 days a week."
+msgstr "Pagalba kelyje — 24/7, 7 dienas per savaitę."
+
+#: footer.php:83
+msgid "Exit 8 A8 (Saarbrücken–Luxembourg), 14 km from A64"
+msgstr "A8 išvažiavimas Nr. 8 (Saarbriukenas–Liuksemburgas), 14 km nuo A64"
+
+#: footer.php:102
+#, php-format
+msgid "Map: OKKO-Service, %s"
+msgstr "Žemėlapis: OKKO-Service, %s"
+
+#: footer.php:106
+#, php-format
+msgid "%s to OKKO-Service in Google Maps"
+msgstr "%s iki OKKO-Service „Google Maps“"
+
+#: footer.php:116 footer.php:117 front-page.php:306 header.php:77 header.php:78 templates/page-services.php:27
+msgid "Services"
+msgstr "Paslaugos"
+
+#: footer.php:139 footer.php:139 footer.php:189 footer.php:190 front-page.php:131
+msgid "All services"
+msgstr "Visos paslaugos"
+
+#: footer.php:159 footer.php:159
+msgid "Truck electronics repair"
+msgstr "Sunkvežimių elektronikos remontas"
+
+#: footer.php:163 footer.php:163 front-page.php:358
+msgid "Computer diagnostics"
+msgstr "Kompiuterinė diagnostika"
+
+#: footer.php:166 footer.php:166 front-page.php:371
+msgid "Engine repair"
+msgstr "Variklio remontas"
+
+#: footer.php:169 footer.php:169 front-page.php:384 templates/page-roadside.php:265 templates/page-roadside.php:336
+msgid "Brake repair"
+msgstr "Stabdžių remontas"
+
+#: footer.php:173 footer.php:173
+msgid "Suspension diagnostics and repair"
+msgstr "Važiuoklės diagnostika ir remontas"
+
+#: footer.php:177 footer.php:177
+msgid "Gearboxes, clutches and transmissions"
+msgstr "Pavarų dėžės, sankabos ir transmisija"
+
+#: footer.php:181 footer.php:181 front-page.php:423 header.php:93 header.php:93 templates/page-roadside.php:263 templates/page-roadside.php:309 templates/page-services.php:130 templates/page-services.php:131
+msgid "Pneumatics"
+msgstr "Pneumatika"
+
+#: footer.php:185 footer.php:185 header.php:97 header.php:97 templates/page-services.php:137 templates/page-services.php:138
+msgid "Hydraulics"
+msgstr "Hidraulika"
+
+#: footer.php:201 footer.php:202
+msgid "Company"
+msgstr "Įmonė"
+
+#: footer.php:217 footer.php:217 front-page.php:504
+msgid "About us"
+msgstr "Apie mus"
+
+#: footer.php:220 footer.php:220
+msgid "For transport companies"
+msgstr "Transporto įmonėms"
+
+#: footer.php:223 footer.php:223
+msgid "Driver amenities"
+msgstr "Patogumai vairuotojams"
+
+#: footer.php:227 footer.php:227
+msgid "Branches and contacts"
+msgstr "Filialai ir kontaktai"
+
+#: footer.php:231 footer.php:231
+msgid "24/7 roadside assistance"
+msgstr "Pagalba kelyje 24/7"
+
+#: footer.php:237
+msgid "Region"
+msgstr "Regionas"
+
+#: footer.php:260 footer.php:306
+msgid "Language"
+msgstr "Kalba"
+
+#: footer.php:311
+msgid "Flag of Germany"
+msgstr "Vokietijos vėliava"
+
+#: footer.php:319
+msgid "Flag of the United States"
+msgstr "Jungtinių Valstijų vėliava"
+
+#: footer.php:327
+msgid "Flag of Lithuania"
+msgstr "Lietuvos vėliava"
+
+#: footer.php:335
+#, php-format
+msgid "© %s OKKO-Service · Perl, Saarland"
+msgstr "© %s OKKO-Service · Perlas, Saro kraštas"
+
+#: footer.php:343 footer.php:343
+msgid "Privacy policy"
+msgstr "Privatumo politika"
+
+#: footer.php:346 footer.php:346
+msgid "Cookie"
+msgstr "Slapukai"
+
+#: front-page.php:33 templates/page-booking.php:39
+msgid "Map of Europe with OKKO-Service branches"
+msgstr "Europos žemėlapis su OKKO-Service filialais"
+
+#: front-page.php:42 front-page.php:84 templates/page-booking.php:48 templates/page-booking.php:90
+msgid "Close"
+msgstr "Uždaryti"
+
+#: front-page.php:68 front-page.php:110 front-page.php:134 front-page.php:166 header.php:47 template-parts/sections/service-breakdown.php:31 template-parts/sections/service-hero.php:27 template-parts/sections/service-sidebar.php:18 templates/page-about.php:36 templates/page-about.php:105 templates/page-booking.php:74 templates/page-booking.php:116 templates/page-booking.php:141 templates/page-booking.php:158 templates/page-contacts.php:53 templates/page-fleet.php:32 templates/page-roadside.php:33 templates/page-roadside.php:242 templates/page-services.php:33 templates/page-services.php:295 templates/page-waiting.php:139
+#, php-format
+msgid "Call %s"
+msgstr "Skambinti %s"
+
+#: front-page.php:79 front-page.php:121 templates/page-booking.php:85 templates/page-booking.php:127
+#, php-format
+msgid "%s to OKKO-Service Perl (opens in a new tab)"
+msgstr "%s iki OKKO-Service Perl (atsidaro naujame skirtuke)"
+
+#: front-page.php:126
+msgid ""
+"Advanced\n"
+"truck\n"
+"electronics"
+msgstr ""
+"Pažangi\n"
+"sunkvežimių\n"
+"elektronika"
+
+#: front-page.php:129
+msgid "Europe’s #1 for truck electronics repair. We handle repairs of any complexity and provide 24/7 roadside service."
+msgstr "Nr. 1 Europoje sunkvežimių elektronikos remonto srityje. Atliekame bet kokio sudėtingumo remontą ir teikiame pagalbą kelyje 24/7."
+
+#: front-page.php:145 template-parts/sections/service-breakdown.php:4 templates/page-roadside.php:27 templates/page-services.php:270
+msgid "Broken down on the road?"
+msgstr "Sugedote kelyje?"
+
+#: front-page.php:152
+msgid "We’ll repair it on the spot"
+msgstr "Suremontuosime vietoje"
+
+#: front-page.php:155
+msgid "We provide roadside assistance across Europe: Luxembourg, France, Switzerland, Belgium, the Netherlands, Spain, and Italy."
+msgstr "Teikiame pagalbą kelyje visoje Europoje: Liuksemburge, Prancūzijoje, Šveicarijoje, Belgijoje, Nyderlanduose, Ispanijoje ir Italijoje."
+
+#: front-page.php:158 template-parts/sections/service-breakdown.php:7 templates/page-services.php:283
+msgid "How it works"
+msgstr "Kaip tai veikia"
+
+#: front-page.php:176 template-parts/sections/service-breakdown.php:8 templates/page-services.php:305
+msgid "What should you tell us over the phone?"
+msgstr "Ką pasakyti mums telefonu?"
+
+#: front-page.php:196 template-parts/sections/service-breakdown.php:10 templates/page-services.php:325
+msgid "Vehicle make, model, and license plate number"
+msgstr "Transporto priemonės markė, modelis ir valstybinis numeris"
+
+#: front-page.php:204
+msgid "Your location — motorway, direction, kilometer marker"
+msgstr "Jūsų vieta — greitkelis, kryptis, kilometras"
+
+#: front-page.php:212
+msgid "Which warning lights or error messages are showing on the dashboard"
+msgstr "Kokios įspėjamosios lemputės ar klaidų pranešimai rodomi prietaisų skydelyje"
+
+#: front-page.php:220
+msgid "What exactly happened and when the problem started"
+msgstr "Kas tiksliai nutiko ir kada prasidėjo problema"
+
+#: front-page.php:230
+msgid "Three reasons customers come to us"
+msgstr "Trys priežastys, kodėl klientai renkasi mus"
+
+#: front-page.php:256
+msgid "Specialization"
+msgstr "Specializacija"
+
+#: front-page.php:258
+msgid "Truck electronics"
+msgstr "Sunkvežimių elektronika"
+
+#: front-page.php:260
+msgid "Control units, CPC, EBS, Mercedes-Benz Actros keys, wiring, and chip tuning. We repair components where others recommend replacing the entire unit."
+msgstr "Valdymo blokai, CPC, EBS, „Mercedes-Benz Actros“ raktai, laidai ir lustų derinimas. Remontuojame komponentus ten, kur kiti siūlo keisti visą bloką."
+
+#: front-page.php:270
+msgid "Complex repairs"
+msgstr "Sudėtingas remontas"
+
+#: front-page.php:272
+msgid "We handle complex cases"
+msgstr "Imamės sudėtingų atvejų"
+
+#: front-page.php:274
+msgid "Repairs of any level of complexity — including jobs that other workshops have turned down."
+msgstr "Bet kokio sudėtingumo remontas — net ir darbai, kurių atsisakė kiti servisai."
+
+#: front-page.php:284
+msgid "Roadside assistance"
+msgstr "Pagalba kelyje"
+
+#: front-page.php:286
+msgid "Roadside repairs 24/7"
+msgstr "Remontas kelyje 24/7"
+
+#: front-page.php:288
+msgid "Not just towing. We come with the necessary equipment and repair the vehicle on-site, 24 hours a day, 7 days a week."
+msgstr "Ne tik evakuacija. Atvykstame su reikiama įranga ir suremontuojame transporto priemonę vietoje — visą parą, 7 dienas per savaitę."
+
+#: front-page.php:299
+msgid "Truck, trailer, car transporter"
+msgstr "Sunkvežimis, priekaba, autovežis"
+
+#: front-page.php:317 front-page.php:353 front-page.php:366 front-page.php:379 front-page.php:392 front-page.php:405 front-page.php:418 front-page.php:431 front-page.php:785 templates/page-roadside.php:262 templates/page-roadside.php:263 templates/page-roadside.php:264 templates/page-roadside.php:265 templates/page-roadside.php:272 templates/page-roadside.php:304 templates/page-roadside.php:317 templates/page-roadside.php:331 templates/page-roadside.php:344
+msgid "Learn more"
+msgstr "Sužinoti daugiau"
+
+#: front-page.php:325
+#, php-format
+msgid "%1$s: %2$s"
+msgstr "%1$s: %2$s"
+
+#: front-page.php:333 front-page.php:435 front-page.php:439
+msgid "View all 19 services"
+msgstr "Peržiūrėti visas 19 paslaugų"
+
+#: front-page.php:345 templates/page-roadside.php:262 templates/page-roadside.php:296
+msgid "Electronics repair and programming"
+msgstr "Elektronikos remontas ir programavimas"
+
+#: front-page.php:346 templates/page-roadside.php:262 templates/page-roadside.php:297
+msgid "Control units, CPC, EBS, Actros keys, wiring, chip tuning"
+msgstr "Valdymo blokai, CPC, EBS, „Actros“ raktai, laidai, lustų derinimas"
+
+#: front-page.php:349 templates/page-roadside.php:300
+msgid "Learn more: Electronics repair and programming"
+msgstr "Sužinoti daugiau: elektronikos remontas ir programavimas"
+
+#: front-page.php:359
+msgid "Fault code reading and troubleshooting of control units"
+msgstr "Klaidų kodų nuskaitymas ir valdymo blokų gedimų paieška"
+
+#: front-page.php:362
+msgid "Learn more: Computer diagnostics"
+msgstr "Sužinoti daugiau: kompiuterinė diagnostika"
+
+#: front-page.php:372
+msgid "Maintenance, oil and filter changes, injectors, camshaft, cylinder head"
+msgstr "Techninė priežiūra, alyvos ir filtrų keitimas, purkštukai, skirstomasis velenas, cilindrų galvutė"
+
+#: front-page.php:375
+msgid "Learn more: Engine repair"
+msgstr "Sužinoti daugiau: variklio remontas"
+
+#: front-page.php:385
+msgid "Brake systems for trucks and trailers"
+msgstr "Sunkvežimių ir priekabų stabdžių sistemos"
+
+#: front-page.php:388 templates/page-roadside.php:340
+msgid "Learn more: Brake repair"
+msgstr "Sužinoti daugiau: stabdžių remontas"
+
+#: front-page.php:397
+msgid "Chassis diagnostics and repair"
+msgstr "Važiuoklės diagnostika ir remontas"
+
+#: front-page.php:398
+msgid "Suspension, axles, steering"
+msgstr "Pakaba, ašys, vairo sistema"
+
+#: front-page.php:401
+msgid "Learn more: Chassis diagnostics and repair"
+msgstr "Sužinoti daugiau: važiuoklės diagnostika ir remontas"
+
+#: front-page.php:410
+msgid "Gearbox, clutch and transmission"
+msgstr "Pavarų dėžė, sankaba ir transmisija"
+
+#: front-page.php:411
+msgid "Gearbox, clutch, driveshaft, gearbox oil"
+msgstr "Pavarų dėžė, sankaba, kardaninis velenas, transmisinė alyva"
+
+#: front-page.php:414
+msgid "Learn more: Gearbox, clutch and transmission"
+msgstr "Sužinoti daugiau: pavarų dėžė, sankaba ir transmisija"
+
+#: front-page.php:424
+msgid "Truck and trailer air systems"
+msgstr "Sunkvežimių ir priekabų oro sistemos"
+
+#: front-page.php:427 templates/page-roadside.php:313
+msgid "Learn more: Pneumatics"
+msgstr "Sužinoti daugiau: pneumatika"
+
+#: front-page.php:448 front-page.php:449
+msgid "Mechanic repairing a truck at OKKO-Service"
+msgstr "Mechanikas remontuoja sunkvežimį OKKO-Service servise"
+
+#: front-page.php:462
+msgid "A service that takes"
+msgstr "Servisas, kuris imasi to,"
+
+#: front-page.php:463
+msgid "on what others turn down"
+msgstr "ko atsisako kiti"
+
+#: front-page.php:466
+msgid "OKKO-Service is a service center for trucks, trailers, and car transporters in Perl, at the crossroads of Germany, Luxembourg, and France. Our main specialization is truck electronics: repair and programming of control units, including complex cases."
+msgstr "OKKO-Service — sunkvežimių, priekabų ir autovežių servisas Perle, Vokietijos, Liuksemburgo ir Prancūzijos sandūroje. Pagrindinė mūsų specializacija — sunkvežimių elektronika: valdymo blokų remontas ir programavimas, įskaitant sudėtingus atvejus."
+
+#: front-page.php:481
+msgid "Price"
+msgstr "Kaina"
+
+#: front-page.php:482
+msgid "Cost estimate before work begins"
+msgstr "Kainos sąmata prieš pradedant darbus"
+
+#: front-page.php:483
+msgid "We agree on the scope of work and the cost before starting the repair."
+msgstr "Prieš pradėdami remontą suderiname darbų apimtį ir kainą."
+
+#: front-page.php:486 templates/page-about.php:218 templates/page-fleet.php:56 templates/page-fleet.php:114
+msgid "Warranty"
+msgstr "Garantija"
+
+#: front-page.php:487
+msgid "We stand behind our work"
+msgstr "Atsakome už savo darbą"
+
+#: front-page.php:488
+msgid "Warranty on all completed repairs."
+msgstr "Garantija visiems atliktiems remonto darbams."
+
+#: front-page.php:491
+msgid "Business"
+msgstr "Verslui"
+
+#: front-page.php:492
+msgid "VAT invoice"
+msgstr "PVM sąskaita faktūra"
+
+#: front-page.php:493
+msgid "Full set of documents for transport companies."
+msgstr "Visas dokumentų paketas transporto įmonėms."
+
+#: front-page.php:496
+msgid "Location"
+msgstr "Vieta"
+
+#: front-page.php:497
+msgid "200 m from the A8 exit"
+msgstr "200 m nuo A8 išvažiavimo"
+
+#: front-page.php:498
+msgid "14 km from the A64. No need to drive into the city."
+msgstr "14 km nuo A64. Nereikia važiuoti į miestą."
+
+#: front-page.php:511
+msgid "For companies"
+msgstr "Įmonėms"
+
+#: front-page.php:545
+msgid "years of experience in truck repair"
+msgstr "metų patirtis sunkvežimių remonte"
+
+#: front-page.php:554
+msgid "vehicles repaired"
+msgstr "suremontuotų transporto priemonių"
+
+#: front-page.php:563
+msgid "regular clients — transport companies"
+msgstr "nuolatinių klientų — transporto įmonių"
+
+#: front-page.php:572
+msgid "roadside assistance"
+msgstr "pagalba kelyje"
+
+#: front-page.php:582
+msgid "Brands we work with"
+msgstr "Markės, su kuriomis dirbame"
+
+#: front-page.php:656 front-page.php:788
+msgid "A place to wait"
+msgstr "Vieta palaukti"
+
+#: front-page.php:663
+msgid "While your vehicle is being repaired"
+msgstr "Kol jūsų transporto priemonė remontuojama"
+
+#: front-page.php:666
+msgid "The driver doesn’t have to wait in the cab — there’s a place to relax and take a shower."
+msgstr "Vairuotojui nereikia laukti kabinoje — galima pailsėti ir nusiprausti duše."
+
+#: front-page.php:673 front-page.php:714 templates/page-waiting.php:44 templates/page-waiting.php:76
+msgid "Truck parking on the OKKO-Service premises"
+msgstr "Sunkvežimių stovėjimo aikštelė OKKO-Service teritorijoje"
+
+#: front-page.php:673 front-page.php:724 templates/page-waiting.php:44 templates/page-waiting.php:80
+msgid "Parking"
+msgstr "Stovėjimo aikštelė"
+
+#: front-page.php:673 front-page.php:725
+msgid "Space for a truck and trailer on the service center premises"
+msgstr "Vieta sunkvežimiui ir priekabai serviso teritorijoje"
+
+#: front-page.php:674 front-page.php:732 templates/page-waiting.php:45 templates/page-waiting.php:89
+msgid "Lounge area for drivers at OKKO-Service"
+msgstr "Poilsio zona vairuotojams OKKO-Service servise"
+
+#: front-page.php:674 front-page.php:742
+msgid "Lounge area"
+msgstr "Poilsio zona"
+
+#: front-page.php:674 front-page.php:743
+msgid "A comfortable place to wait while your vehicle is being repaired"
+msgstr "Patogi vieta palaukti, kol remontuojama jūsų transporto priemonė"
+
+#: front-page.php:675 front-page.php:751
+msgid "Shower for drivers at OKKO-Service"
+msgstr "Dušas vairuotojams OKKO-Service servise"
+
+#: front-page.php:675 front-page.php:761 templates/page-waiting.php:46 templates/page-waiting.php:106
+msgid "Shower"
+msgstr "Dušas"
+
+#: front-page.php:675 front-page.php:676 front-page.php:762 front-page.php:780
+msgid "Please check availability with our staff"
+msgstr "Dėl galimybės pasiteiraukite mūsų darbuotojų"
+
+#: front-page.php:676 front-page.php:769 templates/page-waiting.php:47 templates/page-waiting.php:115
+msgid "Kitchen with coffee for drivers at OKKO-Service"
+msgstr "Virtuvė su kava vairuotojams OKKO-Service servise"
+
+#: front-page.php:676 front-page.php:779 templates/page-waiting.php:47 templates/page-waiting.php:119
+msgid "Coffee"
+msgstr "Kava"
+
+#: front-page.php:800
+msgid "What our customers say"
+msgstr "Ką sako mūsų klientai"
+
+#: front-page.php:807
+msgid "Reviews"
+msgstr "Atsiliepimai"
+
+#: front-page.php:810
+msgid "This section will feature real Google reviews. Before launch, it will be filled with genuine customer reviews from Google."
+msgstr "Šioje skiltyje bus rodomi tikri „Google“ atsiliepimai. Prieš paleidimą ji bus užpildyta tikrais klientų atsiliepimais iš „Google“."
+
+#: front-page.php:822 front-page.php:827 front-page.php:876 front-page.php:991
+msgid "Placeholder for a real customer review. Before launch, this section will be filled with genuine reviews from Google."
+msgstr "Tikro kliento atsiliepimo vieta. Prieš paleidimą ši skiltis bus užpildyta tikrais atsiliepimais iš „Google“."
+
+#: front-page.php:823 front-page.php:899
+msgid "Placeholder for a customer review of medium length, a little longer than the first one. It will be replaced with a genuine review from Google."
+msgstr "Vidutinio ilgio kliento atsiliepimo vieta, šiek tiek ilgesnė nei pirmoji. Ji bus pakeista tikru atsiliepimu iš „Google“."
+
+#: front-page.php:824 front-page.php:922
+msgid "Placeholder for a longer customer review. It checks how the cards behave when the text takes six lines. Before launch, this section will be filled with genuine reviews from Google."
+msgstr "Ilgesnio kliento atsiliepimo vieta. Ja tikrinama, kaip atrodo kortelės, kai tekstas užima šešias eilutes. Prieš paleidimą ši skiltis bus užpildyta tikrais atsiliepimais iš „Google“."
+
+#: front-page.php:825 front-page.php:945
+msgid "Placeholder for a short customer review. Before launch, it will be replaced with a genuine review from Google."
+msgstr "Trumpo kliento atsiliepimo vieta. Prieš paleidimą ji bus pakeista tikru atsiliepimu iš „Google“."
+
+#: front-page.php:826 front-page.php:968
+msgid "Placeholder for a detailed review: the driver describes the breakdown, the repair and the waiting time. Before launch, it will be replaced with a genuine review from Google."
+msgstr "Išsamaus atsiliepimo vieta: vairuotojas aprašo gedimą, remontą ir laukimo laiką. Prieš paleidimą ji bus pakeista tikru atsiliepimu iš „Google“."
+
+#: front-page.php:830 front-page.php:871 front-page.php:894 front-page.php:917 front-page.php:940 front-page.php:963 front-page.php:986
+msgid "3 months ago"
+msgstr "prieš 3 mėnesius"
+
+#: front-page.php:838 front-page.php:861 front-page.php:884 front-page.php:907 front-page.php:930 front-page.php:953 front-page.php:976
+msgid "Rated 5 out of 5"
+msgstr "Įvertinta 5 iš 5"
+
+#: front-page.php:1001
+msgid "Previous review"
+msgstr "Ankstesnis atsiliepimas"
+
+#: front-page.php:1006
+msgid "Next review"
+msgstr "Kitas atsiliepimas"
+
+#: front-page.php:1025
+msgid "Contact"
+msgstr "Kontaktai"
+
+#: front-page.php:1027
+msgid "Call us or send a request"
+msgstr "Paskambinkite arba atsiųskite užklausą"
+
+#: header.php:15
+msgid "OKKO-Service in Perl: truck, trailer and car transporter repair, advanced truck electronics and 24/7 roadside assistance on the A8 and A64."
+msgstr "OKKO-Service Perle: sunkvežimių, priekabų ir autovežių remontas, pažangi sunkvežimių elektronika ir pagalba kelyje 24/7 A8 ir A64 greitkeliuose."
+
+#: header.php:48 header.php:54
+msgid "Menu"
+msgstr "Meniu"
+
+#: header.php:58
+msgid "OKKO-Service: home page"
+msgstr "OKKO-Service: pagrindinis puslapis"
+
+#: header.php:62
+msgid "Main menu"
+msgstr "Pagrindinis meniu"
+
+#: header.php:81 header.php:81 templates/page-services.php:103 templates/page-services.php:104
+msgid "Engine Repair"
+msgstr "Variklio remontas"
+
+#: header.php:85 header.php:85 templates/page-services.php:116 templates/page-services.php:117
+msgid "Suspension Diagnostics and Repair"
+msgstr "Važiuoklės diagnostika ir remontas"
+
+#: header.php:89 header.php:89 templates/page-services.php:123 templates/page-services.php:124
+msgid "Gearboxes, Clutches and Transmissions"
+msgstr "Pavarų dėžės, sankabos ir transmisija"
+
+#: header.php:101 header.php:101 templates/page-services.php:144 templates/page-services.php:145
+msgid "Cooling System"
+msgstr "Aušinimo sistema"
+
+#: header.php:105 header.php:112 inc/menus.php:46
+msgid "View all services"
+msgstr "Peržiūrėti visas paslaugas"
+
+#: header.php:118 header.php:118
+msgid "24/7 Assistance"
+msgstr "Pagalba 24/7"
+
+#: header.php:121 header.php:121
+msgid "For Businesses"
+msgstr "Verslui"
+
+#: header.php:124 header.php:124
+msgid "About Us"
+msgstr "Apie mus"
+
+#: header.php:127 header.php:127 templates/page-about.php:238 templates/page-fleet.php:133 templates/page-roadside.php:477
+msgid "Contacts"
+msgstr "Kontaktai"
+
+#: inc/cf7.php:100
+msgid "Send request"
+msgstr "Siųsti užklausą"
+
+#: inc/menus.php:164 inc/menus.php:170
+msgid "Book Now"
+msgstr "Registruotis"
+
+#: template-parts/request-card.php:15
+msgid "Request form unavailable. Check Contact Form 7 and the form settings."
+msgstr "Užklausos forma nepasiekiama. Patikrinkite „Contact Form 7“ ir formos nustatymus."
+
+#: template-parts/request-card.php:17
+msgid "We’ll call you back and provide an estimated cost before work begins."
+msgstr "Perskambinsime ir prieš pradėdami darbus pasakysime preliminarią kainą."
+
+#: template-parts/request-card.php:20
+msgid "Thank you!"
+msgstr "Ačiū!"
+
+#: template-parts/request-card.php:21
+msgid "We’ll call you back soon."
+msgstr "Netrukus jums perskambinsime."
+
+#: template-parts/sections/service-brands.php:3
+msgid "Brands We Work With"
+msgstr "Markės, su kuriomis dirbame"
+
+#: template-parts/sections/service-breakdown.php:5 templates/page-services.php:277
+msgid "We’ll fix it on-site"
+msgstr "Suremontuosime vietoje"
+
+#: template-parts/sections/service-breakdown.php:6 templates/page-services.php:280
+msgid "We provide roadside assistance on the A8, A64, around Perl, Trier, and Saarland. In most cases, we repair the vehicle on-site — no towing required."
+msgstr "Teikiame pagalbą kelyje A8, A64 greitkeliuose, Perlo, Tryro apylinkėse ir Saro krašte. Dažniausiai transporto priemonę suremontuojame vietoje — evakuacijos nereikia."
+
+#: template-parts/sections/service-breakdown.php:11 templates/page-services.php:333
+msgid "Your exact location — motorway, direction of travel, kilometer marker"
+msgstr "Tiksli jūsų vieta — greitkelis, važiavimo kryptis, kilometras"
+
+#: template-parts/sections/service-breakdown.php:12 templates/page-services.php:341
+msgid "Which warning lights are on"
+msgstr "Kokios įspėjamosios lemputės dega"
+
+#: template-parts/sections/service-breakdown.php:13 templates/page-services.php:349
+msgid "What happened and when the problem started"
+msgstr "Kas nutiko ir kada prasidėjo problema"
+
+#: template-parts/sections/service-faq.php:7 templates/page-roadside.php:411
+msgid "Frequently Asked Questions"
+msgstr "Dažniausiai užduodami klausimai"
+
+#: template-parts/sections/service-hero.php:28 templates/page-about.php:38 templates/page-contacts.php:14 templates/page-fleet.php:34 templates/page-roadside.php:35 templates/page-services.php:35
+msgid "Call"
+msgstr "Skambinti"
+
+#: template-parts/sections/service-hero.php:30 template-parts/sections/service-hero.php:31
+msgid "Book online"
+msgstr "Registruotis internetu"
+
+#: template-parts/sections/service-sidebar.php:6
+msgid "Related Services"
+msgstr "Susijusios paslaugos"
+
+#: template-parts/sections/service-sidebar.php:8
+msgid "Ask About the Service"
+msgstr "Klauskite apie paslaugą"
+
+#: template-parts/sections/service-sidebar.php:9
+msgid "Available 24/7. Tell us what’s wrong with the vehicle — we’ll advise you on the estimated time and cost."
+msgstr "Dirbame 24/7. Papasakokite, kas negerai su transporto priemone — patarsime dėl preliminaraus laiko ir kainos."
+
+#: template-parts/sections/service-sidebar.php:10
+msgid "Book a Service"
+msgstr "Užsiregistruoti paslaugai"
+
+#: template-parts/sections/service-works.php:9
+msgid "What We Do"
+msgstr "Ką atliekame"
+
+#: templates/page-about.php:16
+msgid "Roadside assistance — 24/7"
+msgstr "Pagalba kelyje — 24/7"
+
+#: templates/page-about.php:17 templates/page-about.php:18
+msgid "Four OKKO-Service mechanics in work overalls standing in the workshop"
+msgstr "Keturi OKKO-Service mechanikai darbo kombinezonais dirbtuvėse"
+
+#: templates/page-about.php:30
+msgid "About OKKO-Service"
+msgstr "Apie OKKO-Service"
+
+#: templates/page-about.php:32
+msgid "A truck service center in Perl, at the crossroads of Germany, Luxembourg, and France — just a few kilometers from the A8 motorway and the autobahn."
+msgstr "Sunkvežimių servisas Perle, Vokietijos, Liuksemburgo ir Prancūzijos sandūroje — vos keli kilometrai nuo A8 greitkelio."
+
+#: templates/page-about.php:52
+msgid "What makes us different"
+msgstr "Kuo mes išsiskiriame"
+
+#: templates/page-about.php:74
+msgid "Truck electronics specialists — our core area of expertise"
+msgstr "Sunkvežimių elektronikos specialistai — mūsų pagrindinė sritis"
+
+#: templates/page-about.php:82
+msgid "We take on complex repairs that other service centers refuse"
+msgstr "Imamės sudėtingo remonto, kurio atsisako kiti servisai"
+
+#: templates/page-about.php:90
+msgid "We provide roadside assistance and repairs 24/7"
+msgstr "Teikiame pagalbą kelyje ir remontą 24/7"
+
+#: templates/page-about.php:98
+msgid "A full service cycle: truck, trailer, and car transporter — all in one place"
+msgstr "Visas paslaugų ciklas: sunkvežimis, priekaba ir autovežis — vienoje vietoje"
+
+#: templates/page-about.php:106
+msgid "Talk to a technician"
+msgstr "Pasikalbėkite su meistru"
+
+#: templates/page-about.php:109
+msgid "Describe the problem — we’ll tell you whether we can take it on and how much time to allow."
+msgstr "Apibūdinkite problemą — pasakysime, ar galime jos imtis ir kiek laiko reikės."
+
+#: templates/page-about.php:113
+msgid "Contact information"
+msgstr "Kontaktinė informacija"
+
+#: templates/page-about.php:152 templates/page-about.php:183
+msgid "OKKO-Service mechanics team in work overalls in the workshop"
+msgstr "OKKO-Service mechanikų komanda darbo kombinezonais dirbtuvėse"
+
+#: templates/page-about.php:152 templates/page-about.php:186
+msgid "Team"
+msgstr "Komanda"
+
+#: templates/page-about.php:153 templates/page-about.php:193
+msgid "Mechanics repairing a car transporter truck in the service bay"
+msgstr "Mechanikai remontuoja autovežį serviso bokse"
+
+#: templates/page-about.php:153 templates/page-about.php:196
+msgid "Equipment and Service Bays"
+msgstr "Įranga ir serviso boksai"
+
+#: templates/page-about.php:203
+msgid "Mechanic with a clipboard giving a thumbs up"
+msgstr "Mechanikas su planšete rodo nykštį aukštyn"
+
+#: templates/page-about.php:220
+msgid "We provide a warranty on all completed work. The exact terms depend on the type of repair and the specific component."
+msgstr "Visiems atliktiems darbams suteikiame garantiją. Tikslios sąlygos priklauso nuo remonto pobūdžio ir konkretaus komponento."
+
+#: templates/page-about.php:240 templates/page-fleet.php:135 templates/page-roadside.php:479
+msgid "Call us or submit a request"
+msgstr "Paskambinkite arba pateikite užklausą"
+
+#: templates/page-booking.php:133
+msgid ""
+"BOOK A SERVICE\n"
+"APPOINTMENT"
+msgstr ""
+"REGISTRACIJA\n"
+"REMONTUI"
+
+#: templates/page-booking.php:137
+msgid "Fill out the form — we’ll call you back, arrange a convenient time, and let you know approximately how long the repair will take. If it’s urgent, it’s best to call us directly."
+msgstr "Užpildykite formą — perskambinsime, suderinsime patogų laiką ir pasakysime, kiek maždaug truks remontas. Jei skubu, geriausia skambinti mums tiesiogiai."
+
+#: templates/page-booking.php:159 templates/page-contacts.php:54 templates/page-waiting.php:140
+msgid "Faster — by phone"
+msgstr "Greičiau — telefonu"
+
+#: templates/page-booking.php:162 templates/page-contacts.php:57 templates/page-waiting.php:143
+msgid "Not all drivers fill out forms from the cab. Give us a call — we’re available 24/7."
+msgstr "Ne visi vairuotojai pildo formas iš kabinos. Paskambinkite mums — dirbame 24/7."
+
+#: templates/page-booking.php:166 templates/page-contacts.php:61 templates/page-waiting.php:147
+msgid "What happens next"
+msgstr "Kas bus toliau"
+
+#: templates/page-booking.php:168 templates/page-contacts.php:63 templates/page-waiting.php:149
+msgid "We’ll call you back during business hours, arrange the date and time of your visit, tell you what to bring, and give you an estimate of how long the repair will take."
+msgstr "Perskambinsime darbo valandomis, suderinsime vizito datą ir laiką, pasakysime, ką atsivežti, ir įvertinsime, kiek truks remontas."
+
+#: templates/page-contacts.php:15 templates/page-contacts.php:16
+msgid "Three OKKO-Service mechanics laughing together in the workshop"
+msgstr "Trys OKKO-Service mechanikai kartu juokiasi dirbtuvėse"
+
+#: templates/page-contacts.php:27
+msgid "Branches & Contacts"
+msgstr "Filialai ir kontaktai"
+
+#: templates/page-fleet.php:14 templates/page-fleet.php:15
+msgid "White truck with a yellow trailer driving past a container port"
+msgstr "Baltas sunkvežimis su geltona priekaba važiuoja pro konteinerių uostą"
+
+#: templates/page-fleet.php:26
+msgid "Fleet Service"
+msgstr "Autoparkų aptarnavimas"
+
+#: templates/page-fleet.php:28
+msgid "Every hour of downtime costs money. Our goal is to get your vehicle back on the road as quickly as possible and keep your business running smoothly."
+msgstr "Kiekviena prastovos valanda kainuoja. Mūsų tikslas — kuo greičiau grąžinti jūsų transporto priemonę į kelią, kad verslas veiktų sklandžiai."
+
+#: templates/page-fleet.php:48
+msgid "What we offer companies"
+msgstr "Ką siūlome įmonėms"
+
+#: templates/page-fleet.php:53 templates/page-fleet.php:86
+msgid "VAT Invoice"
+msgstr "PVM sąskaita faktūra"
+
+#: templates/page-fleet.php:53 templates/page-fleet.php:87
+msgid "Full documentation for accounting purposes."
+msgstr "Visi dokumentai buhalterinei apskaitai."
+
+#: templates/page-fleet.php:54 templates/page-fleet.php:95
+msgid "Quote in Advance"
+msgstr "Išankstinė sąmata"
+
+#: templates/page-fleet.php:54 templates/page-fleet.php:96
+msgid "A list of required work and the cost — before we start."
+msgstr "Reikalingų darbų sąrašas ir kaina — prieš pradedant."
+
+#: templates/page-fleet.php:55 templates/page-fleet.php:104 templates/page-services.php:243
+msgid "Roadside Assistance"
+msgstr "Pagalba kelyje"
+
+#: templates/page-fleet.php:55 templates/page-fleet.php:105
+msgid "Our vehicle is equipped for call-outs on the A8 and A64 motorways."
+msgstr "Mūsų automobilis parengtas iškvietimams A8 ir A64 greitkeliuose."
+
+#: templates/page-fleet.php:56 templates/page-fleet.php:115
+msgid "All work is covered by a warranty."
+msgstr "Visiems darbams suteikiama garantija."
+
+#: templates/page-roadside.php:15 templates/page-roadside.php:16
+msgid "Mechanic in uniform repairing a truck with tools"
+msgstr "Mechanikas uniforma remontuoja sunkvežimį įrankiais"
+
+#: templates/page-roadside.php:29
+msgid "We’ll come to you with the necessary equipment and carry out the repair on-site. It’s faster and cheaper than towing the truck to the workshop."
+msgstr "Atvyksime pas jus su reikiama įranga ir suremontuosime vietoje. Tai greičiau ir pigiau nei tempti sunkvežimį į servisą."
+
+#: templates/page-roadside.php:50
+msgid "How we help"
+msgstr "Kaip padedame"
+
+#: templates/page-roadside.php:57
+msgid "Two options"
+msgstr "Du variantai"
+
+#: templates/page-roadside.php:67 templates/page-roadside.php:89
+msgid "Main option"
+msgstr "Pagrindinis variantas"
+
+#: templates/page-roadside.php:67 templates/page-roadside.php:91
+msgid "Repair directly on the road"
+msgstr "Remontas tiesiog kelyje"
+
+#: templates/page-roadside.php:67 templates/page-roadside.php:93
+msgid "A mobile technician arrives with tools and diagnostic equipment and carries out the repair on-site. The truck can continue its journey."
+msgstr "Mobilusis meistras atvyksta su įrankiais ir diagnostikos įranga ir atlieka remontą vietoje. Sunkvežimis gali tęsti kelionę."
+
+#: templates/page-roadside.php:67 templates/page-roadside.php:97
+msgid "Most issues with the electrical system, pneumatics, engine, or minor mechanical faults can be fixed without towing."
+msgstr "Daugumą elektros sistemos, pneumatikos, variklio problemų ar smulkių mechaninių gedimų galima pašalinti be evakuacijos."
+
+#: templates/page-roadside.php:68 templates/page-roadside.php:101
+msgid "If on-site repair isn’t possible"
+msgstr "Jei remontas vietoje neįmanomas"
+
+#: templates/page-roadside.php:68 templates/page-roadside.php:103
+msgid "Towing arrangements"
+msgstr "Evakuacijos organizavimas"
+
+#: templates/page-roadside.php:68 templates/page-roadside.php:105
+msgid "If the repair cannot be completed on-site, we’ll arrange for the truck to be towed to our workshop in Perl."
+msgstr "Jei remonto nepavyksta atlikti vietoje, suorganizuosime sunkvežimio nutempimą į mūsų servisą Perle."
+
+#: templates/page-roadside.php:68 templates/page-roadside.php:109
+msgid "While the truck is being repaired, the driver can wait comfortably in our rest area."
+msgstr "Kol sunkvežimis remontuojamas, vairuotojas gali patogiai palaukti mūsų poilsio zonoje."
+
+#: templates/page-roadside.php:121 templates/page-roadside.php:125
+msgid "Where we provide roadside assistance"
+msgstr "Kur teikiame pagalbą kelyje"
+
+#: templates/page-roadside.php:145
+msgid "Perl and surrounding areas"
+msgstr "Perlas ir apylinkės"
+
+#: templates/page-roadside.php:153
+msgid "Trier and surrounding area"
+msgstr "Tryras ir apylinkės"
+
+#: templates/page-roadside.php:169
+msgid "A8 motorway"
+msgstr "A8 greitkelis"
+
+#: templates/page-roadside.php:177
+msgid "A64 motorway"
+msgstr "A64 greitkelis"
+
+#: templates/page-roadside.php:185
+msgid "Luxembourg"
+msgstr "Liuksemburgas"
+
+#: templates/page-roadside.php:193
+msgid "France"
+msgstr "Prancūzija"
+
+#: templates/page-roadside.php:201
+msgid "Switzerland"
+msgstr "Šveicarija"
+
+#: templates/page-roadside.php:209
+msgid "Belgium"
+msgstr "Belgija"
+
+#: templates/page-roadside.php:217
+msgid "Netherlands"
+msgstr "Nyderlandai"
+
+#: templates/page-roadside.php:225
+msgid "Spain"
+msgstr "Ispanija"
+
+#: templates/page-roadside.php:233
+msgid "Italy"
+msgstr "Italija"
+
+#: templates/page-roadside.php:243
+msgid "24/7 hotline"
+msgstr "Karštoji linija 24/7"
+
+#: templates/page-roadside.php:245
+msgid "Call us as soon as you realize you can’t continue driving."
+msgstr "Skambinkite, kai tik suprasite, kad negalite važiuoti toliau."
+
+#: templates/page-roadside.php:256
+msgid "Most common breakdowns on the road"
+msgstr "Dažniausi gedimai kelyje"
+
+#: templates/page-roadside.php:263 templates/page-roadside.php:310
+msgid "Truck and trailer pneumatic systems"
+msgstr "Sunkvežimių ir priekabų pneumatinės sistemos"
+
+#: templates/page-roadside.php:264 templates/page-roadside.php:322
+msgid "Tire service and tires"
+msgstr "Padangų servisas ir padangos"
+
+#: templates/page-roadside.php:264 templates/page-roadside.php:323
+msgid "Truck and trailer tire replacement, tire repair and balancing"
+msgstr "Sunkvežimių ir priekabų padangų keitimas, remontas ir balansavimas"
+
+#: templates/page-roadside.php:265 templates/page-roadside.php:337
+msgid "Truck and trailer braking systems"
+msgstr "Sunkvežimių ir priekabų stabdžių sistemos"
+
+#: templates/page-roadside.php:327
+msgid "Learn more: Tire service and tires"
+msgstr "Sužinoti daugiau: padangų servisas ir padangos"
+
+#: templates/page-roadside.php:355 templates/page-roadside.php:356 templates/page-roadside.php:357
+msgid "Mechanic in a blue cap tightening a wheel on a blue truck"
+msgstr "Mechanikas mėlyna kepure priveržia mėlyno sunkvežimio ratą"
+
+#: templates/page-roadside.php:368
+msgid "Before we arrive"
+msgstr "Kol atvyksime"
+
+#: templates/page-roadside.php:383
+msgid "Set up a warning triangle and turn on your hazard lights."
+msgstr "Pastatykite avarinio sustojimo ženklą ir įjunkite avarinę signalizaciją."
+
+#: templates/page-roadside.php:387
+msgid "Have the following details ready: make, model, license plate number."
+msgstr "Pasiruoškite šiuos duomenis: markę, modelį, valstybinį numerį."
+
+#: templates/page-roadside.php:392
+msgid "Tell us your exact location — motorway, direction of travel, kilometer marker, or nearest exit."
+msgstr "Nurodykite tikslią savo vietą — greitkelį, važiavimo kryptį, kilometrą arba artimiausią išvažiavimą."
+
+#: templates/page-roadside.php:398
+msgid "Describe what happened: which warning lights are on, any unusual sounds, and when the problem started."
+msgstr "Apibūdinkite, kas nutiko: kokios įspėjamosios lemputės dega, ar girdisi neįprastų garsų ir kada prasidėjo problema."
+
+#: templates/page-roadside.php:429
+msgid "How long will it take you to arrive?"
+msgstr "Per kiek laiko atvyksite?"
+
+#: templates/page-roadside.php:433
+msgid "It depends on where you are and what’s wrong with the vehicle. We’ll give you an estimated arrival time over the phone."
+msgstr "Tai priklauso nuo to, kur esate ir kas nutiko transporto priemonei. Preliminarų atvykimo laiką pasakysime telefonu."
+
+#: templates/page-roadside.php:438
+msgid "How much does the call-out cost?"
+msgstr "Kiek kainuoja iškvietimas?"
+
+#: templates/page-roadside.php:442
+msgid "We’ll tell you the cost over the phone before we come out. No unexpected charges on-site."
+msgstr "Kainą pasakysime telefonu prieš išvykdami. Jokių netikėtų mokesčių vietoje."
+
+#: templates/page-roadside.php:447
+msgid "Do you work at night and on weekends?"
+msgstr "Ar dirbate naktį ir savaitgaliais?"
+
+#: templates/page-roadside.php:450
+msgid "Yes. Our phone line is available 24/7, seven days a week."
+msgstr "Taip. Mūsų telefono linija veikia 24/7, septynias dienas per savaitę."
+
+#: templates/page-roadside.php:454
+msgid "What if a spare part is needed?"
+msgstr "O jei prireiks atsarginės dalies?"
+
+#: templates/page-roadside.php:458
+msgid "Our technician carries the most commonly needed parts. If a specific part is required, we’ll let you know how quickly we can get it."
+msgstr "Mūsų meistras vežasi dažniausiai reikalingas dalis. Jei reikės konkrečios dalies, pasakysime, kaip greitai galime ją gauti."
+
+#: templates/page-services.php:14 templates/page-services.php:15
+msgid "Mechanic in work overalls repairing a truck with tools in the workshop"
+msgstr "Mechanikas darbo kombinezonu remontuoja sunkvežimį įrankiais dirbtuvėse"
+
+#: templates/page-services.php:29
+msgid "Repairs for trucks, trailers, and car transporters — from routine maintenance to complex electronics."
+msgstr "Sunkvežimių, priekabų ir autovežių remontas — nuo įprastos techninės priežiūros iki sudėtingos elektronikos."
+
+#: templates/page-services.php:77
+msgid "Electronics and Diagnostics"
+msgstr "Elektronika ir diagnostika"
+
+#: templates/page-services.php:82 templates/page-services.php:83
+msgid "Electronics Repair and Programming"
+msgstr "Elektronikos remontas ir programavimas"
+
+#: templates/page-services.php:84
+msgid "Control units, CPC, EBS, Actros keys, wiring, chip tuning."
+msgstr "Valdymo blokai, CPC, EBS, „Actros“ raktai, laidai, lustų derinimas."
+
+#: templates/page-services.php:89 templates/page-services.php:90
+msgid "Computer Diagnostics"
+msgstr "Kompiuterinė diagnostika"
+
+#: templates/page-services.php:91
+msgid "Fault code reading and troubleshooting of electronic control units."
+msgstr "Klaidų kodų nuskaitymas ir elektroninių valdymo blokų gedimų paieška."
+
+#: templates/page-services.php:98
+msgid "Mechanics"
+msgstr "Mechanika"
+
+#: templates/page-services.php:105
+msgid "Routine maintenance, filters, injectors, timing belt, cylinder head."
+msgstr "Įprasta techninė priežiūra, filtrai, purkštukai, paskirstymo diržas, cilindrų galvutė."
+
+#: templates/page-services.php:109 templates/page-services.php:110
+msgid "Brake Repair"
+msgstr "Stabdžių remontas"
+
+#: templates/page-services.php:111
+msgid "Truck and trailer braking systems."
+msgstr "Sunkvežimių ir priekabų stabdžių sistemos."
+
+#: templates/page-services.php:118
+msgid "Suspension, axles, steering."
+msgstr "Pakaba, ašys, vairo sistema."
+
+#: templates/page-services.php:125
+msgid "Gearbox, clutch, driveshaft, transfer case."
+msgstr "Pavarų dėžė, sankaba, kardaninis velenas, skirstomoji dėžė."
+
+#: templates/page-services.php:132
+msgid "Truck and trailer pneumatic systems."
+msgstr "Sunkvežimių ir priekabų pneumatinės sistemos."
+
+#: templates/page-services.php:139
+msgid "Hydraulic systems, hoses, cylinders, pumps."
+msgstr "Hidraulinės sistemos, žarnos, cilindrai, siurbliai."
+
+#: templates/page-services.php:146
+msgid "Radiators, pumps, thermostats, hoses."
+msgstr "Radiatoriai, siurbliai, termostatai, žarnos."
+
+#: templates/page-services.php:153
+msgid "Bodywork"
+msgstr "Kėbulas"
+
+#: templates/page-services.php:158 templates/page-services.php:159
+msgid "Bodywork and Accident Repair"
+msgstr "Kėbulo ir po avarijos remontas"
+
+#: templates/page-services.php:160
+msgid "Cab, frame, accident damage repair."
+msgstr "Kabinos, rėmo ir avarijos pažeidimų remontas."
+
+#: templates/page-services.php:167
+msgid "Tires, Trailers and Car Transporters"
+msgstr "Padangos, priekabos ir autovežiai"
+
+#: templates/page-services.php:172 templates/page-services.php:173
+msgid "Tire Service and Tires"
+msgstr "Padangų servisas ir padangos"
+
+#: templates/page-services.php:174
+msgid "Replacement, repair and balancing — trucks and trailers."
+msgstr "Keitimas, remontas ir balansavimas — sunkvežimiams ir priekaboms."
+
+#: templates/page-services.php:179 templates/page-services.php:180
+msgid "Trailer and Semi-Trailer Repair"
+msgstr "Priekabų ir puspriekabių remontas"
+
+#: templates/page-services.php:181
+msgid "Schmitz, Krone, Kögel, Schwarzmüller and others."
+msgstr "Schmitz, Krone, Kögel, Schwarzmüller ir kitos."
+
+#: templates/page-services.php:186 templates/page-services.php:187
+msgid "Car Transporter Body Repair"
+msgstr "Autovežių antstatų remontas"
+
+#: templates/page-services.php:188
+msgid "Rolfo, Kässbohrer, Lohr — body hydraulics and mechanics."
+msgstr "Rolfo, Kässbohrer, Lohr — antstato hidraulika ir mechanika."
+
+#: templates/page-services.php:195
+msgid "Additional Technical Services"
+msgstr "Papildomos techninės paslaugos"
+
+#: templates/page-services.php:200 templates/page-services.php:201
+msgid "Tachographs"
+msgstr "Tachografai"
+
+#: templates/page-services.php:202
+msgid "Tachograph inspection and servicing."
+msgstr "Tachografų patikra ir priežiūra."
+
+#: templates/page-services.php:207 templates/page-services.php:208
+msgid "Air Conditioning Recharge"
+msgstr "Kondicionieriaus pildymas"
+
+#: templates/page-services.php:209
+msgid "Air conditioning system servicing and refrigerant recharge."
+msgstr "Kondicionavimo sistemos priežiūra ir šaltnešio pildymas."
+
+#: templates/page-services.php:213 templates/page-services.php:214
+msgid "Welding"
+msgstr "Suvirinimas"
+
+#: templates/page-services.php:215
+msgid "Frames, mounts and metal structures."
+msgstr "Rėmai, laikikliai ir metalinės konstrukcijos."
+
+#: templates/page-services.php:219 templates/page-services.php:220
+msgid "Glass"
+msgstr "Stiklai"
+
+#: templates/page-services.php:221
+msgid "Windshield and side window replacement."
+msgstr "Priekinio ir šoninių stiklų keitimas."
+
+#: templates/page-services.php:228
+msgid "Vehicle Inspection"
+msgstr "Techninė apžiūra"
+
+#: templates/page-services.php:233 templates/page-services.php:234
+msgid "TÜV/HU Inspection Preparation"
+msgstr "Pasiruošimas TÜV/HU apžiūrai"
+
+#: templates/page-services.php:235
+msgid "Inspection and correction of any issues before the vehicle inspection."
+msgstr "Patikra ir visų trūkumų pašalinimas prieš techninę apžiūrą."
+
+#: templates/page-services.php:248 templates/page-services.php:249
+msgid "24/7 Roadside Assistance"
+msgstr "Pagalba kelyje 24/7"
+
+#: templates/page-services.php:250
+msgid "We come to you and carry out repairs directly on the road. Available 24/7."
+msgstr "Atvykstame pas jus ir remontuojame tiesiog kelyje. Dirbame 24/7."
+
+#: templates/page-waiting.php:12 templates/page-waiting.php:13 templates/page-waiting.php:14
+msgid "Driver lounge with a kitchenette, a table and chairs at OKKO-Service"
+msgstr "Vairuotojų poilsio kambarys su virtuvėle, stalu ir kėdėmis OKKO-Service servise"
+
+#: templates/page-waiting.php:25
+msgid "A Place to Wait During Repairs"
+msgstr "Vieta palaukti remonto metu"
+
+#: templates/page-waiting.php:27
+msgid "The vehicle is in the service bay — and the driver doesn’t have to wonder where to go or where to leave their belongings."
+msgstr "Transporto priemonė serviso bokse — o vairuotojui nereikia galvoti, kur eiti ar kur palikti daiktus."
+
+#: templates/page-waiting.php:44 templates/page-waiting.php:81
+msgid "Space for trucks and trailers on the service center premises."
+msgstr "Vieta sunkvežimiams ir priekaboms serviso teritorijoje."
+
+#: templates/page-waiting.php:45 templates/page-waiting.php:93
+msgid "Rest Area"
+msgstr "Poilsio zona"
+
+#: templates/page-waiting.php:45 templates/page-waiting.php:94
+msgid "A comfortable place to wait during repairs."
+msgstr "Patogi vieta palaukti remonto metu."
+
+#: templates/page-waiting.php:46 templates/page-waiting.php:102
+msgid "Shower room for drivers at OKKO-Service"
+msgstr "Dušo patalpa vairuotojams OKKO-Service servise"
+
+#: templates/page-waiting.php:46 templates/page-waiting.php:107
+msgid "Clean and convenient for drivers."
+msgstr "Švaru ir patogu vairuotojams."
+
+#: templates/page-waiting.php:47 templates/page-waiting.php:120
+msgid "Free drinks for our customers."
+msgstr "Nemokami gėrimai mūsų klientams."

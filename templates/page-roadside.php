@@ -12,8 +12,8 @@ get_header();
 			<?php
 			$contact_phone = okko_language_field( 'contact_phone', '+49 160 97322294', 'option' );
 			$contact_phone_number = preg_replace( '/\s+/', '', $contact_phone );
-			$hero_desktop_image = okko_img( 'hero_desktop_image', get_template_directory_uri() . '/assets/img/hero/roadside-assistance.webp', 'Mechanic in uniform repairing a truck with tools' );
-			$hero_mobile_image = okko_img( 'hero_mobile_image', get_template_directory_uri() . '/assets/img/hero/roadside-assistance-mb.webp', 'Mechanic in uniform repairing a truck with tools' );
+			$hero_desktop_image = okko_img( 'hero_desktop_image', get_template_directory_uri() . '/assets/img/hero/roadside-assistance.webp', __( 'Mechanic in uniform repairing a truck with tools', 'okko' ) );
+			$hero_mobile_image = okko_img( 'hero_mobile_image', get_template_directory_uri() . '/assets/img/hero/roadside-assistance-mb.webp', __( 'Mechanic in uniform repairing a truck with tools', 'okko' ) );
 			?>
 			<div class="hero__frame">
 				<picture class="hero__picture">
@@ -24,15 +24,15 @@ get_header();
 				</picture>
 				<div class="hero__container">
 					<div class="hero__card card card--sm">
-						<h1 class="hero__title title"><?php echo esc_html( okko_text( 'hero_title', 'Broken down on the road?' ) ); ?></h1>
+						<h1 class="hero__title title"><?php echo esc_html( okko_text( 'hero_title', __( 'Broken down on the road?', 'okko' ) ) ); ?></h1>
 						<p class="hero__text text text--muted">
-							<?php echo nl2br( esc_html( okko_text( 'hero_text', 'We’ll come to you with the necessary equipment and carry out the repair on-site. It’s faster and cheaper than towing the truck to the workshop.' ) ) ); ?>
+							<?php echo nl2br( esc_html( okko_text( 'hero_text', __( 'We’ll come to you with the necessary equipment and carry out the repair on-site. It’s faster and cheaper than towing the truck to the workshop.', 'okko' ) ) ) ); ?>
 						</p>
 						<div class="hero__actions">
 							<a class="hero__button btn btn--yellow btn--full" href="tel:<?php echo esc_attr( $contact_phone_number ); ?>"
-								aria-label="<?php echo esc_attr( 'Call ' . $contact_phone ); ?>">
+								aria-label="<?php echo esc_attr( sprintf( __( 'Call %s', 'okko' ), $contact_phone ) ); ?>">
 								<span>
-									<span class="hero__button-word"><?php echo esc_html( okko_text( 'hero_call_label', 'Call' ) ); ?></span>
+									<span class="hero__button-word"><?php echo esc_html( okko_text( 'hero_call_label', __( 'Call', 'okko' ) ) ); ?></span>
 									<?php echo esc_html( $contact_phone ); ?>
 								</span>
 							</a>
@@ -47,14 +47,14 @@ get_header();
 			<div class="help__container">
 				<div data-att-watcher="" data-att-watcher-once="" data-att-watcher-threshold="0.1"
 					class="help__head reveal">
-					<h2 class="title"><?php echo esc_html( okko_text( 'help_title', 'How we help' ) ); ?></h2>
+					<h2 class="title"><?php echo esc_html( okko_text( 'help_title', __( 'How we help', 'okko' ) ) ); ?></h2>
 					<span class="section-label">
 						<span class="icon-circle">
 							<svg class="icon" width="16" height="16" aria-hidden="true" focusable="false">
 								<use href="<?php echo esc_url( get_template_directory_uri() . '/assets/img/spritemap.svg#sprite-handshake' ); ?>"></use>
 							</svg>
 						</span>
-						<span class="section-label__text"><?php echo esc_html( okko_text( 'help_label', 'Two options' ) ); ?></span>
+						<span class="section-label__text"><?php echo esc_html( okko_text( 'help_label', __( 'Two options', 'okko' ) ) ); ?></span>
 					</span>
 				</div>
 				<ul data-att-watcher="" data-att-watcher-once="" data-att-watcher-threshold="0.1"
@@ -64,8 +64,8 @@ get_header();
 						<?php while ( have_rows( 'help_items' ) ) : the_row(); ?>
 							<?php
 							$help_fallbacks = [
-								[ 'badge' => 'Main option', 'badge_style' => '', 'title' => 'Repair directly on the road', 'text' => 'A mobile technician arrives with tools and diagnostic equipment and carries out the repair on-site. The truck can continue its journey.', 'note' => 'Most issues with the electrical system, pneumatics, engine, or minor mechanical faults can be fixed without towing.' ],
-								[ 'badge' => 'If on-site repair isn’t possible', 'badge_style' => 'dark', 'title' => 'Towing arrangements', 'text' => 'If the repair cannot be completed on-site, we’ll arrange for the truck to be towed to our workshop in Perl.', 'note' => 'While the truck is being repaired, the driver can wait comfortably in our rest area.' ],
+								[ 'badge' => __( 'Main option', 'okko' ), 'badge_style' => '', 'title' => __( 'Repair directly on the road', 'okko' ), 'text' => __( 'A mobile technician arrives with tools and diagnostic equipment and carries out the repair on-site. The truck can continue its journey.', 'okko' ), 'note' => __( 'Most issues with the electrical system, pneumatics, engine, or minor mechanical faults can be fixed without towing.', 'okko' ) ],
+								[ 'badge' => __( 'If on-site repair isn’t possible', 'okko' ), 'badge_style' => 'dark', 'title' => __( 'Towing arrangements', 'okko' ), 'text' => __( 'If the repair cannot be completed on-site, we’ll arrange for the truck to be towed to our workshop in Perl.', 'okko' ), 'note' => __( 'While the truck is being repaired, the driver can wait comfortably in our rest area.', 'okko' ) ],
 							];
 							$help_fallback = $help_fallbacks[ $help_index ] ?? [ 'badge' => '', 'badge_style' => '', 'title' => '', 'text' => '', 'note' => '' ];
 							$help_badge = get_sub_field( 'badge' ) ?: $help_fallback['badge'];
@@ -86,30 +86,27 @@ get_header();
 						<?php endwhile; ?>
 					<?php else : ?>
 					<li class="help__card card">
-						<span class="badge">Main option</span>
+						<span class="badge"><?php esc_html_e( 'Main option', 'okko' ); ?></span>
 						<div class="help__body">
-							<h3 class="help__card-title title title--third">Repair directly on the road</h3>
+							<h3 class="help__card-title title title--third"><?php esc_html_e( 'Repair directly on the road', 'okko' ); ?></h3>
 							<p class="text text--muted">
-								A mobile technician arrives with tools and diagnostic equipment and carries out the
-								repair on-site. The truck can continue its journey.
+								<?php esc_html_e( 'A mobile technician arrives with tools and diagnostic equipment and carries out the repair on-site. The truck can continue its journey.', 'okko' ); ?>
 							</p>
 						</div>
 						<p class="help__note text text--muted">
-							Most issues with the electrical system, pneumatics, engine, or minor mechanical faults can
-							be fixed without towing.
+							<?php esc_html_e( 'Most issues with the electrical system, pneumatics, engine, or minor mechanical faults can be fixed without towing.', 'okko' ); ?>
 						</p>
 					</li>
 					<li class="help__card card">
-						<span class="badge badge--dark">If on-site repair isn’t possible</span>
+						<span class="badge badge--dark"><?php esc_html_e( 'If on-site repair isn’t possible', 'okko' ); ?></span>
 						<div class="help__body">
-							<h3 class="help__card-title title title--third">Towing arrangements</h3>
+							<h3 class="help__card-title title title--third"><?php esc_html_e( 'Towing arrangements', 'okko' ); ?></h3>
 							<p class="text text--muted">
-								If the repair cannot be completed on-site, we’ll arrange for the truck to be towed to
-								our workshop in Perl.
+								<?php esc_html_e( 'If the repair cannot be completed on-site, we’ll arrange for the truck to be towed to our workshop in Perl.', 'okko' ); ?>
 							</p>
 						</div>
 						<p class="help__note text text--muted">
-							While the truck is being repaired, the driver can wait comfortably in our rest area.
+							<?php esc_html_e( 'While the truck is being repaired, the driver can wait comfortably in our rest area.', 'okko' ); ?>
 						</p>
 					</li>
 					<?php endif; ?>
@@ -121,11 +118,11 @@ get_header();
 		<section data-att-coverage="" class="coverage">
 			<div class="coverage__container">
 				<h2 data-att-watcher="" data-att-watcher-once="" data-att-watcher-threshold="0.1"
-					class="coverage__title title reveal"><?php echo esc_html( okko_text( 'coverage_title', 'Where we provide roadside assistance' ) ); ?></h2>
+					class="coverage__title title reveal"><?php echo esc_html( okko_text( 'coverage_title', __( 'Where we provide roadside assistance', 'okko' ) ) ); ?></h2>
 				<div data-att-watcher="" data-att-watcher-once="" data-att-watcher-threshold="0.1"
 					class="coverage__body reveal">
 					<div class="coverage__area card">
-						<p class="title title--second"><?php echo esc_html( okko_text( 'coverage_area_title', 'Where we provide roadside assistance' ) ); ?></p>
+						<p class="title title--second"><?php echo esc_html( okko_text( 'coverage_area_title', __( 'Where we provide roadside assistance', 'okko' ) ) ); ?></p>
 						<ul class="coverage__list">
 							<?php if ( have_rows( 'coverage_places' ) ) : ?>
 								<?php while ( have_rows( 'coverage_places' ) ) : the_row(); ?>
@@ -145,7 +142,7 @@ get_header();
 										<use href="<?php echo esc_url( get_template_directory_uri() . '/assets/img/spritemap.svg#sprite-pin-small' ); ?>"></use>
 									</svg>
 								</span>
-								<span class="text text--muted">Perl and surrounding areas</span>
+								<span class="text text--muted"><?php esc_html_e( 'Perl and surrounding areas', 'okko' ); ?></span>
 							</li>
 							<li class="coverage__place">
 								<span class="coverage__pin">
@@ -153,7 +150,7 @@ get_header();
 										<use href="<?php echo esc_url( get_template_directory_uri() . '/assets/img/spritemap.svg#sprite-pin-small' ); ?>"></use>
 									</svg>
 								</span>
-								<span class="text text--muted">Trier and surrounding area</span>
+								<span class="text text--muted"><?php esc_html_e( 'Trier and surrounding area', 'okko' ); ?></span>
 							</li>
 							<li class="coverage__place">
 								<span class="coverage__pin">
@@ -169,7 +166,7 @@ get_header();
 										<use href="<?php echo esc_url( get_template_directory_uri() . '/assets/img/spritemap.svg#sprite-pin-small' ); ?>"></use>
 									</svg>
 								</span>
-								<span class="text text--muted">A8 motorway</span>
+								<span class="text text--muted"><?php esc_html_e( 'A8 motorway', 'okko' ); ?></span>
 							</li>
 							<li class="coverage__place">
 								<span class="coverage__pin">
@@ -177,7 +174,7 @@ get_header();
 										<use href="<?php echo esc_url( get_template_directory_uri() . '/assets/img/spritemap.svg#sprite-pin-small' ); ?>"></use>
 									</svg>
 								</span>
-								<span class="text text--muted">A64 motorway</span>
+								<span class="text text--muted"><?php esc_html_e( 'A64 motorway', 'okko' ); ?></span>
 							</li>
 							<li class="coverage__place">
 								<span class="coverage__pin">
@@ -185,7 +182,7 @@ get_header();
 										<use href="<?php echo esc_url( get_template_directory_uri() . '/assets/img/spritemap.svg#sprite-pin-small' ); ?>"></use>
 									</svg>
 								</span>
-								<span class="text text--muted">Luxembourg</span>
+								<span class="text text--muted"><?php esc_html_e( 'Luxembourg', 'okko' ); ?></span>
 							</li>
 							<li class="coverage__place">
 								<span class="coverage__pin">
@@ -193,7 +190,7 @@ get_header();
 										<use href="<?php echo esc_url( get_template_directory_uri() . '/assets/img/spritemap.svg#sprite-pin-small' ); ?>"></use>
 									</svg>
 								</span>
-								<span class="text text--muted">France</span>
+								<span class="text text--muted"><?php esc_html_e( 'France', 'okko' ); ?></span>
 							</li>
 							<li class="coverage__place">
 								<span class="coverage__pin">
@@ -201,7 +198,7 @@ get_header();
 										<use href="<?php echo esc_url( get_template_directory_uri() . '/assets/img/spritemap.svg#sprite-pin-small' ); ?>"></use>
 									</svg>
 								</span>
-								<span class="text text--muted">Switzerland</span>
+								<span class="text text--muted"><?php esc_html_e( 'Switzerland', 'okko' ); ?></span>
 							</li>
 							<li class="coverage__place">
 								<span class="coverage__pin">
@@ -209,7 +206,7 @@ get_header();
 										<use href="<?php echo esc_url( get_template_directory_uri() . '/assets/img/spritemap.svg#sprite-pin-small' ); ?>"></use>
 									</svg>
 								</span>
-								<span class="text text--muted">Belgium</span>
+								<span class="text text--muted"><?php esc_html_e( 'Belgium', 'okko' ); ?></span>
 							</li>
 							<li class="coverage__place">
 								<span class="coverage__pin">
@@ -217,7 +214,7 @@ get_header();
 										<use href="<?php echo esc_url( get_template_directory_uri() . '/assets/img/spritemap.svg#sprite-pin-small' ); ?>"></use>
 									</svg>
 								</span>
-								<span class="text text--muted">Netherlands</span>
+								<span class="text text--muted"><?php esc_html_e( 'Netherlands', 'okko' ); ?></span>
 							</li>
 							<li class="coverage__place">
 								<span class="coverage__pin">
@@ -225,7 +222,7 @@ get_header();
 										<use href="<?php echo esc_url( get_template_directory_uri() . '/assets/img/spritemap.svg#sprite-pin-small' ); ?>"></use>
 									</svg>
 								</span>
-								<span class="text text--muted">Spain</span>
+								<span class="text text--muted"><?php esc_html_e( 'Spain', 'okko' ); ?></span>
 							</li>
 							<li class="coverage__place">
 								<span class="coverage__pin">
@@ -233,7 +230,7 @@ get_header();
 										<use href="<?php echo esc_url( get_template_directory_uri() . '/assets/img/spritemap.svg#sprite-pin-small' ); ?>"></use>
 									</svg>
 								</span>
-								<span class="text text--muted">Italy</span>
+								<span class="text text--muted"><?php esc_html_e( 'Italy', 'okko' ); ?></span>
 							</li>
 							<?php endif; ?>
 						</ul>
@@ -242,10 +239,10 @@ get_header();
 					$contact_phone = okko_language_field( 'contact_phone', '+49 160 97322294', 'option' );
 					$contact_phone_number = preg_replace( '/\s+/', '', $contact_phone );
 					?>
-					<a class="coverage__call card" href="tel:<?php echo esc_attr( $contact_phone_number ); ?>" aria-label="<?php echo esc_attr( 'Call ' . $contact_phone ); ?>">
-						<span class="badge"><?php echo esc_html( okko_text( 'coverage_hotline_badge', '24/7 hotline' ) ); ?></span>
+					<a class="coverage__call card" href="tel:<?php echo esc_attr( $contact_phone_number ); ?>" aria-label="<?php echo esc_attr( sprintf( __( 'Call %s', 'okko' ), $contact_phone ) ); ?>">
+						<span class="badge"><?php echo esc_html( okko_text( 'coverage_hotline_badge', __( '24/7 hotline', 'okko' ) ) ); ?></span>
 						<span class="coverage__number title title--third"><?php echo esc_html( $contact_phone ); ?></span>
-						<span class="text text--muted"><?php echo nl2br( esc_html( okko_text( 'coverage_hotline_text', 'Call us as soon as you realize you can’t continue driving.' ) ) ); ?></span>
+						<span class="text text--muted"><?php echo nl2br( esc_html( okko_text( 'coverage_hotline_text', __( 'Call us as soon as you realize you can’t continue driving.', 'okko' ) ) ) ); ?></span>
 					</a>
 				</div>
 			</div>
@@ -256,23 +253,23 @@ get_header();
 			<div class="vehicles__container">
 				<div data-att-watcher="" data-att-watcher-once="" data-att-watcher-threshold="0.1"
 					class="vehicles__head reveal">
-					<h2 class="vehicles__title title"><?php echo esc_html( okko_text( 'vehicles_title', 'Most common breakdowns on the road' ) ); ?></h2>
+					<h2 class="vehicles__title title"><?php echo esc_html( okko_text( 'vehicles_title', __( 'Most common breakdowns on the road', 'okko' ) ) ); ?></h2>
 				</div>
 				<ul data-att-watcher="" data-att-watcher-once="" data-att-watcher-threshold="0.1"
 					class="vehicles__list reveal">
 					<?php
 					$vehicle_fallbacks = [
-						[ 'title' => 'Electronics repair and programming', 'text' => 'Control units, CPC, EBS, Actros keys, wiring, chip tuning', 'button' => 'Learn more' ],
-						[ 'title' => 'Pneumatics', 'text' => 'Truck and trailer pneumatic systems', 'button' => 'Learn more' ],
-						[ 'title' => 'Tire service and tires', 'text' => 'Truck and trailer tire replacement, tire repair and balancing', 'button' => 'Learn more' ],
-						[ 'title' => 'Brake repair', 'text' => 'Truck and trailer braking systems', 'button' => 'Learn more' ],
+						[ 'title' => __( 'Electronics repair and programming', 'okko' ), 'text' => __( 'Control units, CPC, EBS, Actros keys, wiring, chip tuning', 'okko' ), 'button' => __( 'Learn more', 'okko' ) ],
+						[ 'title' => __( 'Pneumatics', 'okko' ), 'text' => __( 'Truck and trailer pneumatic systems', 'okko' ), 'button' => __( 'Learn more', 'okko' ) ],
+						[ 'title' => __( 'Tire service and tires', 'okko' ), 'text' => __( 'Truck and trailer tire replacement, tire repair and balancing', 'okko' ), 'button' => __( 'Learn more', 'okko' ) ],
+						[ 'title' => __( 'Brake repair', 'okko' ), 'text' => __( 'Truck and trailer braking systems', 'okko' ), 'button' => __( 'Learn more', 'okko' ) ],
 					];
 					?>
 					<?php if ( have_rows( 'vehicle_items' ) ) : ?>
 						<?php $vehicle_index = 0; ?>
 						<?php while ( have_rows( 'vehicle_items' ) ) : the_row(); ?>
 							<?php
-							$vehicle_fallback = $vehicle_fallbacks[ $vehicle_index ] ?? [ 'title' => '', 'text' => '', 'button' => 'Learn more' ];
+							$vehicle_fallback = $vehicle_fallbacks[ $vehicle_index ] ?? [ 'title' => '', 'text' => '', 'button' => __( 'Learn more', 'okko' ) ];
 							$vehicle_title = get_sub_field( 'title' ) ?: $vehicle_fallback['title'];
 							$vehicle_text = get_sub_field( 'text' ) ?: $vehicle_fallback['text'];
 							$vehicle_link = get_sub_field( 'link' );
@@ -296,55 +293,55 @@ get_header();
 					<?php else : ?>
 					<li class="vehicles__card card card--hover-dark">
 						<div class="vehicles__body">
-							<h3 class="title title--third">Electronics repair and programming</h3>
-							<p class="text text--muted">Control units, CPC, EBS, Actros keys, wiring, chip tuning</p>
+							<h3 class="title title--third"><?php esc_html_e( 'Electronics repair and programming', 'okko' ); ?></h3>
+							<p class="text text--muted"><?php esc_html_e( 'Control units, CPC, EBS, Actros keys, wiring, chip tuning', 'okko' ); ?></p>
 						</div>
 						<a class="vehicles__button btn btn--blue btn--full" href="<?php echo esc_url( home_url( '/' ) ); ?>"
-							aria-label="Learn more: Electronics repair and programming">
+							aria-label="<?php esc_attr_e( 'Learn more: Electronics repair and programming', 'okko' ); ?>">
 							<svg class="icon" width="20" height="20" aria-hidden="true" focusable="false">
 								<use href="<?php echo esc_url( get_template_directory_uri() . '/assets/img/spritemap.svg#sprite-question' ); ?>"></use>
 							</svg>
-							<span>Learn more</span>
+							<span><?php esc_html_e( 'Learn more', 'okko' ); ?></span>
 						</a>
 					</li>
 					<li class="vehicles__card card card--hover-dark">
 						<div class="vehicles__body">
-							<h3 class="title title--third">Pneumatics</h3>
-							<p class="text text--muted">Truck and trailer pneumatic systems</p>
+							<h3 class="title title--third"><?php esc_html_e( 'Pneumatics', 'okko' ); ?></h3>
+							<p class="text text--muted"><?php esc_html_e( 'Truck and trailer pneumatic systems', 'okko' ); ?></p>
 						</div>
 						<a class="vehicles__button btn btn--blue btn--full" href="<?php echo esc_url( home_url( '/' ) ); ?>"
-							aria-label="Learn more: Pneumatics">
+							aria-label="<?php esc_attr_e( 'Learn more: Pneumatics', 'okko' ); ?>">
 							<svg class="icon" width="20" height="20" aria-hidden="true" focusable="false">
 								<use href="<?php echo esc_url( get_template_directory_uri() . '/assets/img/spritemap.svg#sprite-question' ); ?>"></use>
 							</svg>
-							<span>Learn more</span>
+							<span><?php esc_html_e( 'Learn more', 'okko' ); ?></span>
 						</a>
 					</li>
 					<li class="vehicles__card card card--hover-dark">
 						<div class="vehicles__body">
-							<h3 class="title title--third">Tire service and tires</h3>
-							<p class="text text--muted">Truck and trailer tire replacement, tire repair and balancing
+							<h3 class="title title--third"><?php esc_html_e( 'Tire service and tires', 'okko' ); ?></h3>
+							<p class="text text--muted"><?php esc_html_e( 'Truck and trailer tire replacement, tire repair and balancing', 'okko' ); ?>
 							</p>
 						</div>
 						<a class="vehicles__button btn btn--blue btn--full" href="<?php echo esc_url( home_url( '/' ) ); ?>"
-							aria-label="Learn more: Tire service and tires">
+							aria-label="<?php esc_attr_e( 'Learn more: Tire service and tires', 'okko' ); ?>">
 							<svg class="icon" width="20" height="20" aria-hidden="true" focusable="false">
 								<use href="<?php echo esc_url( get_template_directory_uri() . '/assets/img/spritemap.svg#sprite-question' ); ?>"></use>
 							</svg>
-							<span>Learn more</span>
+							<span><?php esc_html_e( 'Learn more', 'okko' ); ?></span>
 						</a>
 					</li>
 					<li class="vehicles__card card card--hover-dark">
 						<div class="vehicles__body">
-							<h3 class="title title--third">Brake repair</h3>
-							<p class="text text--muted">Truck and trailer braking systems</p>
+							<h3 class="title title--third"><?php esc_html_e( 'Brake repair', 'okko' ); ?></h3>
+							<p class="text text--muted"><?php esc_html_e( 'Truck and trailer braking systems', 'okko' ); ?></p>
 						</div>
 						<a class="vehicles__button btn btn--blue btn--full" href="<?php echo esc_url( home_url( '/' ) ); ?>"
-							aria-label="Learn more: Brake repair">
+							aria-label="<?php esc_attr_e( 'Learn more: Brake repair', 'okko' ); ?>">
 							<svg class="icon" width="20" height="20" aria-hidden="true" focusable="false">
 								<use href="<?php echo esc_url( get_template_directory_uri() . '/assets/img/spritemap.svg#sprite-question' ); ?>"></use>
 							</svg>
-							<span>Learn more</span>
+							<span><?php esc_html_e( 'Learn more', 'okko' ); ?></span>
 						</a>
 					</li>
 					<?php endif; ?>
@@ -355,9 +352,9 @@ get_header();
 		<?php if ( okko_section_is_visible( 'show_instructions' ) ) : ?>
 		<section data-att-instructions="" class="instructions">
 			<?php
-			$instructions_desktop_image = okko_img( 'instructions_desktop_image', get_template_directory_uri() . '/assets/img/roadside/before-arrive.webp', 'Mechanic in a blue cap tightening a wheel on a blue truck' );
-			$instructions_mobile_image = okko_img( 'instructions_mobile_image', get_template_directory_uri() . '/assets/img/roadside/before-arrive-mb.webp', 'Mechanic in a blue cap tightening a wheel on a blue truck' );
-			$instructions_image_alt = okko_text( 'instructions_image_alt', 'Mechanic in a blue cap tightening a wheel on a blue truck' );
+			$instructions_desktop_image = okko_img( 'instructions_desktop_image', get_template_directory_uri() . '/assets/img/roadside/before-arrive.webp', __( 'Mechanic in a blue cap tightening a wheel on a blue truck', 'okko' ) );
+			$instructions_mobile_image = okko_img( 'instructions_mobile_image', get_template_directory_uri() . '/assets/img/roadside/before-arrive-mb.webp', __( 'Mechanic in a blue cap tightening a wheel on a blue truck', 'okko' ) );
+			$instructions_image_alt = okko_text( 'instructions_image_alt', __( 'Mechanic in a blue cap tightening a wheel on a blue truck', 'okko' ) );
 			?>
 			<picture class="instructions__picture">
 				<source srcset="<?php echo esc_url( $instructions_desktop_image['url'] ); ?>" media="(min-width: 51.311em)" width="1074"
@@ -368,7 +365,7 @@ get_header();
 			<div class="instructions__container">
 				<div class="instructions__content">
 					<h2 data-att-watcher="" data-att-watcher-once="" data-att-watcher-threshold="0.1"
-						class="instructions__title title reveal"><?php echo esc_html( okko_text( 'instructions_title', 'Before we arrive' ) ); ?></h2>
+						class="instructions__title title reveal"><?php echo esc_html( okko_text( 'instructions_title', __( 'Before we arrive', 'okko' ) ) ); ?></h2>
 					<ol data-att-watcher="" data-att-watcher-once="" data-att-watcher-threshold="0.1"
 						class="instructions__list reveal">
 						<?php if ( have_rows( 'instruction_items' ) ) : ?>
@@ -383,25 +380,22 @@ get_header();
 						<?php else : ?>
 						<li class="instructions__card card">
 							<span class="badge" aria-hidden="true">1</span>
-							<p class="title title--third">Set up a warning triangle and turn on your hazard lights.</p>
+							<p class="title title--third"><?php esc_html_e( 'Set up a warning triangle and turn on your hazard lights.', 'okko' ); ?></p>
 						</li>
 						<li class="instructions__card card">
 							<span class="badge" aria-hidden="true">2</span>
-							<p class="title title--third">Have the following details ready: make, model, license plate
-								number.</p>
+							<p class="title title--third"><?php esc_html_e( 'Have the following details ready: make, model, license plate number.', 'okko' ); ?></p>
 						</li>
 						<li class="instructions__card card">
 							<span class="badge" aria-hidden="true">3</span>
 							<p class="title title--third">
-								Tell us your exact location — motorway, direction of travel, kilometer marker, or
-								nearest exit.
+								<?php esc_html_e( 'Tell us your exact location — motorway, direction of travel, kilometer marker, or nearest exit.', 'okko' ); ?>
 							</p>
 						</li>
 						<li class="instructions__card card">
 							<span class="badge" aria-hidden="true">4</span>
 							<p class="title title--third">
-								Describe what happened: which warning lights are on, any unusual sounds, and when the
-								problem started.
+								<?php esc_html_e( 'Describe what happened: which warning lights are on, any unusual sounds, and when the problem started.', 'okko' ); ?>
 							</p>
 						</li>
 						<?php endif; ?>
@@ -414,7 +408,7 @@ get_header();
 		<section data-att-faq="" class="faq faq--center">
 			<div class="faq__container">
 				<h2 data-att-watcher="" data-att-watcher-once="" data-att-watcher-threshold="0.1"
-					class="faq__title title reveal"><?php echo esc_html( okko_text( 'faq_title', 'Frequently Asked Questions' ) ); ?></h2>
+					class="faq__title title reveal"><?php echo esc_html( okko_text( 'faq_title', __( 'Frequently Asked Questions', 'okko' ) ) ); ?></h2>
 				<div data-att-spollers="" data-att-watcher="" data-att-watcher-once="" data-att-watcher-threshold="0.1"
 					class="faq__list reveal">
 					<?php if ( have_rows( 'faq_items' ) ) : ?>
@@ -432,39 +426,36 @@ get_header();
 					<?php else : ?>
 					<details class="faq__item" data-att-spollers-open="" open>
 						<summary class="faq__question">
-							<h3 class="faq__question-text title title--third">How long will it take you to arrive?</h3>
+							<h3 class="faq__question-text title title--third"><?php esc_html_e( 'How long will it take you to arrive?', 'okko' ); ?></h3>
 							<span class="faq__toggle" aria-hidden="true"></span>
 						</summary>
 						<div class="faq__answer text text--muted">
-							It depends on where you are and what’s wrong with the vehicle. We’ll give you an estimated
-							arrival time over the phone.
+							<?php esc_html_e( 'It depends on where you are and what’s wrong with the vehicle. We’ll give you an estimated arrival time over the phone.', 'okko' ); ?>
 						</div>
 					</details>
 					<details class="faq__item">
 						<summary class="faq__question">
-							<h3 class="faq__question-text title title--third">How much does the call-out cost?</h3>
+							<h3 class="faq__question-text title title--third"><?php esc_html_e( 'How much does the call-out cost?', 'okko' ); ?></h3>
 							<span class="faq__toggle" aria-hidden="true"></span>
 						</summary>
 						<div class="faq__answer text text--muted">
-							We’ll tell you the cost over the phone before we come out. No unexpected charges on-site.
+							<?php esc_html_e( 'We’ll tell you the cost over the phone before we come out. No unexpected charges on-site.', 'okko' ); ?>
 						</div>
 					</details>
 					<details class="faq__item">
 						<summary class="faq__question">
-							<h3 class="faq__question-text title title--third">Do you work at night and on weekends?</h3>
+							<h3 class="faq__question-text title title--third"><?php esc_html_e( 'Do you work at night and on weekends?', 'okko' ); ?></h3>
 							<span class="faq__toggle" aria-hidden="true"></span>
 						</summary>
-						<div class="faq__answer text text--muted">Yes. Our phone line is available 24/7, seven days a
-							week.</div>
+						<div class="faq__answer text text--muted"><?php esc_html_e( 'Yes. Our phone line is available 24/7, seven days a week.', 'okko' ); ?></div>
 					</details>
 					<details class="faq__item">
 						<summary class="faq__question">
-							<h3 class="faq__question-text title title--third">What if a spare part is needed?</h3>
+							<h3 class="faq__question-text title title--third"><?php esc_html_e( 'What if a spare part is needed?', 'okko' ); ?></h3>
 							<span class="faq__toggle" aria-hidden="true"></span>
 						</summary>
 						<div class="faq__answer text text--muted">
-							Our technician carries the most commonly needed parts. If a specific part is required, we’ll
-							let you know how quickly we can get it.
+							<?php esc_html_e( 'Our technician carries the most commonly needed parts. If a specific part is required, we’ll let you know how quickly we can get it.', 'okko' ); ?>
 						</div>
 					</details>
 					<?php endif; ?>
@@ -483,9 +474,9 @@ get_header();
 								<use href="<?php echo esc_url( get_template_directory_uri() . '/assets/img/spritemap.svg#sprite-contact-us' ); ?>"></use>
 							</svg>
 						</span>
-						<span class="section-label__text"><?php echo esc_html( okko_text( 'request_label', 'Contacts' ) ); ?></span>
+						<span class="section-label__text"><?php echo esc_html( okko_text( 'request_label', __( 'Contacts', 'okko' ) ) ); ?></span>
 					</span>
-					<h2 class="title"><?php echo esc_html( okko_text( 'request_title', 'Call us or submit a request' ) ); ?></h2>
+					<h2 class="title"><?php echo esc_html( okko_text( 'request_title', __( 'Call us or submit a request', 'okko' ) ) ); ?></h2>
 				</div>
 				<?php get_template_part( 'template-parts/request-card', null, array( 'request_type' => 'roadside' ) ); ?>
 			</div>

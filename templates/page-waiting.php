@@ -9,9 +9,9 @@ get_header();
         <?php if ( okko_section_is_visible( 'show_hero' ) ) : ?>
         <section data-att-hero="" class="hero">
             <?php
-            $hero_desktop_image = okko_img( 'hero_desktop_image', get_template_directory_uri() . '/assets/img/hero/waiting-area.webp', 'Driver lounge with a kitchenette, a table and chairs at OKKO-Service' );
-            $hero_mobile_image = okko_img( 'hero_mobile_image', get_template_directory_uri() . '/assets/img/hero/waiting-area-mb.webp', 'Driver lounge with a kitchenette, a table and chairs at OKKO-Service' );
-            $hero_image_alt = okko_text( 'hero_image_alt', 'Driver lounge with a kitchenette, a table and chairs at OKKO-Service' );
+            $hero_desktop_image = okko_img( 'hero_desktop_image', get_template_directory_uri() . '/assets/img/hero/waiting-area.webp', __( 'Driver lounge with a kitchenette, a table and chairs at OKKO-Service', 'okko' ) );
+            $hero_mobile_image = okko_img( 'hero_mobile_image', get_template_directory_uri() . '/assets/img/hero/waiting-area-mb.webp', __( 'Driver lounge with a kitchenette, a table and chairs at OKKO-Service', 'okko' ) );
+            $hero_image_alt = okko_text( 'hero_image_alt', __( 'Driver lounge with a kitchenette, a table and chairs at OKKO-Service', 'okko' ) );
             ?>
             <div class="hero__frame">
                 <picture class="hero__picture">
@@ -22,9 +22,9 @@ get_header();
                 </picture>
                 <div class="hero__container">
                     <div class="hero__card card card--sm">
-                        <h1 class="hero__title title"><?php echo esc_html( okko_text( 'hero_title', 'A Place to Wait During Repairs' ) ); ?></h1>
+                        <h1 class="hero__title title"><?php echo esc_html( okko_text( 'hero_title', __( 'A Place to Wait During Repairs', 'okko' ) ) ); ?></h1>
                         <p class="hero__text text text--muted">
-                            <?php echo nl2br( esc_html( okko_text( 'hero_text', 'The vehicle is in the service bay — and the driver doesn’t have to wonder where to go or where to leave their belongings.' ) ) ); ?>
+                            <?php echo nl2br( esc_html( okko_text( 'hero_text', __( 'The vehicle is in the service bay — and the driver doesn’t have to wonder where to go or where to leave their belongings.', 'okko' ) ) ) ); ?>
                         </p>
                     </div>
                 </div>
@@ -41,10 +41,10 @@ get_header();
                         <?php while ( have_rows( 'facility_items' ) ) : the_row(); ?>
                             <?php
                             $facility_fallbacks = [
-                                [ 'desktop' => 'parking.webp', 'mobile' => 'parking-600.webp', 'alt' => 'Truck parking on the OKKO-Service premises', 'title' => 'Parking', 'text' => 'Space for trucks and trailers on the service center premises.' ],
-                                [ 'desktop' => 'lounge.webp', 'mobile' => 'lounge-600.webp', 'alt' => 'Lounge area for drivers at OKKO-Service', 'title' => 'Rest Area', 'text' => 'A comfortable place to wait during repairs.' ],
-                                [ 'desktop' => 'shower.webp', 'mobile' => 'shower-600.webp', 'alt' => 'Shower room for drivers at OKKO-Service', 'title' => 'Shower', 'text' => 'Clean and convenient for drivers.' ],
-                                [ 'desktop' => 'kitchen.webp', 'mobile' => 'kitchen-600.webp', 'alt' => 'Kitchen with coffee for drivers at OKKO-Service', 'title' => 'Coffee', 'text' => 'Free drinks for our customers.' ],
+                                [ 'desktop' => 'parking.webp', 'mobile' => 'parking-600.webp', 'alt' => __( 'Truck parking on the OKKO-Service premises', 'okko' ), 'title' => __( 'Parking', 'okko' ), 'text' => __( 'Space for trucks and trailers on the service center premises.', 'okko' ) ],
+                                [ 'desktop' => 'lounge.webp', 'mobile' => 'lounge-600.webp', 'alt' => __( 'Lounge area for drivers at OKKO-Service', 'okko' ), 'title' => __( 'Rest Area', 'okko' ), 'text' => __( 'A comfortable place to wait during repairs.', 'okko' ) ],
+                                [ 'desktop' => 'shower.webp', 'mobile' => 'shower-600.webp', 'alt' => __( 'Shower room for drivers at OKKO-Service', 'okko' ), 'title' => __( 'Shower', 'okko' ), 'text' => __( 'Clean and convenient for drivers.', 'okko' ) ],
+                                [ 'desktop' => 'kitchen.webp', 'mobile' => 'kitchen-600.webp', 'alt' => __( 'Kitchen with coffee for drivers at OKKO-Service', 'okko' ), 'title' => __( 'Coffee', 'okko' ), 'text' => __( 'Free drinks for our customers.', 'okko' ) ],
                             ];
                             $facility_fallback = $facility_fallbacks[ $facility_index ] ?? [ 'desktop' => 'parking.webp', 'mobile' => 'parking-600.webp', 'alt' => '', 'title' => '', 'text' => '' ];
                             $facility_desktop = get_sub_field( 'desktop_image' );
@@ -73,13 +73,12 @@ get_header();
                             <source media="(max-width: 600px)" srcset="./assets/img/waiting/parking-600.webp"
                                 type="image/webp">
                             <img class="facilities__image ibg" width="853" height="1280"
-                                alt="Truck parking on the OKKO-Service premises" loading="lazy"
+                                alt="<?php esc_attr_e( 'Truck parking on the OKKO-Service premises', 'okko' ); ?>" loading="lazy"
                                 src="./assets/img/waiting/parking.webp">
                         </picture>
                         <div class="facilities__body">
-                            <h2 class="facilities__title title">Parking</h2>
-                            <p class="facilities__text text">Space for trucks and trailers on the service center
-                                premises.</p>
+                            <h2 class="facilities__title title"><?php esc_html_e( 'Parking', 'okko' ); ?></h2>
+                            <p class="facilities__text text"><?php esc_html_e( 'Space for trucks and trailers on the service center premises.', 'okko' ); ?></p>
                         </div>
                     </div>
                     <div class="facilities__tile">
@@ -87,12 +86,12 @@ get_header();
                             <source media="(max-width: 600px)" srcset="./assets/img/waiting/lounge-600.webp"
                                 type="image/webp">
                             <img class="facilities__image ibg" width="853" height="1280"
-                                alt="Lounge area for drivers at OKKO-Service" loading="lazy"
+                                alt="<?php esc_attr_e( 'Lounge area for drivers at OKKO-Service', 'okko' ); ?>" loading="lazy"
                                 src="./assets/img/waiting/lounge.webp">
                         </picture>
                         <div class="facilities__body">
-                            <h2 class="facilities__title title">Rest Area</h2>
-                            <p class="facilities__text text">A comfortable place to wait during repairs.</p>
+                            <h2 class="facilities__title title"><?php esc_html_e( 'Rest Area', 'okko' ); ?></h2>
+                            <p class="facilities__text text"><?php esc_html_e( 'A comfortable place to wait during repairs.', 'okko' ); ?></p>
                         </div>
                     </div>
                     <div class="facilities__tile">
@@ -100,12 +99,12 @@ get_header();
                             <source media="(max-width: 600px)" srcset="./assets/img/waiting/shower-600.webp"
                                 type="image/webp">
                             <img class="facilities__image ibg" width="1280" height="854"
-                                alt="Shower room for drivers at OKKO-Service" loading="lazy"
+                                alt="<?php esc_attr_e( 'Shower room for drivers at OKKO-Service', 'okko' ); ?>" loading="lazy"
                                 src="./assets/img/waiting/shower.webp">
                         </picture>
                         <div class="facilities__body">
-                            <h2 class="facilities__title title">Shower</h2>
-                            <p class="facilities__text text">Clean and convenient for drivers.</p>
+                            <h2 class="facilities__title title"><?php esc_html_e( 'Shower', 'okko' ); ?></h2>
+                            <p class="facilities__text text"><?php esc_html_e( 'Clean and convenient for drivers.', 'okko' ); ?></p>
                         </div>
                     </div>
                     <div class="facilities__tile">
@@ -113,12 +112,12 @@ get_header();
                             <source media="(max-width: 600px)" srcset="./assets/img/waiting/kitchen-600.webp"
                                 type="image/webp">
                             <img class="facilities__image ibg" width="1280" height="853"
-                                alt="Kitchen with coffee for drivers at OKKO-Service" loading="lazy"
+                                alt="<?php esc_attr_e( 'Kitchen with coffee for drivers at OKKO-Service', 'okko' ); ?>" loading="lazy"
                                 src="./assets/img/waiting/kitchen.webp">
                         </picture>
                         <div class="facilities__body">
-                            <h2 class="facilities__title title">Coffee</h2>
-                            <p class="facilities__text text">Free drinks for our customers.</p>
+                            <h2 class="facilities__title title"><?php esc_html_e( 'Coffee', 'okko' ); ?></h2>
+                            <p class="facilities__text text"><?php esc_html_e( 'Free drinks for our customers.', 'okko' ); ?></p>
                         </div>
                     </div>
                     <?php endif; ?>
@@ -137,17 +136,17 @@ get_header();
                     $contact_phone_number = preg_replace( '/\s+/', '', $contact_phone );
                     ?>
                     <a class="card request__call card--dark" href="tel:<?php echo esc_attr( $contact_phone_number ); ?>"
-                        aria-label="<?php echo esc_attr( 'Call ' . $contact_phone ); ?>">
-                        <span class="badge"><?php echo esc_html( okko_text( 'request_call_badge', 'Faster — by phone' ) ); ?></span>
+                        aria-label="<?php echo esc_attr( sprintf( __( 'Call %s', 'okko' ), $contact_phone ) ); ?>">
+                        <span class="badge"><?php echo esc_html( okko_text( 'request_call_badge', __( 'Faster — by phone', 'okko' ) ) ); ?></span>
                         <span class="request__number title title--third"><?php echo esc_html( $contact_phone ); ?></span>
                         <span class="text text--muted">
-                            <?php echo nl2br( esc_html( okko_text( 'request_call_text', 'Not all drivers fill out forms from the cab. Give us a call — we’re available 24/7.' ) ) ); ?>
+                            <?php echo nl2br( esc_html( okko_text( 'request_call_text', __( 'Not all drivers fill out forms from the cab. Give us a call — we’re available 24/7.', 'okko' ) ) ) ); ?>
                         </span>
                     </a>
                     <div class="card request__next">
-                        <h2 class="title title--third"><?php echo esc_html( okko_text( 'request_next_title', 'What happens next' ) ); ?></h2>
+                        <h2 class="title title--third"><?php echo esc_html( okko_text( 'request_next_title', __( 'What happens next', 'okko' ) ) ); ?></h2>
                         <p class="text text--muted">
-                            <?php echo nl2br( esc_html( okko_text( 'request_next_text', 'We’ll call you back during business hours, arrange the date and time of your visit, tell you what to bring, and give you an estimate of how long the repair will take.' ) ) ); ?>
+                            <?php echo nl2br( esc_html( okko_text( 'request_next_text', __( 'We’ll call you back during business hours, arrange the date and time of your visit, tell you what to bring, and give you an estimate of how long the repair will take.', 'okko' ) ) ) ); ?>
                         </p>
                     </div>
                 </div>

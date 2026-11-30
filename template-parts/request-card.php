@@ -14,10 +14,10 @@ $form_available = $form_id && shortcode_exists( 'contact-form-7' );
         <?php elseif ( current_user_can( 'edit_posts' ) ) : ?>
             <p><?php echo esc_html__( 'Request form unavailable. Check Contact Form 7 and the form settings.', 'okko' ); ?></p>
         <?php endif; ?>
-        <p class="request__note text text--muted"><?php echo esc_html( okko_language_field( 'request_note', 'We’ll call you back and provide an estimated cost before work begins.', 'option' ) ); ?></p>
+        <p class="request__note text text--muted"><?php echo esc_html( okko_language_field( 'request_note', __( 'We’ll call you back and provide an estimated cost before work begins.', 'okko' ), 'option' ) ); ?></p>
     </div>
     <div data-att-form-message="" class="request__success" role="status" tabindex="-1">
-        <p class="title title--second"><?php echo esc_html( okko_language_field( 'request_success_title', 'Thank you!', 'option' ) ); ?></p>
-        <p class="text text--muted"><?php echo esc_html( okko_language_field( 'request_success_text', 'We’ll call you back soon.', 'option' ) ); ?></p>
+        <p class="title title--second"><?php echo esc_html( okko_language_field( 'request_success_title', __( 'Thank you!', 'okko' ), 'option' ) ); ?></p>
+        <p class="text text--muted"><?php echo esc_html( okko_language_field( 'request_success_text', __( 'We’ll call you back soon.', 'okko' ), 'option' ) ); ?></p>
     </div>
 </div>

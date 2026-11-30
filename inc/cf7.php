@@ -63,7 +63,7 @@ function okko_cf7_select( $tag ) {
 	}
 	$error = wpcf7_get_validation_error( $tag->name );
 	$options = okko_cf7_select_options( $tag );
-	$hangover = wpcf7_get_hangover( $tag->name );
+	$hangover = okko_cf7_single_value( wpcf7_get_hangover( $tag->name ) );
 	$html = '';
 	foreach ( $options as $option ) {
 		$is_selected = $option['placeholder'] ? ( null === $hangover || '' === $hangover ) : $hangover === $option['value'];
@@ -97,16 +97,25 @@ function okko_cf7_consent( $tag ) {
 }
 
 function okko_cf7_submit( $tag ) {
-	$label = isset( $tag->values[0] ) ? $tag->values[0] : 'Send request';
+	$label = isset( $tag->values[0] ) ? $tag->values[0] : __( 'Send request', 'okko' );
 	return sprintf(
 		'<span class="wpcf7-form-control-wrap" data-name="submit"><button class="request__submit btn btn--blue btn--full wpcf7-form-control" type="submit" aria-label="%1$s"><span>%2$s</span><svg class="icon" width="21" height="6" aria-hidden="true" focusable="false"><use href="%3$s"></use></svg></button></span>',
 		esc_attr( $label ), esc_html( $label ), esc_url( get_template_directory_uri() . '/assets/img/spritemap.svg#sprite-arrow' )
 	);
 }
 
+function okko_cf7_single_value( $value ) {
+	// CF7 casts values of 'selectable-values' tags to an array.
+	if ( is_array( $value ) ) {
+		$value = array_values( array_filter( $value, 'is_string' ) );
+		return 1 === count( $value ) ? $value[0] : ( empty( $value ) ? '' : null );
+	}
+	return $value;
+}
+
 function okko_cf7_validate( $result, $tag ) {
 	$submission = WPCF7_Submission::get_instance();
-	$value = $submission ? $submission->get_posted_data( $tag->name ) : null;
+	$value = $submission ? okko_cf7_single_value( $submission->get_posted_data( $tag->name ) ) : null;
 	$valid = is_string( $value ) && '' !== $value;
 	$message = 'invalid_required';
 	if ( 'okko_type' === $tag->basetype ) {

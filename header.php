@@ -12,7 +12,7 @@
         type="font/woff2" crossorigin="anonymous">
     <link rel="shortcut icon" href="<?php echo get_template_directory_uri(); ?>/assets/img/favicon.ico">
     <meta name="description"
-        content="OKKO-Service in Perl: truck, trailer and car transporter repair, advanced truck electronics and 24/7 roadside assistance on the A8 and A64.">
+        content="<?php esc_attr_e( 'OKKO-Service in Perl: truck, trailer and car transporter repair, advanced truck electronics and 24/7 roadside assistance on the A8 and A64.', 'okko' ); ?>">
     <title>OKKO | <?php wp_title(); ?><?php if (wp_title('', false)) {
           echo ' | ';
       } ?><?php bloginfo('name'); ?></title>
@@ -74,62 +74,57 @@
                             <?php else : ?>
                             <ul class="menu__list">
                                 <li class="menu__item menu__item--sub">
-                                    <a href="/services/" class="menu__link" aria-label="Services"
-                                        aria-expanded="false" aria-controls="header-services">Services</a>
+                                    <a href="/services/" class="menu__link" aria-label="<?php esc_attr_e( 'Services', 'okko' ); ?>"
+                                        aria-expanded="false" aria-controls="header-services"><?php esc_html_e( 'Services', 'okko' ); ?></a>
                                     <ul class="menu__sub" id="header-services" hidden>
                                         <li>
-                                            <a href="/engine/" class="menu__sublink" aria-label="Engine Repair">Engine
-                                                Repair</a>
+                                            <a href="/engine/" class="menu__sublink" aria-label="<?php esc_attr_e( 'Engine Repair', 'okko' ); ?>"><?php esc_html_e( 'Engine Repair', 'okko' ); ?></a>
                                         </li>
                                         <li>
                                             <a href="/suspension/" class="menu__sublink"
-                                                aria-label="Suspension Diagnostics and Repair">Suspension Diagnostics
-                                                and Repair</a>
+                                                aria-label="<?php esc_attr_e( 'Suspension Diagnostics and Repair', 'okko' ); ?>"><?php esc_html_e( 'Suspension Diagnostics and Repair', 'okko' ); ?></a>
                                         </li>
                                         <li>
                                             <a href="/transmission/" class="menu__sublink"
-                                                aria-label="Gearboxes, Clutches and Transmissions">Gearboxes, Clutches
-                                                and Transmissions</a>
+                                                aria-label="<?php esc_attr_e( 'Gearboxes, Clutches and Transmissions', 'okko' ); ?>"><?php esc_html_e( 'Gearboxes, Clutches and Transmissions', 'okko' ); ?></a>
                                         </li>
                                         <li>
                                             <a href="/pneumatics/" class="menu__sublink"
-                                                aria-label="Pneumatics">Pneumatics</a>
+                                                aria-label="<?php esc_attr_e( 'Pneumatics', 'okko' ); ?>"><?php esc_html_e( 'Pneumatics', 'okko' ); ?></a>
                                         </li>
                                         <li>
                                             <a href="/hydraulics/" class="menu__sublink"
-                                                aria-label="Hydraulics">Hydraulics</a>
+                                                aria-label="<?php esc_attr_e( 'Hydraulics', 'okko' ); ?>"><?php esc_html_e( 'Hydraulics', 'okko' ); ?></a>
                                         </li>
                                         <li>
                                             <a href="/cooling/" class="menu__sublink"
-                                                aria-label="Cooling System">Cooling System</a>
+                                                aria-label="<?php esc_attr_e( 'Cooling System', 'okko' ); ?>"><?php esc_html_e( 'Cooling System', 'okko' ); ?></a>
                                         </li>
                                         <li>
                                             <a href="/services/" class="menu__all btn btn--blue"
-                                                aria-label="View all services">
+                                                aria-label="<?php esc_attr_e( 'View all services', 'okko' ); ?>">
                                                 <svg class="icon" width="20" height="20" aria-hidden="true"
                                                     focusable="false">
                                                     <use
                                                         href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-eye-scan">
                                                     </use>
                                                 </svg>
-                                                View all services
+                                                <?php esc_html_e( 'View all services', 'okko' ); ?>
                                             </a>
                                         </li>
                                     </ul>
                                 </li>
                                 <li class="menu__item">
-                                    <a href="/roadside/" class="menu__link" aria-label="24/7 Assistance">24/7
-                                        Assistance</a>
+                                    <a href="/roadside/" class="menu__link" aria-label="<?php esc_attr_e( '24/7 Assistance', 'okko' ); ?>"><?php esc_html_e( '24/7 Assistance', 'okko' ); ?></a>
                                 </li>
                                 <li class="menu__item">
-                                    <a href="/fleet/" class="menu__link" aria-label="For Businesses">For
-                                        Businesses</a>
+                                    <a href="/fleet/" class="menu__link" aria-label="<?php esc_attr_e( 'For Businesses', 'okko' ); ?>"><?php esc_html_e( 'For Businesses', 'okko' ); ?></a>
                                 </li>
                                 <li class="menu__item">
-                                    <a href="/about/" class="menu__link" aria-label="About Us">About Us</a>
+                                    <a href="/about/" class="menu__link" aria-label="<?php esc_attr_e( 'About Us', 'okko' ); ?>"><?php esc_html_e( 'About Us', 'okko' ); ?></a>
                                 </li>
                                 <li class="menu__item">
-                                    <a href="/contacts/" class="menu__link" aria-label="Contacts">Contacts</a>
+                                    <a href="/contacts/" class="menu__link" aria-label="<?php esc_attr_e( 'Contacts', 'okko' ); ?>"><?php esc_html_e( 'Contacts', 'okko' ); ?></a>
                                 </li>
                             </ul>
                             <?php endif; ?>

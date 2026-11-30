@@ -20,10 +20,10 @@
             $contact_directions_link = is_array($contact_directions_field) && !empty($contact_directions_field['url'])
                 ? [
                     'url' => $contact_directions_field['url'],
-                    'title' => $contact_directions_field['title'] ?: 'Get directions',
+                    'title' => $contact_directions_field['title'] ?: __( 'Get directions', 'okko' ),
                     'target' => $contact_directions_field['target'] ?: '_self',
                 ]
-                : ['url' => $contact_directions_url, 'title' => 'Get directions', 'target' => '_blank'];
+                : ['url' => $contact_directions_url, 'title' => __( 'Get directions', 'okko' ), 'target' => '_blank'];
             ?>
             <address class="footer__card">
                 <ul class="footer__info">
@@ -37,9 +37,9 @@
                         </span>
                         <span class="footer__info-body">
                             <a class="footer__info-value link" href="tel:<?php echo esc_attr($contact_phone_url); ?>"
-                                aria-label="<?php echo esc_attr('Call OKKO-Service: ' . $contact_phone); ?>"><?php echo esc_html($contact_phone); ?></a>
+                                aria-label="<?php echo esc_attr(sprintf(__('Call OKKO-Service: %s', 'okko'), $contact_phone)); ?>"><?php echo esc_html($contact_phone); ?></a>
                             <span
-                                class="footer__info-note text text--caption text--muted"><?php echo esc_html(okko_language_field('contact_phone_caption', '24/7, 7 days a week', 'option')); ?></span>
+                                class="footer__info-note text text--caption text--muted"><?php echo esc_html(okko_language_field('contact_phone_caption', __( '24/7, 7 days a week', 'okko' ), 'option')); ?></span>
                         </span>
                     </li>
                     <li class="footer__info-item">
@@ -65,9 +65,9 @@
                         </span>
                         <span class="footer__info-body">
                             <span
-                                class="footer__info-value"><?php echo esc_html(okko_language_field('contact_opening_hours', 'Mon–Fri 08:00–18:00', 'option')); ?></span>
+                                class="footer__info-value"><?php echo esc_html(okko_language_field('contact_opening_hours', __( 'Mon–Fri 08:00–18:00', 'okko' ), 'option')); ?></span>
                             <span
-                                class="footer__info-note text text--caption text--muted"><?php echo esc_html(okko_language_field('contact_opening_hours_caption', 'Emergency assistance — 24/7, 7 days a week.', 'option')); ?></span>
+                                class="footer__info-note text text--caption text--muted"><?php echo esc_html(okko_language_field('contact_opening_hours_caption', __( 'Emergency assistance — 24/7, 7 days a week.', 'okko' ), 'option')); ?></span>
                         </span>
                     </li>
                     <li class="footer__info-item">
@@ -80,7 +80,7 @@
                         </span>
                         <span class="footer__info-body">
                             <span
-                                class="footer__info-value"><?php echo esc_html(okko_language_field('contact_directions_note', 'Exit 8 A8 (Saarbrücken–Luxembourg), 14 km from A64', 'option')); ?></span>
+                                class="footer__info-value"><?php echo esc_html(okko_language_field('contact_directions_note', __( 'Exit 8 A8 (Saarbrücken–Luxembourg), 14 km from A64', 'okko' ), 'option')); ?></span>
                         </span>
                     </li>
                     <li class="footer__info-item">
@@ -99,11 +99,11 @@
                 </ul>
             </address>
             <div class="footer__map" data-footer-map="<?php echo esc_url($contact_map_url); ?>"
-                data-footer-map-title="Map: OKKO-Service, Trierer Str. 51, 66706 Perl"></div>
+                data-footer-map-title="<?php echo esc_attr(sprintf(__('Map: OKKO-Service, %s', 'okko'), okko_language_field('contact_address', 'Trierer Str. 51, 66706 Perl', 'option'))); ?>"></div>
             <a class="footer__directions btn btn--yellow btn--full"
                 href="<?php echo esc_url($contact_directions_link['url']); ?>"
-                target="<?php echo esc_attr($contact_directions_target); ?>" rel="noopener noreferrer"
-                aria-label="<?php echo esc_attr($contact_directions_link['title'] . ' to OKKO-Service in Google Maps'); ?>">
+                target="<?php echo esc_attr($contact_directions_link['target']); ?>" rel="noopener noreferrer"
+                aria-label="<?php echo esc_attr(sprintf(__('%s to OKKO-Service in Google Maps', 'okko'), $contact_directions_link['title'])); ?>">
                 <svg class="icon" width="14" height="18" aria-hidden="true" focusable="false">
                     <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-pin-small">
                     </use>
@@ -113,8 +113,8 @@
         </div>
         <div data-att-watcher="" data-att-watcher-once="" class="footer__body reveal">
             <div class="footer__menus">
-                <nav class="footer__group footer__group--services" aria-label="Services">
-                    <p class="footer__label badge badge--yellow">Services</p>
+                <nav class="footer__group footer__group--services" aria-label="<?php esc_attr_e( 'Services', 'okko' ); ?>">
+                    <p class="footer__label badge badge--yellow"><?php esc_html_e( 'Services', 'okko' ); ?></p>
                     <?php if (has_nav_menu('footer_services')): ?>
                         <?php
                         $services_template_pages = get_posts([
@@ -136,7 +136,7 @@
                         if (!$all_services_url) {
                             $all_services_url = home_url('/');
                         }
-                        $all_services_item = '<li class="footer__item"><a class="footer__link footer__link--more link text" href="' . esc_url($all_services_url) . '" aria-label="All services"><span>All services</span><svg class="icon" width="21" height="6" aria-hidden="true" focusable="false"><use href="' . esc_url(get_template_directory_uri() . '/assets/img/spritemap.svg#sprite-arrow') . '"></use></svg></a></li>';
+                        $all_services_item = '<li class="footer__item"><a class="footer__link footer__link--more link text" href="' . esc_url($all_services_url) . '" aria-label="' . esc_attr__('All services', 'okko') . '"><span>' . esc_html__('All services', 'okko') . '</span><svg class="icon" width="21" height="6" aria-hidden="true" focusable="false"><use href="' . esc_url(get_template_directory_uri() . '/assets/img/spritemap.svg#sprite-arrow') . '"></use></svg></a></li>';
                         $services_menu = wp_nav_menu([
                             'theme_location' => 'footer_services',
                             'container' => false,
@@ -156,41 +156,38 @@
                     <ul class="footer__list">
                         <li class="footer__item">
                             <a class="footer__link link text" href="electronics.html"
-                                aria-label="Truck electronics repair">Truck electronics repair</a>
+                                aria-label="<?php esc_attr_e( 'Truck electronics repair', 'okko' ); ?>"><?php esc_html_e( 'Truck electronics repair', 'okko' ); ?></a>
                         </li>
                         <li class="footer__item">
                             <a class="footer__link link text" href="diagnostics.html"
-                                aria-label="Computer diagnostics">Computer diagnostics</a>
+                                aria-label="<?php esc_attr_e( 'Computer diagnostics', 'okko' ); ?>"><?php esc_html_e( 'Computer diagnostics', 'okko' ); ?></a>
                         </li>
                         <li class="footer__item">
-                            <a class="footer__link link text" href="engine.html" aria-label="Engine repair">Engine
-                                repair</a>
+                            <a class="footer__link link text" href="engine.html" aria-label="<?php esc_attr_e( 'Engine repair', 'okko' ); ?>"><?php esc_html_e( 'Engine repair', 'okko' ); ?></a>
                         </li>
                         <li class="footer__item">
-                            <a class="footer__link link text" href="brakes.html" aria-label="Brake repair">Brake
-                                repair</a>
+                            <a class="footer__link link text" href="brakes.html" aria-label="<?php esc_attr_e( 'Brake repair', 'okko' ); ?>"><?php esc_html_e( 'Brake repair', 'okko' ); ?></a>
                         </li>
                         <li class="footer__item">
                             <a class="footer__link link text" href="suspension.html"
-                                aria-label="Suspension diagnostics and repair">Suspension diagnostics and repair</a>
+                                aria-label="<?php esc_attr_e( 'Suspension diagnostics and repair', 'okko' ); ?>"><?php esc_html_e( 'Suspension diagnostics and repair', 'okko' ); ?></a>
                         </li>
                         <li class="footer__item">
                             <a class="footer__link link text" href="transmission.html"
-                                aria-label="Gearboxes, clutches and transmissions">Gearboxes, clutches and
-                                transmissions</a>
+                                aria-label="<?php esc_attr_e( 'Gearboxes, clutches and transmissions', 'okko' ); ?>"><?php esc_html_e( 'Gearboxes, clutches and transmissions', 'okko' ); ?></a>
                         </li>
                         <li class="footer__item">
                             <a class="footer__link link text" href="pneumatics.html"
-                                aria-label="Pneumatics">Pneumatics</a>
+                                aria-label="<?php esc_attr_e( 'Pneumatics', 'okko' ); ?>"><?php esc_html_e( 'Pneumatics', 'okko' ); ?></a>
                         </li>
                         <li class="footer__item">
                             <a class="footer__link link text" href="hydraulics.html"
-                                aria-label="Hydraulics">Hydraulics</a>
+                                aria-label="<?php esc_attr_e( 'Hydraulics', 'okko' ); ?>"><?php esc_html_e( 'Hydraulics', 'okko' ); ?></a>
                         </li>
                         <li class="footer__item">
                             <a class="footer__link footer__link--more link text" href="services.html"
-                                aria-label="All services">
-                                <span>All services</span>
+                                aria-label="<?php esc_attr_e( 'All services', 'okko' ); ?>">
+                                <span><?php esc_html_e( 'All services', 'okko' ); ?></span>
                                 <svg class="icon" width="21" height="6" aria-hidden="true" focusable="false">
                                     <use
                                         href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-arrow">
@@ -201,8 +198,8 @@
                     </ul>
                     <?php endif; ?>
                 </nav>
-                <nav class="footer__group" aria-label="Company">
-                    <p class="footer__label badge badge--yellow">Company</p>
+                <nav class="footer__group" aria-label="<?php esc_attr_e( 'Company', 'okko' ); ?>">
+                    <p class="footer__label badge badge--yellow"><?php esc_html_e( 'Company', 'okko' ); ?></p>
                     <?php if (has_nav_menu('footer_company')): ?>
                         <?php
                         wp_nav_menu([
@@ -217,29 +214,27 @@
                     <?php else: ?>
                     <ul class="footer__list">
                         <li class="footer__item">
-                            <a class="footer__link link text" href="about.html" aria-label="About us">About us</a>
+                            <a class="footer__link link text" href="about.html" aria-label="<?php esc_attr_e( 'About us', 'okko' ); ?>"><?php esc_html_e( 'About us', 'okko' ); ?></a>
                         </li>
                         <li class="footer__item">
-                            <a class="footer__link link text" href="fleet.html" aria-label="For transport companies">For
-                                transport companies</a>
+                            <a class="footer__link link text" href="fleet.html" aria-label="<?php esc_attr_e( 'For transport companies', 'okko' ); ?>"><?php esc_html_e( 'For transport companies', 'okko' ); ?></a>
                         </li>
                         <li class="footer__item">
-                            <a class="footer__link link text" href="waiting.html" aria-label="Driver amenities">Driver
-                                amenities</a>
+                            <a class="footer__link link text" href="waiting.html" aria-label="<?php esc_attr_e( 'Driver amenities', 'okko' ); ?>"><?php esc_html_e( 'Driver amenities', 'okko' ); ?></a>
                         </li>
                         <li class="footer__item">
                             <a class="footer__link link text" href="contacts.html"
-                                aria-label="Branches and contacts">Branches and contacts</a>
+                                aria-label="<?php esc_attr_e( 'Branches and contacts', 'okko' ); ?>"><?php esc_html_e( 'Branches and contacts', 'okko' ); ?></a>
                         </li>
                         <li class="footer__item">
                             <a class="footer__link link text" href="roadside.html"
-                                aria-label="24/7 roadside assistance">24/7 roadside assistance</a>
+                                aria-label="<?php esc_attr_e( '24/7 roadside assistance', 'okko' ); ?>"><?php esc_html_e( '24/7 roadside assistance', 'okko' ); ?></a>
                         </li>
                     </ul>
                     <?php endif; ?>
                 </nav>
                 <div class="footer__group">
-                    <p class="footer__label badge badge--yellow">Region</p>
+                    <p class="footer__label badge badge--yellow"><?php esc_html_e( 'Region', 'okko' ); ?></p>
                     <ul class="footer__list">
                         <li class="footer__item text">Perl</li>
                         <li class="footer__item text">Trier</li>
@@ -262,7 +257,7 @@
                         $flag_uri = get_template_directory_uri() . '/assets/img/svg/flags/';
                         $flag_slugs = ['en' => 'us'];
                         ?>
-                        <ul class="footer__langs" aria-label="Language">
+                        <ul class="footer__langs" aria-label="<?php esc_attr_e( 'Language', 'okko' ); ?>">
                             <?php foreach ($footer_languages as $language): ?>
                                 <?php
                                 $language_slug = sanitize_key($language['slug'] ?? '');
@@ -308,12 +303,12 @@
                         </ul>
                     <?php endif; ?>
                 <?php else: ?>
-                    <ul class="footer__langs" aria-label="Language">
+                    <ul class="footer__langs" aria-label="<?php esc_attr_e( 'Language', 'okko' ); ?>">
                         <li>
                             <a class="footer__lang" href="de/index.html" lang="de" aria-label="Deutsch">
                                 <img class="footer__flag"
                                     src="<?php echo get_template_directory_uri(); ?>/assets/img/svg/flags/de.svg" width="16"
-                                    height="12" alt="Flag of Germany">
+                                    height="12" alt="<?php esc_attr_e( 'Flag of Germany', 'okko' ); ?>">
                                 De
                             </a>
                         </li>
@@ -321,7 +316,7 @@
                             <span class="footer__lang footer__lang--active" lang="en" aria-current="true">
                                 <img class="footer__flag"
                                     src="<?php echo get_template_directory_uri(); ?>/assets/img/svg/flags/us.svg" width="16"
-                                    height="12" alt="Flag of the United States">
+                                    height="12" alt="<?php esc_attr_e( 'Flag of the United States', 'okko' ); ?>">
                                 En
                             </span>
                         </li>
@@ -329,7 +324,7 @@
                             <a class="footer__lang" href="lt/index.html" lang="lt" aria-label="Lietuvių">
                                 <img class="footer__flag"
                                     src="<?php echo get_template_directory_uri(); ?>/assets/img/svg/flags/lt.svg" width="16"
-                                    height="12" alt="Flag of Lithuania">
+                                    height="12" alt="<?php esc_attr_e( 'Flag of Lithuania', 'okko' ); ?>">
                                 Lt
                             </a>
                         </li>
@@ -337,18 +332,18 @@
                 <?php endif; ?>
             </div>
             <div class="footer__bottom">
-                <p class="footer__copy text text--caption">© 2026 OKKO-Service · Perl, Saarland</p>
+                <p class="footer__copy text text--caption"><?php echo esc_html(sprintf(__('© %s OKKO-Service · Perl, Saarland', 'okko'), wp_date('Y'))); ?></p>
                 <ul class="footer__legal">
                     <li>
-                        <a class="footer__legal-link link text text--caption" href="/impressum/"
+                        <a class="footer__legal-link link text text--caption" href="<?php echo esc_url(okko_page_url_by_path('/impressum/')); ?>"
                             aria-label="Impressum">Impressum</a>
                     </li>
                     <li>
-                        <a class="footer__legal-link link text text--caption" href="/privacy-policy/"
-                            aria-label="Privacy policy">Privacy policy</a>
+                        <a class="footer__legal-link link text text--caption" href="<?php echo esc_url(okko_page_url_by_path('/privacy-policy/')); ?>"
+                            aria-label="<?php esc_attr_e( 'Privacy policy', 'okko' ); ?>"><?php esc_html_e( 'Privacy policy', 'okko' ); ?></a>
                     </li>
                     <li>
-                        <a class="footer__legal-link link text text--caption" href="/Cookie/" aria-label="Cookie">Cookie</a>
+                        <a class="footer__legal-link link text text--caption" href="<?php echo esc_url(okko_page_url_by_path('/Cookie/')); ?>" aria-label="<?php esc_attr_e( 'Cookie', 'okko' ); ?>"><?php esc_html_e( 'Cookie', 'okko' ); ?></a>
                     </li>
                 </ul>
             </div>

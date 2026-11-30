@@ -11,8 +11,8 @@ get_header();
 			<?php
 			$contact_phone = okko_language_field( 'contact_phone', '+49 160 97322294', 'option' );
 			$contact_phone_number = preg_replace( '/\s+/', '', $contact_phone );
-			$hero_desktop_image = okko_img( 'hero_desktop_image', get_template_directory_uri() . '/assets/img/hero/fleet-service.webp', 'White truck with a yellow trailer driving past a container port' );
-			$hero_mobile_image = okko_img( 'hero_mobile_image', get_template_directory_uri() . '/assets/img/hero/fleet-service-mb.webp', 'White truck with a yellow trailer driving past a container port' );
+			$hero_desktop_image = okko_img( 'hero_desktop_image', get_template_directory_uri() . '/assets/img/hero/fleet-service.webp', __( 'White truck with a yellow trailer driving past a container port', 'okko' ) );
+			$hero_mobile_image = okko_img( 'hero_mobile_image', get_template_directory_uri() . '/assets/img/hero/fleet-service-mb.webp', __( 'White truck with a yellow trailer driving past a container port', 'okko' ) );
 			?>
 			<div class="hero__frame">
 				<picture class="hero__picture">
@@ -23,15 +23,15 @@ get_header();
 				</picture>
 				<div class="hero__container">
 					<div class="hero__card card card--sm">
-						<h1 class="hero__title title"><?php echo esc_html( okko_text( 'hero_title', 'Fleet Service' ) ); ?></h1>
+						<h1 class="hero__title title"><?php echo esc_html( okko_text( 'hero_title', __( 'Fleet Service', 'okko' ) ) ); ?></h1>
 						<p class="hero__text text text--muted">
-							<?php echo nl2br( esc_html( okko_text( 'hero_text', 'Every hour of downtime costs money. Our goal is to get your vehicle back on the road as quickly as possible and keep your business running smoothly.' ) ) ); ?>
+							<?php echo nl2br( esc_html( okko_text( 'hero_text', __( 'Every hour of downtime costs money. Our goal is to get your vehicle back on the road as quickly as possible and keep your business running smoothly.', 'okko' ) ) ) ); ?>
 						</p>
 						<div class="hero__actions">
 							<a class="hero__button btn btn--yellow btn--full" href="tel:<?php echo esc_attr( $contact_phone_number ); ?>"
-								aria-label="<?php echo esc_attr( 'Call ' . $contact_phone ); ?>">
+								aria-label="<?php echo esc_attr( sprintf( __( 'Call %s', 'okko' ), $contact_phone ) ); ?>">
 								<span>
-									<span class="hero__button-word"><?php echo esc_html( okko_text( 'hero_call_label', 'Call' ) ); ?></span>
+									<span class="hero__button-word"><?php echo esc_html( okko_text( 'hero_call_label', __( 'Call', 'okko' ) ) ); ?></span>
 									<?php echo esc_html( $contact_phone ); ?>
 								</span>
 							</a>
@@ -45,15 +45,15 @@ get_header();
 		<section data-att-offer="" class="offer">
 			<div class="offer__container">
 				<h2 data-att-watcher="" data-att-watcher-once="" data-att-watcher-threshold="0.1"
-					class="offer__title title reveal"><?php echo esc_html( okko_text( 'offer_title', 'What we offer companies' ) ); ?></h2>
+					class="offer__title title reveal"><?php echo esc_html( okko_text( 'offer_title', __( 'What we offer companies', 'okko' ) ) ); ?></h2>
 				<ul data-att-watcher="" data-att-watcher-once="" data-att-watcher-threshold="0.1"
 					class="offer__list reveal">
 					<?php
 					$offer_fallbacks = [
-						[ 'icon' => 'receipt', 'title' => 'VAT Invoice', 'text' => 'Full documentation for accounting purposes.' ],
-						[ 'icon' => 'receipt', 'title' => 'Quote in Advance', 'text' => 'A list of required work and the cost — before we start.' ],
-						[ 'icon' => 'road-perspective', 'title' => 'Roadside Assistance', 'text' => 'Our vehicle is equipped for call-outs on the A8 and A64 motorways.' ],
-						[ 'icon' => 'warranty', 'title' => 'Warranty', 'text' => 'All work is covered by a warranty.' ],
+						[ 'icon' => 'receipt', 'title' => __( 'VAT Invoice', 'okko' ), 'text' => __( 'Full documentation for accounting purposes.', 'okko' ) ],
+						[ 'icon' => 'receipt', 'title' => __( 'Quote in Advance', 'okko' ), 'text' => __( 'A list of required work and the cost — before we start.', 'okko' ) ],
+						[ 'icon' => 'road-perspective', 'title' => __( 'Roadside Assistance', 'okko' ), 'text' => __( 'Our vehicle is equipped for call-outs on the A8 and A64 motorways.', 'okko' ) ],
+						[ 'icon' => 'warranty', 'title' => __( 'Warranty', 'okko' ), 'text' => __( 'All work is covered by a warranty.', 'okko' ) ],
 					];
 					?>
 					<?php if ( have_rows( 'offer_items' ) ) : ?>
@@ -83,8 +83,8 @@ get_header();
 								<use href="<?php echo esc_url( get_template_directory_uri() . '/assets/img/spritemap.svg#sprite-receipt' ); ?>"></use>
 							</svg>
 						</span>
-						<h3 class="title title--second">VAT Invoice</h3>
-						<p class="text text--muted">Full documentation for accounting purposes.</p>
+						<h3 class="title title--second"><?php esc_html_e( 'VAT Invoice', 'okko' ); ?></h3>
+						<p class="text text--muted"><?php esc_html_e( 'Full documentation for accounting purposes.', 'okko' ); ?></p>
 					</li>
 					<li class="offer__card card card--flat-mobile">
 						<span class="icon-circle icon-circle--sm">
@@ -92,8 +92,8 @@ get_header();
 								<use href="<?php echo esc_url( get_template_directory_uri() . '/assets/img/spritemap.svg#sprite-receipt' ); ?>"></use>
 							</svg>
 						</span>
-						<h3 class="title title--second">Quote in Advance</h3>
-						<p class="text text--muted">A list of required work and the cost — before we start.</p>
+						<h3 class="title title--second"><?php esc_html_e( 'Quote in Advance', 'okko' ); ?></h3>
+						<p class="text text--muted"><?php esc_html_e( 'A list of required work and the cost — before we start.', 'okko' ); ?></p>
 					</li>
 					<li class="offer__card card card--flat-mobile">
 						<span class="icon-circle icon-circle--sm">
@@ -101,8 +101,8 @@ get_header();
 								<use href="<?php echo esc_url( get_template_directory_uri() . '/assets/img/spritemap.svg#sprite-road-perspective' ); ?>"></use>
 							</svg>
 						</span>
-						<h3 class="title title--second">Roadside Assistance</h3>
-						<p class="text text--muted">Our vehicle is equipped for call-outs on the A8 and A64 motorways.
+						<h3 class="title title--second"><?php esc_html_e( 'Roadside Assistance', 'okko' ); ?></h3>
+						<p class="text text--muted"><?php esc_html_e( 'Our vehicle is equipped for call-outs on the A8 and A64 motorways.', 'okko' ); ?>
 						</p>
 					</li>
 					<li class="offer__card card card--flat-mobile">
@@ -111,8 +111,8 @@ get_header();
 								<use href="<?php echo esc_url( get_template_directory_uri() . '/assets/img/spritemap.svg#sprite-warranty' ); ?>"></use>
 							</svg>
 						</span>
-						<h3 class="title title--second">Warranty</h3>
-						<p class="text text--muted">All work is covered by a warranty.</p>
+						<h3 class="title title--second"><?php esc_html_e( 'Warranty', 'okko' ); ?></h3>
+						<p class="text text--muted"><?php esc_html_e( 'All work is covered by a warranty.', 'okko' ); ?></p>
 					</li>
 					<?php endif; ?>
 				</ul>
@@ -130,9 +130,9 @@ get_header();
 								<use href="<?php echo esc_url( get_template_directory_uri() . '/assets/img/spritemap.svg#sprite-contact-us' ); ?>"></use>
 							</svg>
 						</span>
-						<span class="section-label__text"><?php echo esc_html( okko_text( 'request_label', 'Contacts' ) ); ?></span>
+						<span class="section-label__text"><?php echo esc_html( okko_text( 'request_label', __( 'Contacts', 'okko' ) ) ); ?></span>
 					</span>
-					<h2 class="title"><?php echo esc_html( okko_text( 'request_title', 'Call us or submit a request' ) ); ?></h2>
+					<h2 class="title"><?php echo esc_html( okko_text( 'request_title', __( 'Call us or submit a request', 'okko' ) ) ); ?></h2>
 				</div>
 				<?php get_template_part( 'template-parts/request-card' ); ?>
 			</div>

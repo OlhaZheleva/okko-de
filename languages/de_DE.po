@@ -1,0 +1,1209 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: OKKO-Service\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-26 09:40+0100\n"
+"PO-Revision-Date: 2026-11-26 09:40+0100\n"
+"Language-Team: de_DE\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: okko\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.6\n"
+
+#: footer.php:23 footer.php:26 front-page.php:13 front-page.php:20 templates/page-booking.php:19 templates/page-booking.php:26
+msgid "Get directions"
+msgstr "Route planen"
+
+#: footer.php:40
+#, php-format
+msgid "Call OKKO-Service: %s"
+msgstr "OKKO-Service anrufen: %s"
+
+#: footer.php:42
+msgid "24/7, 7 days a week"
+msgstr "24/7, 7 Tage die Woche"
+
+#: footer.php:68 templates/page-about.php:15
+msgid "Mon–Fri 08:00–18:00"
+msgstr "Mo–Fr 08:00–18:00"
+
+#: footer.php:70
+msgid "Emergency assistance — 24/7, 7 days a week."
+msgstr "Pannenhilfe — 24/7, 7 Tage die Woche."
+
+#: footer.php:83
+msgid "Exit 8 A8 (Saarbrücken–Luxembourg), 14 km from A64"
+msgstr "Ausfahrt 8 der A8 (Saarbrücken–Luxemburg), 14 km von der A64"
+
+#: footer.php:102
+#, php-format
+msgid "Map: OKKO-Service, %s"
+msgstr "Karte: OKKO-Service, %s"
+
+#: footer.php:106
+#, php-format
+msgid "%s to OKKO-Service in Google Maps"
+msgstr "%s zu OKKO-Service in Google Maps"
+
+#: footer.php:116 footer.php:117 front-page.php:306 header.php:77 header.php:78 templates/page-services.php:27
+msgid "Services"
+msgstr "Leistungen"
+
+#: footer.php:139 footer.php:139 footer.php:189 footer.php:190 front-page.php:131
+msgid "All services"
+msgstr "Alle Leistungen"
+
+#: footer.php:159 footer.php:159
+msgid "Truck electronics repair"
+msgstr "Lkw-Elektronik-Reparatur"
+
+#: footer.php:163 footer.php:163 front-page.php:358
+msgid "Computer diagnostics"
+msgstr "Computerdiagnose"
+
+#: footer.php:166 footer.php:166 front-page.php:371
+msgid "Engine repair"
+msgstr "Motorreparatur"
+
+#: footer.php:169 footer.php:169 front-page.php:384 templates/page-roadside.php:265 templates/page-roadside.php:336
+msgid "Brake repair"
+msgstr "Bremsenreparatur"
+
+#: footer.php:173 footer.php:173
+msgid "Suspension diagnostics and repair"
+msgstr "Fahrwerksdiagnose und -reparatur"
+
+#: footer.php:177 footer.php:177
+msgid "Gearboxes, clutches and transmissions"
+msgstr "Getriebe, Kupplungen und Antriebsstrang"
+
+#: footer.php:181 footer.php:181 front-page.php:423 header.php:93 header.php:93 templates/page-roadside.php:263 templates/page-roadside.php:309 templates/page-services.php:130 templates/page-services.php:131
+msgid "Pneumatics"
+msgstr "Pneumatik"
+
+#: footer.php:185 footer.php:185 header.php:97 header.php:97 templates/page-services.php:137 templates/page-services.php:138
+msgid "Hydraulics"
+msgstr "Hydraulik"
+
+#: footer.php:201 footer.php:202
+msgid "Company"
+msgstr "Unternehmen"
+
+#: footer.php:217 footer.php:217 front-page.php:504
+msgid "About us"
+msgstr "Über uns"
+
+#: footer.php:220 footer.php:220
+msgid "For transport companies"
+msgstr "Für Transportunternehmen"
+
+#: footer.php:223 footer.php:223
+msgid "Driver amenities"
+msgstr "Fahrerkomfort"
+
+#: footer.php:227 footer.php:227
+msgid "Branches and contacts"
+msgstr "Standorte und Kontakte"
+
+#: footer.php:231 footer.php:231
+msgid "24/7 roadside assistance"
+msgstr "24/7 Pannenhilfe"
+
+#: footer.php:237
+msgid "Region"
+msgstr "Region"
+
+#: footer.php:260 footer.php:306
+msgid "Language"
+msgstr "Sprache"
+
+#: footer.php:311
+msgid "Flag of Germany"
+msgstr "Flagge Deutschlands"
+
+#: footer.php:319
+msgid "Flag of the United States"
+msgstr "Flagge der Vereinigten Staaten"
+
+#: footer.php:327
+msgid "Flag of Lithuania"
+msgstr "Flagge Litauens"
+
+#: footer.php:335
+#, php-format
+msgid "© %s OKKO-Service · Perl, Saarland"
+msgstr "© %s OKKO-Service · Perl, Saarland"
+
+#: footer.php:343 footer.php:343
+msgid "Privacy policy"
+msgstr "Datenschutzerklärung"
+
+#: footer.php:346 footer.php:346
+msgid "Cookie"
+msgstr "Cookies"
+
+#: front-page.php:33 templates/page-booking.php:39
+msgid "Map of Europe with OKKO-Service branches"
+msgstr "Europakarte mit den Standorten von OKKO-Service"
+
+#: front-page.php:42 front-page.php:84 templates/page-booking.php:48 templates/page-booking.php:90
+msgid "Close"
+msgstr "Schließen"
+
+#: front-page.php:68 front-page.php:110 front-page.php:134 front-page.php:166 header.php:47 template-parts/sections/service-breakdown.php:31 template-parts/sections/service-hero.php:27 template-parts/sections/service-sidebar.php:18 templates/page-about.php:36 templates/page-about.php:105 templates/page-booking.php:74 templates/page-booking.php:116 templates/page-booking.php:141 templates/page-booking.php:158 templates/page-contacts.php:53 templates/page-fleet.php:32 templates/page-roadside.php:33 templates/page-roadside.php:242 templates/page-services.php:33 templates/page-services.php:295 templates/page-waiting.php:139
+#, php-format
+msgid "Call %s"
+msgstr "%s anrufen"
+
+#: front-page.php:79 front-page.php:121 templates/page-booking.php:85 templates/page-booking.php:127
+#, php-format
+msgid "%s to OKKO-Service Perl (opens in a new tab)"
+msgstr "%s zu OKKO-Service Perl (öffnet in neuem Tab)"
+
+#: front-page.php:126
+msgid ""
+"Advanced\n"
+"truck\n"
+"electronics"
+msgstr ""
+"Moderne\n"
+"Lkw-\n"
+"Elektronik"
+
+#: front-page.php:129
+msgid "Europe’s #1 for truck electronics repair. We handle repairs of any complexity and provide 24/7 roadside service."
+msgstr "Europas Nr. 1 für die Reparatur von Lkw-Elektronik. Wir übernehmen Reparaturen jeder Komplexität und bieten 24/7 Pannenhilfe."
+
+#: front-page.php:145 template-parts/sections/service-breakdown.php:4 templates/page-roadside.php:27 templates/page-services.php:270
+msgid "Broken down on the road?"
+msgstr "Panne unterwegs?"
+
+#: front-page.php:152
+msgid "We’ll repair it on the spot"
+msgstr "Wir reparieren vor Ort"
+
+#: front-page.php:155
+msgid "We provide roadside assistance across Europe: Luxembourg, France, Switzerland, Belgium, the Netherlands, Spain, and Italy."
+msgstr "Wir leisten Pannenhilfe in ganz Europa: Luxemburg, Frankreich, Schweiz, Belgien, Niederlande, Spanien und Italien."
+
+#: front-page.php:158 template-parts/sections/service-breakdown.php:7 templates/page-services.php:283
+msgid "How it works"
+msgstr "So funktioniert’s"
+
+#: front-page.php:176 template-parts/sections/service-breakdown.php:8 templates/page-services.php:305
+msgid "What should you tell us over the phone?"
+msgstr "Was sollten Sie uns am Telefon sagen?"
+
+#: front-page.php:196 template-parts/sections/service-breakdown.php:10 templates/page-services.php:325
+msgid "Vehicle make, model, and license plate number"
+msgstr "Fahrzeugmarke, Modell und Kennzeichen"
+
+#: front-page.php:204
+msgid "Your location — motorway, direction, kilometer marker"
+msgstr "Ihr Standort — Autobahn, Fahrtrichtung, Kilometerangabe"
+
+#: front-page.php:212
+msgid "Which warning lights or error messages are showing on the dashboard"
+msgstr "Welche Warnleuchten oder Fehlermeldungen im Armaturenbrett angezeigt werden"
+
+#: front-page.php:220
+msgid "What exactly happened and when the problem started"
+msgstr "Was genau passiert ist und wann das Problem begann"
+
+#: front-page.php:230
+msgid "Three reasons customers come to us"
+msgstr "Drei Gründe, warum Kunden zu uns kommen"
+
+#: front-page.php:256
+msgid "Specialization"
+msgstr "Spezialisierung"
+
+#: front-page.php:258
+msgid "Truck electronics"
+msgstr "Lkw-Elektronik"
+
+#: front-page.php:260
+msgid "Control units, CPC, EBS, Mercedes-Benz Actros keys, wiring, and chip tuning. We repair components where others recommend replacing the entire unit."
+msgstr "Steuergeräte, CPC, EBS, Schlüssel für Mercedes-Benz Actros, Verkabelung und Chiptuning. Wir reparieren Komponenten dort, wo andere den Austausch der gesamten Einheit empfehlen."
+
+#: front-page.php:270
+msgid "Complex repairs"
+msgstr "Komplexe Reparaturen"
+
+#: front-page.php:272
+msgid "We handle complex cases"
+msgstr "Wir übernehmen komplexe Fälle"
+
+#: front-page.php:274
+msgid "Repairs of any level of complexity — including jobs that other workshops have turned down."
+msgstr "Reparaturen jeder Komplexität — auch Aufträge, die andere Werkstätten abgelehnt haben."
+
+#: front-page.php:284
+msgid "Roadside assistance"
+msgstr "Pannenhilfe"
+
+#: front-page.php:286
+msgid "Roadside repairs 24/7"
+msgstr "Reparatur unterwegs 24/7"
+
+#: front-page.php:288
+msgid "Not just towing. We come with the necessary equipment and repair the vehicle on-site, 24 hours a day, 7 days a week."
+msgstr "Nicht nur Abschleppen. Wir kommen mit der nötigen Ausrüstung und reparieren das Fahrzeug vor Ort — rund um die Uhr, 7 Tage die Woche."
+
+#: front-page.php:299
+msgid "Truck, trailer, car transporter"
+msgstr "Lkw, Anhänger, Autotransporter"
+
+#: front-page.php:317 front-page.php:353 front-page.php:366 front-page.php:379 front-page.php:392 front-page.php:405 front-page.php:418 front-page.php:431 front-page.php:785 templates/page-roadside.php:262 templates/page-roadside.php:263 templates/page-roadside.php:264 templates/page-roadside.php:265 templates/page-roadside.php:272 templates/page-roadside.php:304 templates/page-roadside.php:317 templates/page-roadside.php:331 templates/page-roadside.php:344
+msgid "Learn more"
+msgstr "Mehr erfahren"
+
+#: front-page.php:325
+#, php-format
+msgid "%1$s: %2$s"
+msgstr "%1$s: %2$s"
+
+#: front-page.php:333 front-page.php:435 front-page.php:439
+msgid "View all 19 services"
+msgstr "Alle 19 Leistungen ansehen"
+
+#: front-page.php:345 templates/page-roadside.php:262 templates/page-roadside.php:296
+msgid "Electronics repair and programming"
+msgstr "Elektronik-Reparatur und Programmierung"
+
+#: front-page.php:346 templates/page-roadside.php:262 templates/page-roadside.php:297
+msgid "Control units, CPC, EBS, Actros keys, wiring, chip tuning"
+msgstr "Steuergeräte, CPC, EBS, Actros-Schlüssel, Verkabelung, Chiptuning"
+
+#: front-page.php:349 templates/page-roadside.php:300
+msgid "Learn more: Electronics repair and programming"
+msgstr "Mehr erfahren: Elektronik-Reparatur und Programmierung"
+
+#: front-page.php:359
+msgid "Fault code reading and troubleshooting of control units"
+msgstr "Auslesen von Fehlercodes und Fehlersuche an Steuergeräten"
+
+#: front-page.php:362
+msgid "Learn more: Computer diagnostics"
+msgstr "Mehr erfahren: Computerdiagnose"
+
+#: front-page.php:372
+msgid "Maintenance, oil and filter changes, injectors, camshaft, cylinder head"
+msgstr "Wartung, Öl- und Filterwechsel, Injektoren, Nockenwelle, Zylinderkopf"
+
+#: front-page.php:375
+msgid "Learn more: Engine repair"
+msgstr "Mehr erfahren: Motorreparatur"
+
+#: front-page.php:385
+msgid "Brake systems for trucks and trailers"
+msgstr "Bremssysteme für Lkw und Anhänger"
+
+#: front-page.php:388 templates/page-roadside.php:340
+msgid "Learn more: Brake repair"
+msgstr "Mehr erfahren: Bremsenreparatur"
+
+#: front-page.php:397
+msgid "Chassis diagnostics and repair"
+msgstr "Fahrwerksdiagnose und -reparatur"
+
+#: front-page.php:398
+msgid "Suspension, axles, steering"
+msgstr "Federung, Achsen, Lenkung"
+
+#: front-page.php:401
+msgid "Learn more: Chassis diagnostics and repair"
+msgstr "Mehr erfahren: Fahrwerksdiagnose und -reparatur"
+
+#: front-page.php:410
+msgid "Gearbox, clutch and transmission"
+msgstr "Getriebe, Kupplung und Antriebsstrang"
+
+#: front-page.php:411
+msgid "Gearbox, clutch, driveshaft, gearbox oil"
+msgstr "Getriebe, Kupplung, Antriebswelle, Getriebeöl"
+
+#: front-page.php:414
+msgid "Learn more: Gearbox, clutch and transmission"
+msgstr "Mehr erfahren: Getriebe, Kupplung und Antriebsstrang"
+
+#: front-page.php:424
+msgid "Truck and trailer air systems"
+msgstr "Druckluftsysteme für Lkw und Anhänger"
+
+#: front-page.php:427 templates/page-roadside.php:313
+msgid "Learn more: Pneumatics"
+msgstr "Mehr erfahren: Pneumatik"
+
+#: front-page.php:448 front-page.php:449
+msgid "Mechanic repairing a truck at OKKO-Service"
+msgstr "Mechaniker repariert einen Lkw bei OKKO-Service"
+
+#: front-page.php:462
+msgid "A service that takes"
+msgstr "Ein Service, der übernimmt,"
+
+#: front-page.php:463
+msgid "on what others turn down"
+msgstr "was andere ablehnen"
+
+#: front-page.php:466
+msgid "OKKO-Service is a service center for trucks, trailers, and car transporters in Perl, at the crossroads of Germany, Luxembourg, and France. Our main specialization is truck electronics: repair and programming of control units, including complex cases."
+msgstr "OKKO-Service ist ein Servicezentrum für Lkw, Anhänger und Autotransporter in Perl, im Dreiländereck Deutschland, Luxemburg und Frankreich. Unser Schwerpunkt ist die Lkw-Elektronik: Reparatur und Programmierung von Steuergeräten, auch in komplexen Fällen."
+
+#: front-page.php:481
+msgid "Price"
+msgstr "Preis"
+
+#: front-page.php:482
+msgid "Cost estimate before work begins"
+msgstr "Kostenvoranschlag vor Arbeitsbeginn"
+
+#: front-page.php:483
+msgid "We agree on the scope of work and the cost before starting the repair."
+msgstr "Wir stimmen Arbeitsumfang und Kosten ab, bevor wir mit der Reparatur beginnen."
+
+#: front-page.php:486 templates/page-about.php:218 templates/page-fleet.php:56 templates/page-fleet.php:114
+msgid "Warranty"
+msgstr "Garantie"
+
+#: front-page.php:487
+msgid "We stand behind our work"
+msgstr "Wir stehen zu unserer Arbeit"
+
+#: front-page.php:488
+msgid "Warranty on all completed repairs."
+msgstr "Garantie auf alle durchgeführten Reparaturen."
+
+#: front-page.php:491
+msgid "Business"
+msgstr "Geschäftskunden"
+
+#: front-page.php:492
+msgid "VAT invoice"
+msgstr "Rechnung mit MwSt."
+
+#: front-page.php:493
+msgid "Full set of documents for transport companies."
+msgstr "Vollständige Unterlagen für Transportunternehmen."
+
+#: front-page.php:496
+msgid "Location"
+msgstr "Standort"
+
+#: front-page.php:497
+msgid "200 m from the A8 exit"
+msgstr "200 m von der Ausfahrt der A8"
+
+#: front-page.php:498
+msgid "14 km from the A64. No need to drive into the city."
+msgstr "14 km von der A64. Sie müssen nicht in die Stadt fahren."
+
+#: front-page.php:511
+msgid "For companies"
+msgstr "Für Unternehmen"
+
+#: front-page.php:545
+msgid "years of experience in truck repair"
+msgstr "Jahre Erfahrung in der Lkw-Reparatur"
+
+#: front-page.php:554
+msgid "vehicles repaired"
+msgstr "reparierte Fahrzeuge"
+
+#: front-page.php:563
+msgid "regular clients — transport companies"
+msgstr "Stammkunden — Transportunternehmen"
+
+#: front-page.php:572
+msgid "roadside assistance"
+msgstr "Pannenhilfe"
+
+#: front-page.php:582
+msgid "Brands we work with"
+msgstr "Marken, mit denen wir arbeiten"
+
+#: front-page.php:656 front-page.php:788
+msgid "A place to wait"
+msgstr "Ein Ort zum Warten"
+
+#: front-page.php:663
+msgid "While your vehicle is being repaired"
+msgstr "Während Ihr Fahrzeug repariert wird"
+
+#: front-page.php:666
+msgid "The driver doesn’t have to wait in the cab — there’s a place to relax and take a shower."
+msgstr "Der Fahrer muss nicht in der Kabine warten — es gibt einen Ort zum Ausruhen und eine Dusche."
+
+#: front-page.php:673 front-page.php:714 templates/page-waiting.php:44 templates/page-waiting.php:76
+msgid "Truck parking on the OKKO-Service premises"
+msgstr "Lkw-Parkplatz auf dem Gelände von OKKO-Service"
+
+#: front-page.php:673 front-page.php:724 templates/page-waiting.php:44 templates/page-waiting.php:80
+msgid "Parking"
+msgstr "Parkplatz"
+
+#: front-page.php:673 front-page.php:725
+msgid "Space for a truck and trailer on the service center premises"
+msgstr "Platz für Lkw und Anhänger auf dem Gelände des Servicezentrums"
+
+#: front-page.php:674 front-page.php:732 templates/page-waiting.php:45 templates/page-waiting.php:89
+msgid "Lounge area for drivers at OKKO-Service"
+msgstr "Aufenthaltsbereich für Fahrer bei OKKO-Service"
+
+#: front-page.php:674 front-page.php:742
+msgid "Lounge area"
+msgstr "Aufenthaltsbereich"
+
+#: front-page.php:674 front-page.php:743
+msgid "A comfortable place to wait while your vehicle is being repaired"
+msgstr "Ein bequemer Ort zum Warten, während Ihr Fahrzeug repariert wird"
+
+#: front-page.php:675 front-page.php:751
+msgid "Shower for drivers at OKKO-Service"
+msgstr "Dusche für Fahrer bei OKKO-Service"
+
+#: front-page.php:675 front-page.php:761 templates/page-waiting.php:46 templates/page-waiting.php:106
+msgid "Shower"
+msgstr "Dusche"
+
+#: front-page.php:675 front-page.php:676 front-page.php:762 front-page.php:780
+msgid "Please check availability with our staff"
+msgstr "Bitte fragen Sie unsere Mitarbeiter nach der Verfügbarkeit"
+
+#: front-page.php:676 front-page.php:769 templates/page-waiting.php:47 templates/page-waiting.php:115
+msgid "Kitchen with coffee for drivers at OKKO-Service"
+msgstr "Küche mit Kaffee für Fahrer bei OKKO-Service"
+
+#: front-page.php:676 front-page.php:779 templates/page-waiting.php:47 templates/page-waiting.php:119
+msgid "Coffee"
+msgstr "Kaffee"
+
+#: front-page.php:800
+msgid "What our customers say"
+msgstr "Was unsere Kunden sagen"
+
+#: front-page.php:807
+msgid "Reviews"
+msgstr "Bewertungen"
+
+#: front-page.php:810
+msgid "This section will feature real Google reviews. Before launch, it will be filled with genuine customer reviews from Google."
+msgstr "Hier erscheinen echte Google-Bewertungen. Vor dem Start wird dieser Bereich mit echten Kundenbewertungen von Google gefüllt."
+
+#: front-page.php:822 front-page.php:827 front-page.php:876 front-page.php:991
+msgid "Placeholder for a real customer review. Before launch, this section will be filled with genuine reviews from Google."
+msgstr "Platzhalter für eine echte Kundenbewertung. Vor dem Start wird dieser Bereich mit echten Bewertungen von Google gefüllt."
+
+#: front-page.php:823 front-page.php:899
+msgid "Placeholder for a customer review of medium length, a little longer than the first one. It will be replaced with a genuine review from Google."
+msgstr "Platzhalter für eine mittellange Kundenbewertung, etwas länger als die erste. Sie wird durch eine echte Bewertung von Google ersetzt."
+
+#: front-page.php:824 front-page.php:922
+msgid "Placeholder for a longer customer review. It checks how the cards behave when the text takes six lines. Before launch, this section will be filled with genuine reviews from Google."
+msgstr "Platzhalter für eine längere Kundenbewertung. Damit wird geprüft, wie sich die Karten verhalten, wenn der Text sechs Zeilen einnimmt. Vor dem Start wird dieser Bereich mit echten Bewertungen von Google gefüllt."
+
+#: front-page.php:825 front-page.php:945
+msgid "Placeholder for a short customer review. Before launch, it will be replaced with a genuine review from Google."
+msgstr "Platzhalter für eine kurze Kundenbewertung. Vor dem Start wird sie durch eine echte Bewertung von Google ersetzt."
+
+#: front-page.php:826 front-page.php:968
+msgid "Placeholder for a detailed review: the driver describes the breakdown, the repair and the waiting time. Before launch, it will be replaced with a genuine review from Google."
+msgstr "Platzhalter für eine ausführliche Bewertung: Der Fahrer beschreibt die Panne, die Reparatur und die Wartezeit. Vor dem Start wird sie durch eine echte Bewertung von Google ersetzt."
+
+#: front-page.php:830 front-page.php:871 front-page.php:894 front-page.php:917 front-page.php:940 front-page.php:963 front-page.php:986
+msgid "3 months ago"
+msgstr "vor 3 Monaten"
+
+#: front-page.php:838 front-page.php:861 front-page.php:884 front-page.php:907 front-page.php:930 front-page.php:953 front-page.php:976
+msgid "Rated 5 out of 5"
+msgstr "Bewertet mit 5 von 5"
+
+#: front-page.php:1001
+msgid "Previous review"
+msgstr "Vorherige Bewertung"
+
+#: front-page.php:1006
+msgid "Next review"
+msgstr "Nächste Bewertung"
+
+#: front-page.php:1025
+msgid "Contact"
+msgstr "Kontakt"
+
+#: front-page.php:1027
+msgid "Call us or send a request"
+msgstr "Rufen Sie uns an oder senden Sie eine Anfrage"
+
+#: header.php:15
+msgid "OKKO-Service in Perl: truck, trailer and car transporter repair, advanced truck electronics and 24/7 roadside assistance on the A8 and A64."
+msgstr "OKKO-Service in Perl: Reparatur von Lkw, Anhängern und Autotransportern, moderne Lkw-Elektronik und 24/7 Pannenhilfe auf der A8 und A64."
+
+#: header.php:48 header.php:54
+msgid "Menu"
+msgstr "Menü"
+
+#: header.php:58
+msgid "OKKO-Service: home page"
+msgstr "OKKO-Service: Startseite"
+
+#: header.php:62
+msgid "Main menu"
+msgstr "Hauptmenü"
+
+#: header.php:81 header.php:81 templates/page-services.php:103 templates/page-services.php:104
+msgid "Engine Repair"
+msgstr "Motorreparatur"
+
+#: header.php:85 header.php:85 templates/page-services.php:116 templates/page-services.php:117
+msgid "Suspension Diagnostics and Repair"
+msgstr "Fahrwerksdiagnose und -reparatur"
+
+#: header.php:89 header.php:89 templates/page-services.php:123 templates/page-services.php:124
+msgid "Gearboxes, Clutches and Transmissions"
+msgstr "Getriebe, Kupplungen und Antriebsstrang"
+
+#: header.php:101 header.php:101 templates/page-services.php:144 templates/page-services.php:145
+msgid "Cooling System"
+msgstr "Kühlsystem"
+
+#: header.php:105 header.php:112 inc/menus.php:46
+msgid "View all services"
+msgstr "Alle Leistungen ansehen"
+
+#: header.php:118 header.php:118
+msgid "24/7 Assistance"
+msgstr "24/7 Pannenhilfe"
+
+#: header.php:121 header.php:121
+msgid "For Businesses"
+msgstr "Für Unternehmen"
+
+#: header.php:124 header.php:124
+msgid "About Us"
+msgstr "Über uns"
+
+#: header.php:127 header.php:127 templates/page-about.php:238 templates/page-fleet.php:133 templates/page-roadside.php:477
+msgid "Contacts"
+msgstr "Kontakte"
+
+#: inc/cf7.php:100
+msgid "Send request"
+msgstr "Anfrage senden"
+
+#: inc/menus.php:164 inc/menus.php:170
+msgid "Book Now"
+msgstr "Termin buchen"
+
+#: template-parts/request-card.php:15
+msgid "Request form unavailable. Check Contact Form 7 and the form settings."
+msgstr "Anfrageformular nicht verfügbar. Prüfen Sie Contact Form 7 und die Formulareinstellungen."
+
+#: template-parts/request-card.php:17
+msgid "We’ll call you back and provide an estimated cost before work begins."
+msgstr "Wir rufen Sie zurück und nennen Ihnen die voraussichtlichen Kosten vor Arbeitsbeginn."
+
+#: template-parts/request-card.php:20
+msgid "Thank you!"
+msgstr "Vielen Dank!"
+
+#: template-parts/request-card.php:21
+msgid "We’ll call you back soon."
+msgstr "Wir rufen Sie in Kürze zurück."
+
+#: template-parts/sections/service-brands.php:3
+msgid "Brands We Work With"
+msgstr "Marken, mit denen wir arbeiten"
+
+#: template-parts/sections/service-breakdown.php:5 templates/page-services.php:277
+msgid "We’ll fix it on-site"
+msgstr "Wir reparieren vor Ort"
+
+#: template-parts/sections/service-breakdown.php:6 templates/page-services.php:280
+msgid "We provide roadside assistance on the A8, A64, around Perl, Trier, and Saarland. In most cases, we repair the vehicle on-site — no towing required."
+msgstr "Wir leisten Pannenhilfe auf der A8, der A64, rund um Perl, Trier und im Saarland. In den meisten Fällen reparieren wir das Fahrzeug vor Ort — ohne Abschleppen."
+
+#: template-parts/sections/service-breakdown.php:11 templates/page-services.php:333
+msgid "Your exact location — motorway, direction of travel, kilometer marker"
+msgstr "Ihr genauer Standort — Autobahn, Fahrtrichtung, Kilometerangabe"
+
+#: template-parts/sections/service-breakdown.php:12 templates/page-services.php:341
+msgid "Which warning lights are on"
+msgstr "Welche Warnleuchten leuchten"
+
+#: template-parts/sections/service-breakdown.php:13 templates/page-services.php:349
+msgid "What happened and when the problem started"
+msgstr "Was passiert ist und wann das Problem begann"
+
+#: template-parts/sections/service-faq.php:7 templates/page-roadside.php:411
+msgid "Frequently Asked Questions"
+msgstr "Häufig gestellte Fragen"
+
+#: template-parts/sections/service-hero.php:28 templates/page-about.php:38 templates/page-contacts.php:14 templates/page-fleet.php:34 templates/page-roadside.php:35 templates/page-services.php:35
+msgid "Call"
+msgstr "Anrufen"
+
+#: template-parts/sections/service-hero.php:30 template-parts/sections/service-hero.php:31
+msgid "Book online"
+msgstr "Online buchen"
+
+#: template-parts/sections/service-sidebar.php:6
+msgid "Related Services"
+msgstr "Verwandte Leistungen"
+
+#: template-parts/sections/service-sidebar.php:8
+msgid "Ask About the Service"
+msgstr "Fragen zur Leistung"
+
+#: template-parts/sections/service-sidebar.php:9
+msgid "Available 24/7. Tell us what’s wrong with the vehicle — we’ll advise you on the estimated time and cost."
+msgstr "Rund um die Uhr erreichbar. Beschreiben Sie das Problem mit Ihrem Fahrzeug — wir nennen Ihnen die voraussichtliche Dauer und die Kosten."
+
+#: template-parts/sections/service-sidebar.php:10
+msgid "Book a Service"
+msgstr "Service buchen"
+
+#: template-parts/sections/service-works.php:9
+msgid "What We Do"
+msgstr "Was wir machen"
+
+#: templates/page-about.php:16
+msgid "Roadside assistance — 24/7"
+msgstr "Pannenhilfe — 24/7"
+
+#: templates/page-about.php:17 templates/page-about.php:18
+msgid "Four OKKO-Service mechanics in work overalls standing in the workshop"
+msgstr "Vier Mechaniker von OKKO-Service in Arbeitskleidung in der Werkstatt"
+
+#: templates/page-about.php:30
+msgid "About OKKO-Service"
+msgstr "Über OKKO-Service"
+
+#: templates/page-about.php:32
+msgid "A truck service center in Perl, at the crossroads of Germany, Luxembourg, and France — just a few kilometers from the A8 motorway and the autobahn."
+msgstr "Ein Lkw-Servicezentrum in Perl, im Dreiländereck Deutschland, Luxemburg und Frankreich — nur wenige Kilometer von der A8 entfernt."
+
+#: templates/page-about.php:52
+msgid "What makes us different"
+msgstr "Was uns auszeichnet"
+
+#: templates/page-about.php:74
+msgid "Truck electronics specialists — our core area of expertise"
+msgstr "Spezialisten für Lkw-Elektronik — unser Kerngebiet"
+
+#: templates/page-about.php:82
+msgid "We take on complex repairs that other service centers refuse"
+msgstr "Wir übernehmen komplexe Reparaturen, die andere Werkstätten ablehnen"
+
+#: templates/page-about.php:90
+msgid "We provide roadside assistance and repairs 24/7"
+msgstr "Wir bieten Pannenhilfe und Reparaturen rund um die Uhr"
+
+#: templates/page-about.php:98
+msgid "A full service cycle: truck, trailer, and car transporter — all in one place"
+msgstr "Kompletter Service: Lkw, Anhänger und Autotransporter — alles an einem Ort"
+
+#: templates/page-about.php:106
+msgid "Talk to a technician"
+msgstr "Mit einem Techniker sprechen"
+
+#: templates/page-about.php:109
+msgid "Describe the problem — we’ll tell you whether we can take it on and how much time to allow."
+msgstr "Beschreiben Sie das Problem — wir sagen Ihnen, ob wir den Auftrag übernehmen können und wie viel Zeit Sie einplanen sollten."
+
+#: templates/page-about.php:113
+msgid "Contact information"
+msgstr "Kontaktdaten"
+
+#: templates/page-about.php:152 templates/page-about.php:183
+msgid "OKKO-Service mechanics team in work overalls in the workshop"
+msgstr "Mechaniker-Team von OKKO-Service in Arbeitskleidung in der Werkstatt"
+
+#: templates/page-about.php:152 templates/page-about.php:186
+msgid "Team"
+msgstr "Team"
+
+#: templates/page-about.php:153 templates/page-about.php:193
+msgid "Mechanics repairing a car transporter truck in the service bay"
+msgstr "Mechaniker reparieren einen Autotransporter in der Servicehalle"
+
+#: templates/page-about.php:153 templates/page-about.php:196
+msgid "Equipment and Service Bays"
+msgstr "Ausstattung und Servicehallen"
+
+#: templates/page-about.php:203
+msgid "Mechanic with a clipboard giving a thumbs up"
+msgstr "Mechaniker mit Klemmbrett zeigt Daumen hoch"
+
+#: templates/page-about.php:220
+msgid "We provide a warranty on all completed work. The exact terms depend on the type of repair and the specific component."
+msgstr "Wir geben Garantie auf alle durchgeführten Arbeiten. Die genauen Bedingungen hängen von der Art der Reparatur und dem jeweiligen Bauteil ab."
+
+#: templates/page-about.php:240 templates/page-fleet.php:135 templates/page-roadside.php:479
+msgid "Call us or submit a request"
+msgstr "Rufen Sie uns an oder senden Sie eine Anfrage"
+
+#: templates/page-booking.php:133
+msgid ""
+"BOOK A SERVICE\n"
+"APPOINTMENT"
+msgstr ""
+"SERVICETERMIN\n"
+"BUCHEN"
+
+#: templates/page-booking.php:137
+msgid "Fill out the form — we’ll call you back, arrange a convenient time, and let you know approximately how long the repair will take. If it’s urgent, it’s best to call us directly."
+msgstr "Füllen Sie das Formular aus — wir rufen Sie zurück, vereinbaren einen passenden Termin und sagen Ihnen, wie lange die Reparatur ungefähr dauert. Wenn es dringend ist, rufen Sie uns am besten direkt an."
+
+#: templates/page-booking.php:159 templates/page-contacts.php:54 templates/page-waiting.php:140
+msgid "Faster — by phone"
+msgstr "Schneller — per Telefon"
+
+#: templates/page-booking.php:162 templates/page-contacts.php:57 templates/page-waiting.php:143
+msgid "Not all drivers fill out forms from the cab. Give us a call — we’re available 24/7."
+msgstr "Nicht jeder Fahrer füllt Formulare in der Kabine aus. Rufen Sie uns an — wir sind 24/7 erreichbar."
+
+#: templates/page-booking.php:166 templates/page-contacts.php:61 templates/page-waiting.php:147
+msgid "What happens next"
+msgstr "Wie geht es weiter"
+
+#: templates/page-booking.php:168 templates/page-contacts.php:63 templates/page-waiting.php:149
+msgid "We’ll call you back during business hours, arrange the date and time of your visit, tell you what to bring, and give you an estimate of how long the repair will take."
+msgstr "Wir rufen Sie während der Geschäftszeiten zurück, vereinbaren Datum und Uhrzeit Ihres Besuchs, sagen Ihnen, was Sie mitbringen sollen, und schätzen, wie lange die Reparatur dauert."
+
+#: templates/page-contacts.php:15 templates/page-contacts.php:16
+msgid "Three OKKO-Service mechanics laughing together in the workshop"
+msgstr "Drei Mechaniker von OKKO-Service lachen gemeinsam in der Werkstatt"
+
+#: templates/page-contacts.php:27
+msgid "Branches & Contacts"
+msgstr "Standorte & Kontakte"
+
+#: templates/page-fleet.php:14 templates/page-fleet.php:15
+msgid "White truck with a yellow trailer driving past a container port"
+msgstr "Weißer Lkw mit gelbem Anhänger fährt an einem Containerhafen vorbei"
+
+#: templates/page-fleet.php:26
+msgid "Fleet Service"
+msgstr "Flottenservice"
+
+#: templates/page-fleet.php:28
+msgid "Every hour of downtime costs money. Our goal is to get your vehicle back on the road as quickly as possible and keep your business running smoothly."
+msgstr "Jede Stunde Ausfallzeit kostet Geld. Unser Ziel ist es, Ihr Fahrzeug so schnell wie möglich wieder auf die Straße zu bringen und Ihr Geschäft am Laufen zu halten."
+
+#: templates/page-fleet.php:48
+msgid "What we offer companies"
+msgstr "Was wir Unternehmen bieten"
+
+#: templates/page-fleet.php:53 templates/page-fleet.php:86
+msgid "VAT Invoice"
+msgstr "Rechnung mit MwSt."
+
+#: templates/page-fleet.php:53 templates/page-fleet.php:87
+msgid "Full documentation for accounting purposes."
+msgstr "Vollständige Unterlagen für die Buchhaltung."
+
+#: templates/page-fleet.php:54 templates/page-fleet.php:95
+msgid "Quote in Advance"
+msgstr "Kostenvoranschlag im Voraus"
+
+#: templates/page-fleet.php:54 templates/page-fleet.php:96
+msgid "A list of required work and the cost — before we start."
+msgstr "Eine Liste der erforderlichen Arbeiten und die Kosten — bevor wir beginnen."
+
+#: templates/page-fleet.php:55 templates/page-fleet.php:104 templates/page-services.php:243
+msgid "Roadside Assistance"
+msgstr "Pannenhilfe"
+
+#: templates/page-fleet.php:55 templates/page-fleet.php:105
+msgid "Our vehicle is equipped for call-outs on the A8 and A64 motorways."
+msgstr "Unser Fahrzeug ist für Einsätze auf den Autobahnen A8 und A64 ausgestattet."
+
+#: templates/page-fleet.php:56 templates/page-fleet.php:115
+msgid "All work is covered by a warranty."
+msgstr "Auf alle Arbeiten gibt es Garantie."
+
+#: templates/page-roadside.php:15 templates/page-roadside.php:16
+msgid "Mechanic in uniform repairing a truck with tools"
+msgstr "Mechaniker in Uniform repariert einen Lkw mit Werkzeug"
+
+#: templates/page-roadside.php:29
+msgid "We’ll come to you with the necessary equipment and carry out the repair on-site. It’s faster and cheaper than towing the truck to the workshop."
+msgstr "Wir kommen mit der nötigen Ausrüstung zu Ihnen und reparieren vor Ort. Das ist schneller und günstiger, als den Lkw in die Werkstatt abzuschleppen."
+
+#: templates/page-roadside.php:50
+msgid "How we help"
+msgstr "Wie wir helfen"
+
+#: templates/page-roadside.php:57
+msgid "Two options"
+msgstr "Zwei Möglichkeiten"
+
+#: templates/page-roadside.php:67 templates/page-roadside.php:89
+msgid "Main option"
+msgstr "Hauptoption"
+
+#: templates/page-roadside.php:67 templates/page-roadside.php:91
+msgid "Repair directly on the road"
+msgstr "Reparatur direkt an der Straße"
+
+#: templates/page-roadside.php:67 templates/page-roadside.php:93
+msgid "A mobile technician arrives with tools and diagnostic equipment and carries out the repair on-site. The truck can continue its journey."
+msgstr "Ein mobiler Techniker kommt mit Werkzeug und Diagnosegeräten und repariert vor Ort. Der Lkw kann seine Fahrt fortsetzen."
+
+#: templates/page-roadside.php:67 templates/page-roadside.php:97
+msgid "Most issues with the electrical system, pneumatics, engine, or minor mechanical faults can be fixed without towing."
+msgstr "Die meisten Probleme mit Elektrik, Pneumatik, Motor oder kleinere mechanische Defekte lassen sich ohne Abschleppen beheben."
+
+#: templates/page-roadside.php:68 templates/page-roadside.php:101
+msgid "If on-site repair isn’t possible"
+msgstr "Wenn eine Reparatur vor Ort nicht möglich ist"
+
+#: templates/page-roadside.php:68 templates/page-roadside.php:103
+msgid "Towing arrangements"
+msgstr "Abschleppen organisieren"
+
+#: templates/page-roadside.php:68 templates/page-roadside.php:105
+msgid "If the repair cannot be completed on-site, we’ll arrange for the truck to be towed to our workshop in Perl."
+msgstr "Wenn die Reparatur vor Ort nicht möglich ist, organisieren wir das Abschleppen des Lkw in unsere Werkstatt in Perl."
+
+#: templates/page-roadside.php:68 templates/page-roadside.php:109
+msgid "While the truck is being repaired, the driver can wait comfortably in our rest area."
+msgstr "Während der Lkw repariert wird, kann der Fahrer bequem in unserem Aufenthaltsbereich warten."
+
+#: templates/page-roadside.php:121 templates/page-roadside.php:125
+msgid "Where we provide roadside assistance"
+msgstr "Wo wir Pannenhilfe leisten"
+
+#: templates/page-roadside.php:145
+msgid "Perl and surrounding areas"
+msgstr "Perl und Umgebung"
+
+#: templates/page-roadside.php:153
+msgid "Trier and surrounding area"
+msgstr "Trier und Umgebung"
+
+#: templates/page-roadside.php:169
+msgid "A8 motorway"
+msgstr "Autobahn A8"
+
+#: templates/page-roadside.php:177
+msgid "A64 motorway"
+msgstr "Autobahn A64"
+
+#: templates/page-roadside.php:185
+msgid "Luxembourg"
+msgstr "Luxemburg"
+
+#: templates/page-roadside.php:193
+msgid "France"
+msgstr "Frankreich"
+
+#: templates/page-roadside.php:201
+msgid "Switzerland"
+msgstr "Schweiz"
+
+#: templates/page-roadside.php:209
+msgid "Belgium"
+msgstr "Belgien"
+
+#: templates/page-roadside.php:217
+msgid "Netherlands"
+msgstr "Niederlande"
+
+#: templates/page-roadside.php:225
+msgid "Spain"
+msgstr "Spanien"
+
+#: templates/page-roadside.php:233
+msgid "Italy"
+msgstr "Italien"
+
+#: templates/page-roadside.php:243
+msgid "24/7 hotline"
+msgstr "24/7 Hotline"
+
+#: templates/page-roadside.php:245
+msgid "Call us as soon as you realize you can’t continue driving."
+msgstr "Rufen Sie uns an, sobald Sie merken, dass Sie nicht weiterfahren können."
+
+#: templates/page-roadside.php:256
+msgid "Most common breakdowns on the road"
+msgstr "Häufigste Pannen unterwegs"
+
+#: templates/page-roadside.php:263 templates/page-roadside.php:310
+msgid "Truck and trailer pneumatic systems"
+msgstr "Druckluftsysteme für Lkw und Anhänger"
+
+#: templates/page-roadside.php:264 templates/page-roadside.php:322
+msgid "Tire service and tires"
+msgstr "Reifenservice und Reifen"
+
+#: templates/page-roadside.php:264 templates/page-roadside.php:323
+msgid "Truck and trailer tire replacement, tire repair and balancing"
+msgstr "Reifenwechsel, Reifenreparatur und Auswuchten für Lkw und Anhänger"
+
+#: templates/page-roadside.php:265 templates/page-roadside.php:337
+msgid "Truck and trailer braking systems"
+msgstr "Bremssysteme für Lkw und Anhänger"
+
+#: templates/page-roadside.php:327
+msgid "Learn more: Tire service and tires"
+msgstr "Mehr erfahren: Reifenservice und Reifen"
+
+#: templates/page-roadside.php:355 templates/page-roadside.php:356 templates/page-roadside.php:357
+msgid "Mechanic in a blue cap tightening a wheel on a blue truck"
+msgstr "Mechaniker mit blauer Mütze zieht ein Rad an einem blauen Lkw fest"
+
+#: templates/page-roadside.php:368
+msgid "Before we arrive"
+msgstr "Bevor wir eintreffen"
+
+#: templates/page-roadside.php:383
+msgid "Set up a warning triangle and turn on your hazard lights."
+msgstr "Stellen Sie das Warndreieck auf und schalten Sie die Warnblinkanlage ein."
+
+#: templates/page-roadside.php:387
+msgid "Have the following details ready: make, model, license plate number."
+msgstr "Halten Sie folgende Angaben bereit: Marke, Modell, Kennzeichen."
+
+#: templates/page-roadside.php:392
+msgid "Tell us your exact location — motorway, direction of travel, kilometer marker, or nearest exit."
+msgstr "Nennen Sie uns Ihren genauen Standort — Autobahn, Fahrtrichtung, Kilometerangabe oder nächste Ausfahrt."
+
+#: templates/page-roadside.php:398
+msgid "Describe what happened: which warning lights are on, any unusual sounds, and when the problem started."
+msgstr "Beschreiben Sie, was passiert ist: welche Warnleuchten leuchten, ungewöhnliche Geräusche und wann das Problem begann."
+
+#: templates/page-roadside.php:429
+msgid "How long will it take you to arrive?"
+msgstr "Wie lange dauert es, bis Sie da sind?"
+
+#: templates/page-roadside.php:433
+msgid "It depends on where you are and what’s wrong with the vehicle. We’ll give you an estimated arrival time over the phone."
+msgstr "Das hängt davon ab, wo Sie sich befinden und was mit dem Fahrzeug los ist. Die voraussichtliche Ankunftszeit nennen wir Ihnen am Telefon."
+
+#: templates/page-roadside.php:438
+msgid "How much does the call-out cost?"
+msgstr "Was kostet der Einsatz?"
+
+#: templates/page-roadside.php:442
+msgid "We’ll tell you the cost over the phone before we come out. No unexpected charges on-site."
+msgstr "Die Kosten nennen wir Ihnen am Telefon, bevor wir losfahren. Keine unerwarteten Kosten vor Ort."
+
+#: templates/page-roadside.php:447
+msgid "Do you work at night and on weekends?"
+msgstr "Arbeiten Sie nachts und am Wochenende?"
+
+#: templates/page-roadside.php:450
+msgid "Yes. Our phone line is available 24/7, seven days a week."
+msgstr "Ja. Unsere Telefonleitung ist rund um die Uhr, sieben Tage die Woche erreichbar."
+
+#: templates/page-roadside.php:454
+msgid "What if a spare part is needed?"
+msgstr "Was, wenn ein Ersatzteil benötigt wird?"
+
+#: templates/page-roadside.php:458
+msgid "Our technician carries the most commonly needed parts. If a specific part is required, we’ll let you know how quickly we can get it."
+msgstr "Unser Techniker hat die am häufigsten benötigten Teile dabei. Wird ein bestimmtes Teil benötigt, sagen wir Ihnen, wie schnell wir es beschaffen können."
+
+#: templates/page-services.php:14 templates/page-services.php:15
+msgid "Mechanic in work overalls repairing a truck with tools in the workshop"
+msgstr "Mechaniker in Arbeitskleidung repariert einen Lkw mit Werkzeug in der Werkstatt"
+
+#: templates/page-services.php:29
+msgid "Repairs for trucks, trailers, and car transporters — from routine maintenance to complex electronics."
+msgstr "Reparaturen für Lkw, Anhänger und Autotransporter — von der Routinewartung bis zur komplexen Elektronik."
+
+#: templates/page-services.php:77
+msgid "Electronics and Diagnostics"
+msgstr "Elektronik und Diagnose"
+
+#: templates/page-services.php:82 templates/page-services.php:83
+msgid "Electronics Repair and Programming"
+msgstr "Elektronik-Reparatur und Programmierung"
+
+#: templates/page-services.php:84
+msgid "Control units, CPC, EBS, Actros keys, wiring, chip tuning."
+msgstr "Steuergeräte, CPC, EBS, Actros-Schlüssel, Verkabelung, Chiptuning."
+
+#: templates/page-services.php:89 templates/page-services.php:90
+msgid "Computer Diagnostics"
+msgstr "Computerdiagnose"
+
+#: templates/page-services.php:91
+msgid "Fault code reading and troubleshooting of electronic control units."
+msgstr "Auslesen von Fehlercodes und Fehlersuche an elektronischen Steuergeräten."
+
+#: templates/page-services.php:98
+msgid "Mechanics"
+msgstr "Mechanik"
+
+#: templates/page-services.php:105
+msgid "Routine maintenance, filters, injectors, timing belt, cylinder head."
+msgstr "Routinewartung, Filter, Injektoren, Zahnriemen, Zylinderkopf."
+
+#: templates/page-services.php:109 templates/page-services.php:110
+msgid "Brake Repair"
+msgstr "Bremsenreparatur"
+
+#: templates/page-services.php:111
+msgid "Truck and trailer braking systems."
+msgstr "Bremssysteme für Lkw und Anhänger."
+
+#: templates/page-services.php:118
+msgid "Suspension, axles, steering."
+msgstr "Federung, Achsen, Lenkung."
+
+#: templates/page-services.php:125
+msgid "Gearbox, clutch, driveshaft, transfer case."
+msgstr "Getriebe, Kupplung, Antriebswelle, Verteilergetriebe."
+
+#: templates/page-services.php:132
+msgid "Truck and trailer pneumatic systems."
+msgstr "Druckluftsysteme für Lkw und Anhänger."
+
+#: templates/page-services.php:139
+msgid "Hydraulic systems, hoses, cylinders, pumps."
+msgstr "Hydrauliksysteme, Schläuche, Zylinder, Pumpen."
+
+#: templates/page-services.php:146
+msgid "Radiators, pumps, thermostats, hoses."
+msgstr "Kühler, Pumpen, Thermostate, Schläuche."
+
+#: templates/page-services.php:153
+msgid "Bodywork"
+msgstr "Karosserie"
+
+#: templates/page-services.php:158 templates/page-services.php:159
+msgid "Bodywork and Accident Repair"
+msgstr "Karosserie- und Unfallreparatur"
+
+#: templates/page-services.php:160
+msgid "Cab, frame, accident damage repair."
+msgstr "Reparatur von Kabine, Rahmen und Unfallschäden."
+
+#: templates/page-services.php:167
+msgid "Tires, Trailers and Car Transporters"
+msgstr "Reifen, Anhänger und Autotransporter"
+
+#: templates/page-services.php:172 templates/page-services.php:173
+msgid "Tire Service and Tires"
+msgstr "Reifenservice und Reifen"
+
+#: templates/page-services.php:174
+msgid "Replacement, repair and balancing — trucks and trailers."
+msgstr "Wechsel, Reparatur und Auswuchten — Lkw und Anhänger."
+
+#: templates/page-services.php:179 templates/page-services.php:180
+msgid "Trailer and Semi-Trailer Repair"
+msgstr "Reparatur von Anhängern und Sattelaufliegern"
+
+#: templates/page-services.php:181
+msgid "Schmitz, Krone, Kögel, Schwarzmüller and others."
+msgstr "Schmitz, Krone, Kögel, Schwarzmüller und andere."
+
+#: templates/page-services.php:186 templates/page-services.php:187
+msgid "Car Transporter Body Repair"
+msgstr "Aufbaureparatur von Autotransportern"
+
+#: templates/page-services.php:188
+msgid "Rolfo, Kässbohrer, Lohr — body hydraulics and mechanics."
+msgstr "Rolfo, Kässbohrer, Lohr — Aufbauhydraulik und -mechanik."
+
+#: templates/page-services.php:195
+msgid "Additional Technical Services"
+msgstr "Weitere technische Leistungen"
+
+#: templates/page-services.php:200 templates/page-services.php:201
+msgid "Tachographs"
+msgstr "Fahrtenschreiber"
+
+#: templates/page-services.php:202
+msgid "Tachograph inspection and servicing."
+msgstr "Prüfung und Wartung von Fahrtenschreibern."
+
+#: templates/page-services.php:207 templates/page-services.php:208
+msgid "Air Conditioning Recharge"
+msgstr "Klimaanlagen-Befüllung"
+
+#: templates/page-services.php:209
+msgid "Air conditioning system servicing and refrigerant recharge."
+msgstr "Wartung der Klimaanlage und Befüllung mit Kältemittel."
+
+#: templates/page-services.php:213 templates/page-services.php:214
+msgid "Welding"
+msgstr "Schweißarbeiten"
+
+#: templates/page-services.php:215
+msgid "Frames, mounts and metal structures."
+msgstr "Rahmen, Halterungen und Metallkonstruktionen."
+
+#: templates/page-services.php:219 templates/page-services.php:220
+msgid "Glass"
+msgstr "Verglasung"
+
+#: templates/page-services.php:221
+msgid "Windshield and side window replacement."
+msgstr "Austausch von Windschutz- und Seitenscheiben."
+
+#: templates/page-services.php:228
+msgid "Vehicle Inspection"
+msgstr "Fahrzeugprüfung"
+
+#: templates/page-services.php:233 templates/page-services.php:234
+msgid "TÜV/HU Inspection Preparation"
+msgstr "Vorbereitung auf TÜV/HU"
+
+#: templates/page-services.php:235
+msgid "Inspection and correction of any issues before the vehicle inspection."
+msgstr "Prüfung und Behebung aller Mängel vor der Fahrzeugprüfung."
+
+#: templates/page-services.php:248 templates/page-services.php:249
+msgid "24/7 Roadside Assistance"
+msgstr "24/7 Pannenhilfe"
+
+#: templates/page-services.php:250
+msgid "We come to you and carry out repairs directly on the road. Available 24/7."
+msgstr "Wir kommen zu Ihnen und reparieren direkt an der Straße. Rund um die Uhr erreichbar."
+
+#: templates/page-waiting.php:12 templates/page-waiting.php:13 templates/page-waiting.php:14
+msgid "Driver lounge with a kitchenette, a table and chairs at OKKO-Service"
+msgstr "Fahreraufenthaltsraum mit Küchenzeile, Tisch und Stühlen bei OKKO-Service"
+
+#: templates/page-waiting.php:25
+msgid "A Place to Wait During Repairs"
+msgstr "Ein Ort zum Warten während der Reparatur"
+
+#: templates/page-waiting.php:27
+msgid "The vehicle is in the service bay — and the driver doesn’t have to wonder where to go or where to leave their belongings."
+msgstr "Das Fahrzeug ist in der Servicehalle — und der Fahrer muss nicht überlegen, wohin er gehen oder wo er seine Sachen lassen soll."
+
+#: templates/page-waiting.php:44 templates/page-waiting.php:81
+msgid "Space for trucks and trailers on the service center premises."
+msgstr "Platz für Lkw und Anhänger auf dem Gelände des Servicezentrums."
+
+#: templates/page-waiting.php:45 templates/page-waiting.php:93
+msgid "Rest Area"
+msgstr "Ruhebereich"
+
+#: templates/page-waiting.php:45 templates/page-waiting.php:94
+msgid "A comfortable place to wait during repairs."
+msgstr "Ein bequemer Ort zum Warten während der Reparatur."
+
+#: templates/page-waiting.php:46 templates/page-waiting.php:102
+msgid "Shower room for drivers at OKKO-Service"
+msgstr "Duschraum für Fahrer bei OKKO-Service"
+
+#: templates/page-waiting.php:46 templates/page-waiting.php:107
+msgid "Clean and convenient for drivers."
+msgstr "Sauber und bequem für Fahrer."
+
+#: templates/page-waiting.php:47 templates/page-waiting.php:120
+msgid "Free drinks for our customers."
+msgstr "Kostenlose Getränke für unsere Kunden."

@@ -171,3 +171,16 @@ function okko_header_book_link() {
 		'target' => '',
 	);
 }
+
+// URL of a page by its path (EN slug), translated to the current language (Polylang); home_url( $path ) if not found.
+function okko_page_url_by_path( $path ) {
+	$page = get_page_by_path( trim( $path, '/' ) );
+	if ( $page && function_exists( 'pll_get_post' ) ) {
+		$translated = pll_get_post( $page->ID );
+		if ( $translated ) {
+			$page = get_post( $translated );
+		}
+	}
+	$url = $page ? get_permalink( $page ) : '';
+	return $url ? $url : home_url( $path );
+}

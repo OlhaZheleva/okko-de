@@ -10,14 +10,14 @@
             $contact_lng = okko_language_field( 'contact_lng', '6.37540', 'option' );
             $directions_fallback = [
                 'url' => add_query_arg( [ 'api' => '1', 'destination' => $contact_lat . ',' . $contact_lng ], 'https://www.google.com/maps/dir/' ),
-                'title' => 'Get directions',
+                'title' => __( 'Get directions', 'okko' ),
                 'target' => '_blank',
             ];
             $contact_directions = okko_language_field( 'contact_directions_link', $directions_fallback, 'option' );
             if ( ! is_array( $contact_directions ) || empty( $contact_directions['url'] ) ) {
                 $contact_directions = $directions_fallback;
             }
-            $contact_directions_title = ! empty( $contact_directions['title'] ) ? $contact_directions['title'] : 'Get directions';
+            $contact_directions_title = ! empty( $contact_directions['title'] ) ? $contact_directions['title'] : __( 'Get directions', 'okko' );
             $map_language = okko_language_code();
             $map_path = '/assets/img/home/map-' . $map_language . '.svg';
             if ( ! file_exists( get_template_directory() . $map_path ) ) {
@@ -30,7 +30,7 @@
             <div class="heromap__map">
                 <div class="heromap__map-img">
                     <img fetchpriority="high" src="<?php echo esc_url( get_template_directory_uri() . $map_path ); ?>" width="1145" height="1034"
-                        alt="Map of Europe with OKKO-Service branches">
+                        alt="<?php esc_attr_e( 'Map of Europe with OKKO-Service branches', 'okko' ); ?>">
                     <button class="heromap__pin heromap__pin--upper" type="button" aria-expanded="false"
                         aria-controls="heromap-branch-upper" aria-label="OKKO-Service Perl"></button>
                     <button class="heromap__pin heromap__pin--lower" type="button" aria-expanded="false"
@@ -39,7 +39,7 @@
             </div>
             <div class="heromap__branch" id="heromap-branch-upper" role="dialog"
                 aria-labelledby="heromap-branch-upper-title" hidden>
-                <button class="heromap__close" type="button" aria-label="Close">
+                <button class="heromap__close" type="button" aria-label="<?php esc_attr_e( 'Close', 'okko' ); ?>">
                     <svg class="icon" width="6" height="7" aria-hidden="true" focusable="false">
                         <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-close"></use>
                     </svg>
@@ -65,7 +65,7 @@
                                 <?php echo esc_html( $contact_lat . ', ' . $contact_lng ); ?>
                             </span>
                         </p>
-                        <a class="heromap__contact" href="tel:<?php echo esc_attr( $contact_phone_number ); ?>" aria-label="<?php echo esc_attr( 'Call ' . $contact_phone ); ?>">
+                        <a class="heromap__contact" href="tel:<?php echo esc_attr( $contact_phone_number ); ?>" aria-label="<?php echo esc_attr( sprintf( __( 'Call %s', 'okko' ), $contact_phone ) ); ?>">
                             <span class="heromap__icon">
                                 <svg class="icon" width="16" height="16" aria-hidden="true" focusable="false">
                                     <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-phone"></use>
@@ -76,12 +76,12 @@
                     </div>
                     <a class="heromap__route btn btn--yellow btn--full"
                         href="<?php echo esc_url( $contact_directions['url'] ); ?>" target="_blank"
-                        rel="noopener" aria-label="<?php echo esc_attr( $contact_directions_title . ' to OKKO-Service Perl (opens in a new tab)' ); ?>"><?php echo esc_html( $contact_directions_title ); ?></a>
+                        rel="noopener" aria-label="<?php echo esc_attr( sprintf( __( '%s to OKKO-Service Perl (opens in a new tab)', 'okko' ), $contact_directions_title ) ); ?>"><?php echo esc_html( $contact_directions_title ); ?></a>
                 </div>
             </div>
             <div class="heromap__branch" id="heromap-branch-lower" role="dialog"
                 aria-labelledby="heromap-branch-lower-title" hidden>
-                <button class="heromap__close" type="button" aria-label="Close">
+                <button class="heromap__close" type="button" aria-label="<?php esc_attr_e( 'Close', 'okko' ); ?>">
                     <svg class="icon" width="6" height="7" aria-hidden="true" focusable="false">
                         <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-close"></use>
                     </svg>
@@ -107,7 +107,7 @@
                                 <?php echo esc_html( $contact_lat . ', ' . $contact_lng ); ?>
                             </span>
                         </p>
-                        <a class="heromap__contact" href="tel:<?php echo esc_attr( $contact_phone_number ); ?>" aria-label="<?php echo esc_attr( 'Call ' . $contact_phone ); ?>">
+                        <a class="heromap__contact" href="tel:<?php echo esc_attr( $contact_phone_number ); ?>" aria-label="<?php echo esc_attr( sprintf( __( 'Call %s', 'okko' ), $contact_phone ) ); ?>">
                             <span class="heromap__icon">
                                 <svg class="icon" width="16" height="16" aria-hidden="true" focusable="false">
                                     <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-phone"></use>
@@ -118,28 +118,22 @@
                     </div>
                     <a class="heromap__route btn btn--yellow btn--full"
                         href="<?php echo esc_url( $contact_directions['url'] ); ?>" target="_blank"
-                        rel="noopener" aria-label="<?php echo esc_attr( $contact_directions_title . ' to OKKO-Service Perl (opens in a new tab)' ); ?>"><?php echo esc_html( $contact_directions_title ); ?></a>
+                        rel="noopener" aria-label="<?php echo esc_attr( sprintf( __( '%s to OKKO-Service Perl (opens in a new tab)', 'okko' ), $contact_directions_title ) ); ?>"><?php echo esc_html( $contact_directions_title ); ?></a>
                 </div>
             </div>
             <div class="heromap__backdrop" hidden></div>
             <div class="heromap__container">
-                <h1 class="heromap__title title title--hero">
-                    Advanced
-                    <br>
-                    truck
-                    <br>
-                    electronics
-                </h1>
+                <h1 class="heromap__title title title--hero"><?php echo nl2br( esc_html( okko_text( 'hero_title', __( "Advanced\ntruck\nelectronics", 'okko' ) ) ) ); ?></h1>
                 <div class="heromap__card card card--sm">
                     <p class="heromap__copy text text--muted">
-                        Europe’s #1 for truck electronics repair. We handle repairs of any complexity and provide 24/7
-                        roadside service.
+                        <?php echo nl2br( esc_html( okko_text( 'hero_text', __( 'Europe’s #1 for truck electronics repair. We handle repairs of any complexity and provide 24/7 roadside service.', 'okko' ) ) ) ); ?>
                     </p>
+                    <?php $hero_services_link = okko_link( 'hero_services_link', okko_template_page_url( 'templates/page-services.php', '/services/' ), __( 'All services', 'okko' ) ); ?>
                     <div class="heromap__actions">
                         <a class="heromap__button btn btn--yellow btn--full" href="tel:<?php echo esc_attr( $contact_phone_number ); ?>"
-                            aria-label="<?php echo esc_attr( 'Call ' . $contact_phone ); ?>"><?php echo esc_html( $contact_phone ); ?></a>
-                        <a class="heromap__button btn btn--blue btn--full" href="<?php echo esc_url( home_url( '/' ) ); ?>"
-                            aria-label="All services">All services</a>
+                            aria-label="<?php echo esc_attr( sprintf( __( 'Call %s', 'okko' ), $contact_phone ) ); ?>"><?php echo esc_html( $contact_phone ); ?></a>
+                        <a class="heromap__button btn btn--blue btn--full" href="<?php echo esc_url( $hero_services_link['url'] ); ?>"
+                            aria-label="<?php echo esc_attr( $hero_services_link['title'] ); ?>" target="<?php echo esc_attr( $hero_services_link['target'] ); ?>"><?php echo esc_html( $hero_services_link['title'] ); ?></a>
                     </div>
                 </div>
             </div>
@@ -148,20 +142,20 @@
             <div class="breakdown__container">
                 <div data-att-watcher="" data-att-watcher-once="" data-att-watcher-threshold="0.1"
                     class="breakdown__intro reveal">
-                    <h2 class="breakdown__title title"><?php echo esc_html( okko_text( 'breakdown_title', 'Broken down on the road?' ) ); ?></h2>
+                    <h2 class="breakdown__title title"><?php echo esc_html( okko_text( 'breakdown_title', __( 'Broken down on the road?', 'okko' ) ) ); ?></h2>
                     <span class="breakdown__label section-label">
                         <span class="icon-circle">
                             <svg class="icon" width="16" height="16" aria-hidden="true" focusable="false">
                                 <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-settings"></use>
                             </svg>
                         </span>
-                        <span class="section-label__text"><?php echo esc_html( okko_text( 'breakdown_label', 'We’ll repair it on the spot' ) ); ?></span>
+                        <span class="section-label__text"><?php echo esc_html( okko_text( 'breakdown_label', __( 'We’ll repair it on the spot', 'okko' ) ) ); ?></span>
                     </span>
                     <p class="breakdown__text text">
-                        <?php echo nl2br( esc_html( okko_text( 'breakdown_text', 'We provide roadside assistance across Europe: Luxembourg, France, Switzerland, Belgium, the Netherlands, Spain, and Italy.' ) ) ); ?>
+                        <?php echo nl2br( esc_html( okko_text( 'breakdown_text', __( 'We provide roadside assistance across Europe: Luxembourg, France, Switzerland, Belgium, the Netherlands, Spain, and Italy.', 'okko' ) ) ) ); ?>
                     </p>
                     <div class="breakdown__actions">
-                        <?php $breakdown_info_link = okko_link( 'breakdown_info_link', home_url( '/' ), 'How it works' ); ?>
+                        <?php $breakdown_info_link = okko_link( 'breakdown_info_link', home_url( '/' ), __( 'How it works', 'okko' ) ); ?>
                         <a class="breakdown__button btn btn--blue" href="<?php echo esc_url( $breakdown_info_link['url'] ); ?>" aria-label="<?php echo esc_attr( $breakdown_info_link['title'] ); ?>">
                             <svg class="icon" width="20" height="20" aria-hidden="true" focusable="false">
                                 <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-question"></use>
@@ -169,7 +163,7 @@
                             <span><?php echo esc_html( $breakdown_info_link['title'] ); ?></span>
                         </a>
                         <a class="breakdown__button btn btn--yellow" href="tel:<?php echo esc_attr( $contact_phone_number ); ?>"
-                            aria-label="<?php echo esc_attr( 'Call ' . $contact_phone ); ?>">
+                            aria-label="<?php echo esc_attr( sprintf( __( 'Call %s', 'okko' ), $contact_phone ) ); ?>">
                             <svg class="icon" width="20" height="20" aria-hidden="true" focusable="false">
                                 <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-phone"></use>
                             </svg>
@@ -179,7 +173,7 @@
                 </div>
                 <div data-att-watcher="" data-att-watcher-once="" data-att-watcher-threshold="0.1"
                     class="breakdown__card reveal">
-                    <h3 class="breakdown__subtitle title title--second"><?php echo esc_html( okko_text( 'breakdown_list_title', 'What should you tell us over the phone?' ) ); ?></h3>
+                    <h3 class="breakdown__subtitle title title--second"><?php echo esc_html( okko_text( 'breakdown_list_title', __( 'What should you tell us over the phone?', 'okko' ) ) ); ?></h3>
                     <ul class="breakdown__list">
                         <?php if ( have_rows( 'breakdown_items' ) ) : ?>
                             <?php while ( have_rows( 'breakdown_items' ) ) : the_row(); ?>
@@ -199,7 +193,7 @@
                                     <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-truck"></use>
                                 </svg>
                             </span>
-                            <span class="text text--muted">Vehicle make, model, and license plate number</span>
+                            <span class="text text--muted"><?php esc_html_e( 'Vehicle make, model, and license plate number', 'okko' ); ?></span>
                         </li>
                         <li class="breakdown__item">
                             <span class="breakdown__icon">
@@ -207,7 +201,7 @@
                                     <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-location"></use>
                                 </svg>
                             </span>
-                            <span class="text text--muted">Your location — motorway, direction, kilometer marker</span>
+                            <span class="text text--muted"><?php esc_html_e( 'Your location — motorway, direction, kilometer marker', 'okko' ); ?></span>
                         </li>
                         <li class="breakdown__item">
                             <span class="breakdown__icon">
@@ -215,8 +209,7 @@
                                     <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-flash"></use>
                                 </svg>
                             </span>
-                            <span class="text text--muted">Which warning lights or error messages are showing on the
-                                dashboard</span>
+                            <span class="text text--muted"><?php esc_html_e( 'Which warning lights or error messages are showing on the dashboard', 'okko' ); ?></span>
                         </li>
                         <li class="breakdown__item">
                             <span class="breakdown__icon">
@@ -224,7 +217,7 @@
                                     <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-clock"></use>
                                 </svg>
                             </span>
-                            <span class="text text--muted">What exactly happened and when the problem started</span>
+                            <span class="text text--muted"><?php esc_html_e( 'What exactly happened and when the problem started', 'okko' ); ?></span>
                         </li>
                         <?php endif; ?>
                     </ul>
@@ -234,7 +227,7 @@
         <section data-att-advantages="" class="advantages">
             <div class="advantages__container">
                 <h2 data-att-watcher="" data-att-watcher-once="" data-att-watcher-threshold="0.1"
-                    class="advantages__title title reveal"><?php echo esc_html( okko_text( 'advantages_title', 'Three reasons customers come to us' ) ); ?></h2>
+                    class="advantages__title title reveal"><?php echo esc_html( okko_text( 'advantages_title', __( 'Three reasons customers come to us', 'okko' ) ) ); ?></h2>
                 <ul data-att-watcher="" data-att-watcher-once="" data-att-watcher-threshold="0.1"
                     class="advantages__list reveal">
                     <?php if ( have_rows( 'advantages_items' ) ) : ?>
@@ -260,15 +253,13 @@
                                     <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-flash"></use>
                                 </svg>
                             </span>
-                            <span class="section-label__text">Specialization</span>
+                            <span class="section-label__text"><?php esc_html_e( 'Specialization', 'okko' ); ?></span>
                         </span>
-                        <h3 class="title title--second">Truck electronics</h3>
+                        <h3 class="title title--second"><?php esc_html_e( 'Truck electronics', 'okko' ); ?></h3>
                         <p class="text text--muted">
-                            Control units, CPC, EBS, Mercedes-Benz Actros keys, wiring, and chip tuning. We repair
-                            components where others recommend replacing the entire unit.
+                            <?php esc_html_e( 'Control units, CPC, EBS, Mercedes-Benz Actros keys, wiring, and chip tuning. We repair components where others recommend replacing the entire unit.', 'okko' ); ?>
                         </p>
                     </li>
-                    <?php endif; ?>
                     <li class="advantages__card card card--dark">
                         <span class="advantages__label section-label section-label--sm">
                             <span class="icon-circle">
@@ -276,11 +267,11 @@
                                     <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-complexity"></use>
                                 </svg>
                             </span>
-                            <span class="section-label__text">Complex repairs</span>
+                            <span class="section-label__text"><?php esc_html_e( 'Complex repairs', 'okko' ); ?></span>
                         </span>
-                        <h3 class="title title--second">We handle complex cases</h3>
+                        <h3 class="title title--second"><?php esc_html_e( 'We handle complex cases', 'okko' ); ?></h3>
                         <p class="text text--muted">
-                            Repairs of any level of complexity — including jobs that other workshops have turned down.
+                            <?php esc_html_e( 'Repairs of any level of complexity — including jobs that other workshops have turned down.', 'okko' ); ?>
                         </p>
                     </li>
                     <li class="advantages__card card card--dark">
@@ -290,14 +281,14 @@
                                     <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-road-perspective"></use>
                                 </svg>
                             </span>
-                            <span class="section-label__text">Roadside assistance</span>
+                            <span class="section-label__text"><?php esc_html_e( 'Roadside assistance', 'okko' ); ?></span>
                         </span>
-                        <h3 class="title title--second">Roadside repairs 24/7</h3>
+                        <h3 class="title title--second"><?php esc_html_e( 'Roadside repairs 24/7', 'okko' ); ?></h3>
                         <p class="text text--muted">
-                            Not just towing. We come with the necessary equipment and repair the vehicle on-site, 24
-                            hours a day, 7 days a week.
+                            <?php esc_html_e( 'Not just towing. We come with the necessary equipment and repair the vehicle on-site, 24 hours a day, 7 days a week.', 'okko' ); ?>
                         </p>
                     </li>
+                    <?php endif; ?>
                 </ul>
             </div>
         </section>
@@ -305,14 +296,14 @@
             <div class="vehicles__container">
                 <div data-att-watcher="" data-att-watcher-once="" data-att-watcher-threshold="0.1"
                     class="vehicles__head reveal">
-                    <h2 class="vehicles__title title"><?php echo esc_html( okko_text( 'services_title', 'Truck, trailer, car transporter' ) ); ?></h2>
+                    <h2 class="vehicles__title title"><?php echo esc_html( okko_text( 'services_title', __( 'Truck, trailer, car transporter', 'okko' ) ) ); ?></h2>
                     <span class="section-label">
                         <span class="icon-circle">
                             <svg class="icon" width="16" height="16" aria-hidden="true" focusable="false">
                                 <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-engineering"></use>
                             </svg>
                         </span>
-                        <span class="section-label__text"><?php echo esc_html( okko_text( 'services_label', 'Services' ) ); ?></span>
+                        <span class="section-label__text"><?php echo esc_html( okko_text( 'services_label', __( 'Services', 'okko' ) ) ); ?></span>
                     </span>
                 </div>
                 <ul data-att-watcher="" data-att-watcher-once="" data-att-watcher-threshold="0.1"
@@ -323,7 +314,7 @@
                             $service_title = get_sub_field( 'title' );
                             $service_link = get_sub_field( 'link' );
                             $service_link_url = is_array( $service_link ) && ! empty( $service_link['url'] ) ? $service_link['url'] : home_url( '/' );
-                            $service_link_title = is_array( $service_link ) && ! empty( $service_link['title'] ) ? $service_link['title'] : 'Learn more';
+                            $service_link_title = is_array( $service_link ) && ! empty( $service_link['title'] ) ? $service_link['title'] : __( 'Learn more', 'okko' );
                             $service_link_target = is_array( $service_link ) && ! empty( $service_link['target'] ) ? $service_link['target'] : '_self';
                             ?>
                             <li class="vehicles__card card card--hover-dark">
@@ -331,7 +322,7 @@
                                     <h3 class="title title--third"><?php echo esc_html( $service_title ); ?></h3>
                                     <p class="text text--muted"><?php echo nl2br( esc_html( get_sub_field( 'text' ) ) ); ?></p>
                                 </div>
-                                <a class="vehicles__button btn btn--blue btn--full" href="<?php echo esc_url( $service_link_url ); ?>" aria-label="<?php echo esc_attr( $service_link_title . ': ' . $service_title ); ?>" target="<?php echo esc_attr( $service_link_target ); ?>">
+                                <a class="vehicles__button btn btn--blue btn--full" href="<?php echo esc_url( $service_link_url ); ?>" aria-label="<?php echo esc_attr( sprintf( __( '%1$s: %2$s', 'okko' ), $service_link_title, $service_title ) ); ?>" target="<?php echo esc_attr( $service_link_target ); ?>">
                                     <svg class="icon" width="20" height="20" aria-hidden="true" focusable="false">
                                         <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-question"></use>
                                     </svg>
@@ -339,7 +330,7 @@
                                 </a>
                             </li>
                         <?php endwhile; ?>
-                        <?php $services_all_link = okko_link( 'services_all_link', home_url( '/' ), 'View all 19 services' ); ?>
+                        <?php $services_all_link = okko_link( 'services_all_link', okko_template_page_url( 'templates/page-services.php', '/services/' ), __( 'View all 19 services', 'okko' ) ); ?>
                         <li class="vehicles__item">
                             <a class="vehicles__all card" href="<?php echo esc_url( $services_all_link['url'] ); ?>" aria-label="<?php echo esc_attr( $services_all_link['title'] ); ?>" target="<?php echo esc_attr( $services_all_link['target'] ); ?>">
                                 <svg class="icon" width="46" height="46" aria-hidden="true" focusable="false">
@@ -351,102 +342,101 @@
                     <?php else : ?>
                     <li class="vehicles__card card card--hover-dark">
                         <div class="vehicles__body">
-                            <h3 class="title title--third">Electronics repair and programming</h3>
-                            <p class="text text--muted">Control units, CPC, EBS, Actros keys, wiring, chip tuning</p>
+                            <h3 class="title title--third"><?php esc_html_e( 'Electronics repair and programming', 'okko' ); ?></h3>
+                            <p class="text text--muted"><?php esc_html_e( 'Control units, CPC, EBS, Actros keys, wiring, chip tuning', 'okko' ); ?></p>
                         </div>
                         <a class="vehicles__button btn btn--blue btn--full" href="<?php echo esc_url( home_url( '/' ) ); ?>"
-                            aria-label="Learn more: Electronics repair and programming">
+                            aria-label="<?php esc_attr_e( 'Learn more: Electronics repair and programming', 'okko' ); ?>">
                             <svg class="icon" width="20" height="20" aria-hidden="true" focusable="false">
                                 <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-question"></use>
                             </svg>
-                            <span>Learn more</span>
+                            <span><?php esc_html_e( 'Learn more', 'okko' ); ?></span>
                         </a>
                     </li>
                     <li class="vehicles__card card card--hover-dark">
                         <div class="vehicles__body">
-                            <h3 class="title title--third">Computer diagnostics</h3>
-                            <p class="text text--muted">Fault code reading and troubleshooting of control units</p>
+                            <h3 class="title title--third"><?php esc_html_e( 'Computer diagnostics', 'okko' ); ?></h3>
+                            <p class="text text--muted"><?php esc_html_e( 'Fault code reading and troubleshooting of control units', 'okko' ); ?></p>
                         </div>
                         <a class="vehicles__button btn btn--blue btn--full" href="<?php echo esc_url( home_url( '/' ) ); ?>"
-                            aria-label="Learn more: Computer diagnostics">
+                            aria-label="<?php esc_attr_e( 'Learn more: Computer diagnostics', 'okko' ); ?>">
                             <svg class="icon" width="20" height="20" aria-hidden="true" focusable="false">
                                 <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-question"></use>
                             </svg>
-                            <span>Learn more</span>
+                            <span><?php esc_html_e( 'Learn more', 'okko' ); ?></span>
                         </a>
                     </li>
                     <li class="vehicles__card card card--hover-dark">
                         <div class="vehicles__body">
-                            <h3 class="title title--third">Engine repair</h3>
-                            <p class="text text--muted">Maintenance, oil and filter changes, injectors, camshaft,
-                                cylinder head</p>
+                            <h3 class="title title--third"><?php esc_html_e( 'Engine repair', 'okko' ); ?></h3>
+                            <p class="text text--muted"><?php esc_html_e( 'Maintenance, oil and filter changes, injectors, camshaft, cylinder head', 'okko' ); ?></p>
                         </div>
                         <a class="vehicles__button btn btn--blue btn--full" href="<?php echo esc_url( home_url( '/' ) ); ?>"
-                            aria-label="Learn more: Engine repair">
+                            aria-label="<?php esc_attr_e( 'Learn more: Engine repair', 'okko' ); ?>">
                             <svg class="icon" width="20" height="20" aria-hidden="true" focusable="false">
                                 <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-question"></use>
                             </svg>
-                            <span>Learn more</span>
+                            <span><?php esc_html_e( 'Learn more', 'okko' ); ?></span>
                         </a>
                     </li>
                     <li class="vehicles__card card card--hover-dark">
                         <div class="vehicles__body">
-                            <h3 class="title title--third">Brake repair</h3>
-                            <p class="text text--muted">Brake systems for trucks and trailers</p>
+                            <h3 class="title title--third"><?php esc_html_e( 'Brake repair', 'okko' ); ?></h3>
+                            <p class="text text--muted"><?php esc_html_e( 'Brake systems for trucks and trailers', 'okko' ); ?></p>
                         </div>
                         <a class="vehicles__button btn btn--blue btn--full" href="<?php echo esc_url( home_url( '/' ) ); ?>"
-                            aria-label="Learn more: Brake repair">
+                            aria-label="<?php esc_attr_e( 'Learn more: Brake repair', 'okko' ); ?>">
                             <svg class="icon" width="20" height="20" aria-hidden="true" focusable="false">
                                 <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-question"></use>
                             </svg>
-                            <span>Learn more</span>
+                            <span><?php esc_html_e( 'Learn more', 'okko' ); ?></span>
                         </a>
                     </li>
                     <li class="vehicles__card card card--hover-dark">
                         <div class="vehicles__body">
-                            <h3 class="title title--third">Chassis diagnostics and repair</h3>
-                            <p class="text text--muted">Suspension, axles, steering</p>
+                            <h3 class="title title--third"><?php esc_html_e( 'Chassis diagnostics and repair', 'okko' ); ?></h3>
+                            <p class="text text--muted"><?php esc_html_e( 'Suspension, axles, steering', 'okko' ); ?></p>
                         </div>
                         <a class="vehicles__button btn btn--blue btn--full" href="<?php echo esc_url( home_url( '/' ) ); ?>"
-                            aria-label="Learn more: Chassis diagnostics and repair">
+                            aria-label="<?php esc_attr_e( 'Learn more: Chassis diagnostics and repair', 'okko' ); ?>">
                             <svg class="icon" width="20" height="20" aria-hidden="true" focusable="false">
                                 <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-question"></use>
                             </svg>
-                            <span>Learn more</span>
+                            <span><?php esc_html_e( 'Learn more', 'okko' ); ?></span>
                         </a>
                     </li>
                     <li class="vehicles__card card card--hover-dark">
                         <div class="vehicles__body">
-                            <h3 class="title title--third">Gearbox, clutch and transmission</h3>
-                            <p class="text text--muted">Gearbox, clutch, driveshaft, gearbox oil</p>
+                            <h3 class="title title--third"><?php esc_html_e( 'Gearbox, clutch and transmission', 'okko' ); ?></h3>
+                            <p class="text text--muted"><?php esc_html_e( 'Gearbox, clutch, driveshaft, gearbox oil', 'okko' ); ?></p>
                         </div>
                         <a class="vehicles__button btn btn--blue btn--full" href="<?php echo esc_url( home_url( '/' ) ); ?>"
-                            aria-label="Learn more: Gearbox, clutch and transmission">
+                            aria-label="<?php esc_attr_e( 'Learn more: Gearbox, clutch and transmission', 'okko' ); ?>">
                             <svg class="icon" width="20" height="20" aria-hidden="true" focusable="false">
                                 <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-question"></use>
                             </svg>
-                            <span>Learn more</span>
+                            <span><?php esc_html_e( 'Learn more', 'okko' ); ?></span>
                         </a>
                     </li>
                     <li class="vehicles__card card card--hover-dark">
                         <div class="vehicles__body">
-                            <h3 class="title title--third">Pneumatics</h3>
-                            <p class="text text--muted">Truck and trailer air systems</p>
+                            <h3 class="title title--third"><?php esc_html_e( 'Pneumatics', 'okko' ); ?></h3>
+                            <p class="text text--muted"><?php esc_html_e( 'Truck and trailer air systems', 'okko' ); ?></p>
                         </div>
                         <a class="vehicles__button btn btn--blue btn--full" href="<?php echo esc_url( home_url( '/' ) ); ?>"
-                            aria-label="Learn more: Pneumatics">
+                            aria-label="<?php esc_attr_e( 'Learn more: Pneumatics', 'okko' ); ?>">
                             <svg class="icon" width="20" height="20" aria-hidden="true" focusable="false">
                                 <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-question"></use>
                             </svg>
-                            <span>Learn more</span>
+                            <span><?php esc_html_e( 'Learn more', 'okko' ); ?></span>
                         </a>
                     </li>
                     <li class="vehicles__item">
-                        <a class="vehicles__all card" href="<?php echo esc_url( home_url( '/' ) ); ?>" aria-label="View all 19 services">
+                        <a class="vehicles__all card" href="<?php echo esc_url( home_url( '/' ) ); ?>" aria-label="<?php esc_attr_e( 'View all 19 services', 'okko' ); ?>">
                             <svg class="icon" width="46" height="46" aria-hidden="true" focusable="false">
                                 <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-eye-scan"></use>
                             </svg>
-                            <span class="title title--second">View all 19 services</span>
+                            <span class="title title--second"><?php esc_html_e( 'View all 19 services', 'okko' ); ?></span>
                         </a>
                     </li>
                     <?php endif; ?>
@@ -455,8 +445,8 @@
         </section>
         <section data-att-complex="" class="complex">
             <?php
-            $complex_desktop_image = okko_img( 'complex_desktop_image', get_template_directory_uri() . '/assets/img/home/complex-repairs.webp', 'Mechanic repairing a truck at OKKO-Service' );
-            $complex_mobile_image = okko_img( 'complex_mobile_image', get_template_directory_uri() . '/assets/img/home/complex-repairs-mobile.webp', 'Mechanic repairing a truck at OKKO-Service' );
+            $complex_desktop_image = okko_img( 'complex_desktop_image', get_template_directory_uri() . '/assets/img/home/complex-repairs.webp', __( 'Mechanic repairing a truck at OKKO-Service', 'okko' ) );
+            $complex_mobile_image = okko_img( 'complex_mobile_image', get_template_directory_uri() . '/assets/img/home/complex-repairs-mobile.webp', __( 'Mechanic repairing a truck at OKKO-Service', 'okko' ) );
             ?>
             <picture class="complex__picture">
                 <source srcset="<?php echo esc_url( $complex_desktop_image['url'] ); ?>" media="(min-width: 51.311em)" width="1010"
@@ -469,11 +459,11 @@
                     <div data-att-watcher="" data-att-watcher-once="" data-att-watcher-threshold="0.1"
                         class="complex__head reveal">
                         <h2 class="title">
-                            <?php echo esc_html( okko_text( 'complex_title_before', 'A service that takes' ) ); ?>
-                            <span class="complex__accent"><?php echo esc_html( okko_text( 'complex_title_accent', 'on what others turn down' ) ); ?></span>
+                            <?php echo esc_html( okko_text( 'complex_title_before', __( 'A service that takes', 'okko' ) ) ); ?>
+                            <span class="complex__accent"><?php echo esc_html( okko_text( 'complex_title_accent', __( 'on what others turn down', 'okko' ) ) ); ?></span>
                         </h2>
                         <p class="text">
-                            <?php echo nl2br( esc_html( okko_text( 'complex_text', 'OKKO-Service is a service center for trucks, trailers, and car transporters in Perl, at the crossroads of Germany, Luxembourg, and France. Our main specialization is truck electronics: repair and programming of control units, including complex cases.' ) ) ); ?>
+                            <?php echo nl2br( esc_html( okko_text( 'complex_text', __( 'OKKO-Service is a service center for trucks, trailers, and car transporters in Perl, at the crossroads of Germany, Luxembourg, and France. Our main specialization is truck electronics: repair and programming of control units, including complex cases.', 'okko' ) ) ) ); ?>
                         </p>
                     </div>
                     <ul data-att-watcher="" data-att-watcher-once="" data-att-watcher-threshold="0.1"
@@ -488,38 +478,37 @@
                             <?php endwhile; ?>
                         <?php else : ?>
                         <li class="complex__card card">
-                            <span class="badge badge--yellow">Price</span>
-                            <h3 class="title title--third">Cost estimate before work begins</h3>
-                            <p class="text text--muted">We agree on the scope of work and the cost before starting the
-                                repair.</p>
+                            <span class="badge badge--yellow"><?php esc_html_e( 'Price', 'okko' ); ?></span>
+                            <h3 class="title title--third"><?php esc_html_e( 'Cost estimate before work begins', 'okko' ); ?></h3>
+                            <p class="text text--muted"><?php esc_html_e( 'We agree on the scope of work and the cost before starting the repair.', 'okko' ); ?></p>
                         </li>
                         <li class="complex__card card">
-                            <span class="badge badge--yellow">Warranty</span>
-                            <h3 class="title title--third">We stand behind our work</h3>
-                            <p class="text text--muted">Warranty on all completed repairs.</p>
+                            <span class="badge badge--yellow"><?php esc_html_e( 'Warranty', 'okko' ); ?></span>
+                            <h3 class="title title--third"><?php esc_html_e( 'We stand behind our work', 'okko' ); ?></h3>
+                            <p class="text text--muted"><?php esc_html_e( 'Warranty on all completed repairs.', 'okko' ); ?></p>
                         </li>
                         <li class="complex__card card">
-                            <span class="badge badge--yellow">Business</span>
-                            <h3 class="title title--third">VAT invoice</h3>
-                            <p class="text text--muted">Full set of documents for transport companies.</p>
+                            <span class="badge badge--yellow"><?php esc_html_e( 'Business', 'okko' ); ?></span>
+                            <h3 class="title title--third"><?php esc_html_e( 'VAT invoice', 'okko' ); ?></h3>
+                            <p class="text text--muted"><?php esc_html_e( 'Full set of documents for transport companies.', 'okko' ); ?></p>
                         </li>
                         <li class="complex__card card">
-                            <span class="badge badge--yellow">Location</span>
-                            <h3 class="title title--third">200 m from the A8 exit</h3>
-                            <p class="text text--muted">14 km from the A64. No need to drive into the city.</p>
+                            <span class="badge badge--yellow"><?php esc_html_e( 'Location', 'okko' ); ?></span>
+                            <h3 class="title title--third"><?php esc_html_e( '200 m from the A8 exit', 'okko' ); ?></h3>
+                            <p class="text text--muted"><?php esc_html_e( '14 km from the A64. No need to drive into the city.', 'okko' ); ?></p>
                         </li>
                         <?php endif; ?>
                     </ul>
                     <div data-att-watcher="" data-att-watcher-once="" data-att-watcher-threshold="0.1"
                         class="complex__actions reveal">
-                        <?php $complex_about_link = okko_link( 'complex_about_link', home_url( '/' ), 'About us' ); ?>
+                        <?php $complex_about_link = okko_link( 'complex_about_link', home_url( '/' ), __( 'About us', 'okko' ) ); ?>
                         <a class="btn btn--blue btn--full" href="<?php echo esc_url( $complex_about_link['url'] ); ?>" aria-label="<?php echo esc_attr( $complex_about_link['title'] ); ?>" target="<?php echo esc_attr( $complex_about_link['target'] ); ?>">
                             <svg class="icon" width="20" height="20" aria-hidden="true" focusable="false">
                                 <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-about"></use>
                             </svg>
                             <span><?php echo esc_html( $complex_about_link['title'] ); ?></span>
                         </a>
-                        <?php $complex_fleet_link = okko_link( 'complex_fleet_link', home_url( '/' ), 'For companies' ); ?>
+                        <?php $complex_fleet_link = okko_link( 'complex_fleet_link', home_url( '/' ), __( 'For companies', 'okko' ) ); ?>
                         <a class="btn btn--yellow btn--full" href="<?php echo esc_url( $complex_fleet_link['url'] ); ?>" aria-label="<?php echo esc_attr( $complex_fleet_link['title'] ); ?>" target="<?php echo esc_attr( $complex_fleet_link['target'] ); ?>">
                             <svg class="icon" width="20" height="20" aria-hidden="true" focusable="false">
                                 <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-suitcase"></use>
@@ -553,7 +542,7 @@
                         </svg>
                         <div class="numbers__body">
                             <p class="numbers__value title">10+</p>
-                            <p class="text text--muted">years of experience in truck repair</p>
+                            <p class="text text--muted"><?php esc_html_e( 'years of experience in truck repair', 'okko' ); ?></p>
                         </div>
                     </li>
                     <li class="numbers__card card card--flat-mobile">
@@ -562,7 +551,7 @@
                         </svg>
                         <div class="numbers__body">
                             <p class="numbers__value title">1 500+</p>
-                            <p class="text text--muted">vehicles repaired</p>
+                            <p class="text text--muted"><?php esc_html_e( 'vehicles repaired', 'okko' ); ?></p>
                         </div>
                     </li>
                     <li class="numbers__card card card--flat-mobile">
@@ -571,7 +560,7 @@
                         </svg>
                         <div class="numbers__body">
                             <p class="numbers__value title">100+</p>
-                            <p class="text text--muted">regular clients — transport companies</p>
+                            <p class="text text--muted"><?php esc_html_e( 'regular clients — transport companies', 'okko' ); ?></p>
                         </div>
                     </li>
                     <li class="numbers__card card card--flat-mobile">
@@ -580,7 +569,7 @@
                         </svg>
                         <div class="numbers__body">
                             <p class="numbers__value title">24/7</p>
-                            <p class="text text--muted">roadside assistance</p>
+                            <p class="text text--muted"><?php esc_html_e( 'roadside assistance', 'okko' ); ?></p>
                         </div>
                     </li>
                     <?php endif; ?>
@@ -590,7 +579,7 @@
         <section data-att-brands="" class="brands">
             <div class="brands__container">
                 <h2 data-att-watcher="" data-att-watcher-once="" data-att-watcher-threshold="0.1"
-                    class="brands__title title reveal"><?php echo esc_html( okko_text( 'brands_title', 'Brands we work with' ) ); ?></h2>
+                    class="brands__title title reveal"><?php echo esc_html( okko_text( 'brands_title', __( 'Brands we work with', 'okko' ) ) ); ?></h2>
                 <ul data-att-watcher="" data-att-watcher-once="" data-att-watcher-threshold="0.1"
                     class="brands__list reveal">
                     <?php $brand_logos = function_exists( 'get_field' ) ? get_field( 'brand_logos', 'option' ) : []; ?>
@@ -664,27 +653,27 @@
             <div class="amenities__container">
                 <div data-att-watcher="" data-att-watcher-once="" data-att-watcher-threshold="0.1"
                     class="amenities__head reveal">
-                    <h2 class="title"><?php echo esc_html( okko_text( 'amenities_title', 'A place to wait' ) ); ?></h2>
+                    <h2 class="title"><?php echo esc_html( okko_text( 'amenities_title', __( 'A place to wait', 'okko' ) ) ); ?></h2>
                     <span class="amenities__label section-label">
                         <span class="icon-circle">
                             <svg class="icon" width="16" height="16" aria-hidden="true" focusable="false">
                                 <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-settings"></use>
                             </svg>
                         </span>
-                        <span class="section-label__text"><?php echo esc_html( okko_text( 'amenities_label', 'While your vehicle is being repaired' ) ); ?></span>
+                        <span class="section-label__text"><?php echo esc_html( okko_text( 'amenities_label', __( 'While your vehicle is being repaired', 'okko' ) ) ); ?></span>
                     </span>
                     <p class="amenities__text text">
-                        <?php echo nl2br( esc_html( okko_text( 'amenities_text', 'The driver doesn’t have to wait in the cab — there’s a place to relax and take a shower.' ) ) ); ?>
+                        <?php echo nl2br( esc_html( okko_text( 'amenities_text', __( 'The driver doesn’t have to wait in the cab — there’s a place to relax and take a shower.', 'okko' ) ) ) ); ?>
                     </p>
                 </div>
                 <ul data-att-watcher="" data-att-watcher-once="" data-att-watcher-threshold="0.1"
                     class="amenities__list reveal">
                     <?php
                     $amenity_fallbacks = [
-                        [ 'image' => 'parking.webp', 'alt' => 'Truck parking on the OKKO-Service premises', 'icon' => 'parking', 'title' => 'Parking', 'text' => 'Space for a truck and trailer on the service center premises', 'width' => 853, 'height' => 1280 ],
-                        [ 'image' => 'lounge.webp', 'alt' => 'Lounge area for drivers at OKKO-Service', 'icon' => 'sofa', 'title' => 'Lounge area', 'text' => 'A comfortable place to wait while your vehicle is being repaired', 'width' => 853, 'height' => 1280 ],
-                        [ 'image' => 'shower-water.webp', 'alt' => 'Shower for drivers at OKKO-Service', 'icon' => 'shower', 'title' => 'Shower', 'text' => 'Please check availability with our staff', 'width' => 1280, 'height' => 718 ],
-                        [ 'image' => 'kitchen.webp', 'alt' => 'Kitchen with coffee for drivers at OKKO-Service', 'icon' => 'coffee', 'title' => 'Coffee', 'text' => 'Please check availability with our staff', 'width' => 1280, 'height' => 853 ],
+                        [ 'image' => 'parking.webp', 'alt' => __( 'Truck parking on the OKKO-Service premises', 'okko' ), 'icon' => 'parking', 'title' => __( 'Parking', 'okko' ), 'text' => __( 'Space for a truck and trailer on the service center premises', 'okko' ), 'width' => 853, 'height' => 1280 ],
+                        [ 'image' => 'lounge.webp', 'alt' => __( 'Lounge area for drivers at OKKO-Service', 'okko' ), 'icon' => 'sofa', 'title' => __( 'Lounge area', 'okko' ), 'text' => __( 'A comfortable place to wait while your vehicle is being repaired', 'okko' ), 'width' => 853, 'height' => 1280 ],
+                        [ 'image' => 'shower-water.webp', 'alt' => __( 'Shower for drivers at OKKO-Service', 'okko' ), 'icon' => 'shower', 'title' => __( 'Shower', 'okko' ), 'text' => __( 'Please check availability with our staff', 'okko' ), 'width' => 1280, 'height' => 718 ],
+                        [ 'image' => 'kitchen.webp', 'alt' => __( 'Kitchen with coffee for drivers at OKKO-Service', 'okko' ), 'icon' => 'coffee', 'title' => __( 'Coffee', 'okko' ), 'text' => __( 'Please check availability with our staff', 'okko' ), 'width' => 1280, 'height' => 853 ],
                     ];
                     ?>
                     <?php if ( have_rows( 'amenity_items' ) ) : ?>
@@ -722,7 +711,7 @@
                         <div class="amenities__figure">
                             <div class="amenities__media">
                                 <img class="amenities__image ibg" width="853" height="1280"
-                                    alt="Truck parking on the OKKO-Service premises" loading="lazy"
+                                    alt="<?php esc_attr_e( 'Truck parking on the OKKO-Service premises', 'okko' ); ?>" loading="lazy"
                                     src="<?php echo get_template_directory_uri(); ?>/assets/img/waiting/parking.webp">
                             </div>
                             <span class="amenities__icon">
@@ -732,15 +721,15 @@
                             </span>
                         </div>
                         <div class="amenities__body">
-                            <h3 class="amenities__title title title--third">Parking</h3>
-                            <p class="text text--muted">Space for a truck and trailer on the service center premises</p>
+                            <h3 class="amenities__title title title--third"><?php esc_html_e( 'Parking', 'okko' ); ?></h3>
+                            <p class="text text--muted"><?php esc_html_e( 'Space for a truck and trailer on the service center premises', 'okko' ); ?></p>
                         </div>
                     </li>
                     <li class="amenities__card card">
                         <div class="amenities__figure">
                             <div class="amenities__media">
                                 <img class="amenities__image ibg" width="853" height="1280"
-                                    alt="Lounge area for drivers at OKKO-Service" loading="lazy"
+                                    alt="<?php esc_attr_e( 'Lounge area for drivers at OKKO-Service', 'okko' ); ?>" loading="lazy"
                                     src="<?php echo get_template_directory_uri(); ?>/assets/img/waiting/lounge.webp">
                             </div>
                             <span class="amenities__icon">
@@ -750,8 +739,8 @@
                             </span>
                         </div>
                         <div class="amenities__body">
-                            <h3 class="amenities__title title title--third">Lounge area</h3>
-                            <p class="text text--muted">A comfortable place to wait while your vehicle is being repaired
+                            <h3 class="amenities__title title title--third"><?php esc_html_e( 'Lounge area', 'okko' ); ?></h3>
+                            <p class="text text--muted"><?php esc_html_e( 'A comfortable place to wait while your vehicle is being repaired', 'okko' ); ?>
                             </p>
                         </div>
                     </li>
@@ -759,7 +748,7 @@
                         <div class="amenities__figure">
                             <div class="amenities__media">
                                 <img class="amenities__image ibg" width="1280" height="718"
-                                    alt="Shower for drivers at OKKO-Service" loading="lazy"
+                                    alt="<?php esc_attr_e( 'Shower for drivers at OKKO-Service', 'okko' ); ?>" loading="lazy"
                                     src="<?php echo get_template_directory_uri(); ?>/assets/img/waiting/shower-water.webp">
                             </div>
                             <span class="amenities__icon">
@@ -769,15 +758,15 @@
                             </span>
                         </div>
                         <div class="amenities__body">
-                            <h3 class="amenities__title title title--third">Shower</h3>
-                            <p class="text text--muted">Please check availability with our staff</p>
+                            <h3 class="amenities__title title title--third"><?php esc_html_e( 'Shower', 'okko' ); ?></h3>
+                            <p class="text text--muted"><?php esc_html_e( 'Please check availability with our staff', 'okko' ); ?></p>
                         </div>
                     </li>
                     <li class="amenities__card card">
                         <div class="amenities__figure">
                             <div class="amenities__media">
                                 <img class="amenities__image ibg" width="1280" height="853"
-                                    alt="Kitchen with coffee for drivers at OKKO-Service" loading="lazy"
+                                    alt="<?php esc_attr_e( 'Kitchen with coffee for drivers at OKKO-Service', 'okko' ); ?>" loading="lazy"
                                     src="<?php echo get_template_directory_uri(); ?>/assets/img/waiting/kitchen.webp">
                             </div>
                             <span class="amenities__icon">
@@ -787,16 +776,16 @@
                             </span>
                         </div>
                         <div class="amenities__body">
-                            <h3 class="amenities__title title title--third">Coffee</h3>
-                            <p class="text text--muted">Please check availability with our staff</p>
+                            <h3 class="amenities__title title title--third"><?php esc_html_e( 'Coffee', 'okko' ); ?></h3>
+                            <p class="text text--muted"><?php esc_html_e( 'Please check availability with our staff', 'okko' ); ?></p>
                         </div>
                     </li>
                     <?php endif; ?>
                 </ul>
-                <?php $amenities_link = okko_link( 'amenities_link', home_url( '/' ), 'Learn more' ); ?>
+                <?php $amenities_link = okko_link( 'amenities_link', home_url( '/' ), __( 'Learn more', 'okko' ) ); ?>
                 <a data-att-watcher="" data-att-watcher-once="" data-att-watcher-threshold="0.1"
                     class="amenities__button btn btn--blue btn--full reveal" href="<?php echo esc_url( $amenities_link['url'] ); ?>"
-                    aria-label="<?php echo esc_attr( $amenities_link['title'] . ': A place to wait' ); ?>" target="<?php echo esc_attr( $amenities_link['target'] ); ?>">
+                    aria-label="<?php echo esc_attr( $amenities_link['title'] . ': ' . okko_text( 'amenities_title', __( 'A place to wait', 'okko' ) ) ); ?>" target="<?php echo esc_attr( $amenities_link['target'] ); ?>">
                     <svg class="icon" width="20" height="20" aria-hidden="true" focusable="false">
                         <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-question"></use>
                     </svg>
@@ -808,17 +797,17 @@
             <div class="reviews__container">
                 <div data-att-watcher="" data-att-watcher-once="" data-att-watcher-threshold="0.1"
                     class="reviews__head reveal">
-                    <h2 class="reviews__title title"><?php echo esc_html( okko_text( 'reviews_title', 'What our customers say' ) ); ?></h2>
+                    <h2 class="reviews__title title"><?php echo esc_html( okko_text( 'reviews_title', __( 'What our customers say', 'okko' ) ) ); ?></h2>
                     <span class="reviews__label section-label">
                         <span class="icon-circle">
                             <svg class="icon" width="16" height="16" aria-hidden="true" focusable="false">
                                 <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-writing"></use>
                             </svg>
                         </span>
-                        <span class="section-label__text"><?php echo esc_html( okko_text( 'reviews_label', 'Reviews' ) ); ?></span>
+                        <span class="section-label__text"><?php echo esc_html( okko_text( 'reviews_label', __( 'Reviews', 'okko' ) ) ); ?></span>
                     </span>
                     <p class="reviews__text text">
-                        <?php echo nl2br( esc_html( okko_text( 'reviews_text', 'This section will feature real Google reviews. Before launch, it will be filled with genuine customer reviews from Google.' ) ) ); ?>
+                        <?php echo nl2br( esc_html( okko_text( 'reviews_text', __( 'This section will feature real Google reviews. Before launch, it will be filled with genuine customer reviews from Google.', 'okko' ) ) ) ); ?>
                     </p>
                 </div>
                 <div data-att-watcher="" data-att-watcher-once="" data-att-watcher-threshold="0.1"
@@ -830,15 +819,15 @@
                                 <?php while ( have_rows( 'review_items' ) ) : the_row(); ?>
                                     <?php
                                     $review_fallbacks = [
-                                        'Placeholder for a real customer review. Before launch, this section will be filled with genuine reviews from Google.',
-                                        'Placeholder for a customer review of medium length, a little longer than the first one. It will be replaced with a genuine review from Google.',
-                                        'Placeholder for a longer customer review. It checks how the cards behave when the text takes six lines. Before launch, this section will be filled with genuine reviews from Google.',
-                                        'Placeholder for a short customer review. Before launch, it will be replaced with a genuine review from Google.',
-                                        'Placeholder for a detailed review: the driver describes the breakdown, the repair and the waiting time. Before launch, it will be replaced with a genuine review from Google.',
-                                        'Placeholder for a real customer review. Before launch, this section will be filled with genuine reviews from Google.',
+                                        __( 'Placeholder for a real customer review. Before launch, this section will be filled with genuine reviews from Google.', 'okko' ),
+                                        __( 'Placeholder for a customer review of medium length, a little longer than the first one. It will be replaced with a genuine review from Google.', 'okko' ),
+                                        __( 'Placeholder for a longer customer review. It checks how the cards behave when the text takes six lines. Before launch, this section will be filled with genuine reviews from Google.', 'okko' ),
+                                        __( 'Placeholder for a short customer review. Before launch, it will be replaced with a genuine review from Google.', 'okko' ),
+                                        __( 'Placeholder for a detailed review: the driver describes the breakdown, the repair and the waiting time. Before launch, it will be replaced with a genuine review from Google.', 'okko' ),
+                                        __( 'Placeholder for a real customer review. Before launch, this section will be filled with genuine reviews from Google.', 'okko' ),
                                     ];
                                     $review_author = get_sub_field( 'author' ) ?: 'Natalia K.';
-                                    $review_date = get_sub_field( 'date' ) ?: '3 months ago';
+                                    $review_date = get_sub_field( 'date' ) ?: __( '3 months ago', 'okko' );
                                     $review_comment = get_sub_field( 'comment' ) ?: ( $review_fallbacks[ $review_index ] ?? $review_fallbacks[0] );
                                     $review_avatar = get_sub_field( 'avatar' );
                                     $review_avatar_url = is_array( $review_avatar ) && ! empty( $review_avatar['url'] ) ? $review_avatar['url'] : get_template_directory_uri() . '/assets/img/home/review-avatar.webp';
@@ -846,7 +835,7 @@
                                     ?>
                                     <li class="reviews__slide swiper-slide">
                                         <figure class="reviews__card card card--flat">
-                                            <svg class="reviews__stars icon" width="112" height="15" role="img" aria-label="Rated 5 out of 5" focusable="false">
+                                            <svg class="reviews__stars icon" width="112" height="15" role="img" aria-label="<?php esc_attr_e( 'Rated 5 out of 5', 'okko' ); ?>" focusable="false">
                                                 <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-rating-stars"></use>
                                             </svg>
                                             <figcaption class="reviews__author">
@@ -869,7 +858,7 @@
                             <li class="reviews__slide swiper-slide">
                                 <figure class="reviews__card card card--flat">
                                     <svg class="reviews__stars icon" width="112" height="15" role="img"
-                                        aria-label="Rated 5 out of 5" focusable="false">
+                                        aria-label="<?php esc_attr_e( 'Rated 5 out of 5', 'okko' ); ?>" focusable="false">
                                         <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-rating-stars"></use>
                                     </svg>
                                     <figcaption class="reviews__author">
@@ -879,13 +868,12 @@
                                         </span>
                                         <span class="reviews__person">
                                             <span class="reviews__name title title--fourth">Natalia K.</span>
-                                            <span class="text text--caption text--muted">3 months ago</span>
+                                            <span class="text text--caption text--muted"><?php esc_html_e( '3 months ago', 'okko' ); ?></span>
                                         </span>
                                     </figcaption>
                                     <blockquote class="reviews__quote">
                                         <p class="reviews__comment text text--muted">
-                                            Placeholder for a real customer review. Before launch, this section will be
-                                            filled with genuine reviews from Google.
+                                            <?php esc_html_e( 'Placeholder for a real customer review. Before launch, this section will be filled with genuine reviews from Google.', 'okko' ); ?>
                                         </p>
                                     </blockquote>
                                 </figure>
@@ -893,7 +881,7 @@
                             <li class="reviews__slide swiper-slide">
                                 <figure class="reviews__card card card--flat">
                                     <svg class="reviews__stars icon" width="112" height="15" role="img"
-                                        aria-label="Rated 5 out of 5" focusable="false">
+                                        aria-label="<?php esc_attr_e( 'Rated 5 out of 5', 'okko' ); ?>" focusable="false">
                                         <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-rating-stars"></use>
                                     </svg>
                                     <figcaption class="reviews__author">
@@ -903,13 +891,12 @@
                                         </span>
                                         <span class="reviews__person">
                                             <span class="reviews__name title title--fourth">Natalia K.</span>
-                                            <span class="text text--caption text--muted">3 months ago</span>
+                                            <span class="text text--caption text--muted"><?php esc_html_e( '3 months ago', 'okko' ); ?></span>
                                         </span>
                                     </figcaption>
                                     <blockquote class="reviews__quote">
                                         <p class="reviews__comment text text--muted">
-                                            Placeholder for a customer review of medium length, a little longer than the
-                                            first one. It will be replaced with a genuine review from Google.
+                                            <?php esc_html_e( 'Placeholder for a customer review of medium length, a little longer than the first one. It will be replaced with a genuine review from Google.', 'okko' ); ?>
                                         </p>
                                     </blockquote>
                                 </figure>
@@ -917,7 +904,7 @@
                             <li class="reviews__slide swiper-slide">
                                 <figure class="reviews__card card card--flat">
                                     <svg class="reviews__stars icon" width="112" height="15" role="img"
-                                        aria-label="Rated 5 out of 5" focusable="false">
+                                        aria-label="<?php esc_attr_e( 'Rated 5 out of 5', 'okko' ); ?>" focusable="false">
                                         <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-rating-stars"></use>
                                     </svg>
                                     <figcaption class="reviews__author">
@@ -927,14 +914,12 @@
                                         </span>
                                         <span class="reviews__person">
                                             <span class="reviews__name title title--fourth">Natalia K.</span>
-                                            <span class="text text--caption text--muted">3 months ago</span>
+                                            <span class="text text--caption text--muted"><?php esc_html_e( '3 months ago', 'okko' ); ?></span>
                                         </span>
                                     </figcaption>
                                     <blockquote class="reviews__quote">
                                         <p class="reviews__comment text text--muted">
-                                            Placeholder for a longer customer review. It checks how the cards behave
-                                            when the text takes six lines. Before launch, this section will be filled
-                                            with genuine reviews from Google.
+                                            <?php esc_html_e( 'Placeholder for a longer customer review. It checks how the cards behave when the text takes six lines. Before launch, this section will be filled with genuine reviews from Google.', 'okko' ); ?>
                                         </p>
                                     </blockquote>
                                 </figure>
@@ -942,7 +927,7 @@
                             <li class="reviews__slide swiper-slide">
                                 <figure class="reviews__card card card--flat">
                                     <svg class="reviews__stars icon" width="112" height="15" role="img"
-                                        aria-label="Rated 5 out of 5" focusable="false">
+                                        aria-label="<?php esc_attr_e( 'Rated 5 out of 5', 'okko' ); ?>" focusable="false">
                                         <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-rating-stars"></use>
                                     </svg>
                                     <figcaption class="reviews__author">
@@ -952,13 +937,12 @@
                                         </span>
                                         <span class="reviews__person">
                                             <span class="reviews__name title title--fourth">Natalia K.</span>
-                                            <span class="text text--caption text--muted">3 months ago</span>
+                                            <span class="text text--caption text--muted"><?php esc_html_e( '3 months ago', 'okko' ); ?></span>
                                         </span>
                                     </figcaption>
                                     <blockquote class="reviews__quote">
                                         <p class="reviews__comment text text--muted">
-                                            Placeholder for a short customer review. Before launch, it will be replaced
-                                            with a genuine review from Google.
+                                            <?php esc_html_e( 'Placeholder for a short customer review. Before launch, it will be replaced with a genuine review from Google.', 'okko' ); ?>
                                         </p>
                                     </blockquote>
                                 </figure>
@@ -966,7 +950,7 @@
                             <li class="reviews__slide swiper-slide">
                                 <figure class="reviews__card card card--flat">
                                     <svg class="reviews__stars icon" width="112" height="15" role="img"
-                                        aria-label="Rated 5 out of 5" focusable="false">
+                                        aria-label="<?php esc_attr_e( 'Rated 5 out of 5', 'okko' ); ?>" focusable="false">
                                         <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-rating-stars"></use>
                                     </svg>
                                     <figcaption class="reviews__author">
@@ -976,14 +960,12 @@
                                         </span>
                                         <span class="reviews__person">
                                             <span class="reviews__name title title--fourth">Natalia K.</span>
-                                            <span class="text text--caption text--muted">3 months ago</span>
+                                            <span class="text text--caption text--muted"><?php esc_html_e( '3 months ago', 'okko' ); ?></span>
                                         </span>
                                     </figcaption>
                                     <blockquote class="reviews__quote">
                                         <p class="reviews__comment text text--muted">
-                                            Placeholder for a detailed review: the driver describes the breakdown, the
-                                            repair and the waiting time. Before launch, it will be replaced with a
-                                            genuine review from Google.
+                                            <?php esc_html_e( 'Placeholder for a detailed review: the driver describes the breakdown, the repair and the waiting time. Before launch, it will be replaced with a genuine review from Google.', 'okko' ); ?>
                                         </p>
                                     </blockquote>
                                 </figure>
@@ -991,7 +973,7 @@
                             <li class="reviews__slide swiper-slide">
                                 <figure class="reviews__card card card--flat">
                                     <svg class="reviews__stars icon" width="112" height="15" role="img"
-                                        aria-label="Rated 5 out of 5" focusable="false">
+                                        aria-label="<?php esc_attr_e( 'Rated 5 out of 5', 'okko' ); ?>" focusable="false">
                                         <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-rating-stars"></use>
                                     </svg>
                                     <figcaption class="reviews__author">
@@ -1001,13 +983,12 @@
                                         </span>
                                         <span class="reviews__person">
                                             <span class="reviews__name title title--fourth">Natalia K.</span>
-                                            <span class="text text--caption text--muted">3 months ago</span>
+                                            <span class="text text--caption text--muted"><?php esc_html_e( '3 months ago', 'okko' ); ?></span>
                                         </span>
                                     </figcaption>
                                     <blockquote class="reviews__quote">
                                         <p class="reviews__comment text text--muted">
-                                            Placeholder for a real customer review. Before launch, this section will be
-                                            filled with genuine reviews from Google.
+                                            <?php esc_html_e( 'Placeholder for a real customer review. Before launch, this section will be filled with genuine reviews from Google.', 'okko' ); ?>
                                         </p>
                                     </blockquote>
                                 </figure>
@@ -1017,12 +998,12 @@
                     </div>
                     <div data-att-slider-nav="" class="reviews__nav">
                         <button type="button" class="reviews__button reviews__button--prev swiper-button-prev"
-                            aria-label="Previous review">
+                            aria-label="<?php esc_attr_e( 'Previous review', 'okko' ); ?>">
                             <svg class="icon" width="12" height="16" aria-hidden="true" focusable="false">
                                 <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-slider-arrow"></use>
                             </svg>
                         </button>
-                        <button type="button" class="reviews__button swiper-button-next" aria-label="Next review">
+                        <button type="button" class="reviews__button swiper-button-next" aria-label="<?php esc_attr_e( 'Next review', 'okko' ); ?>">
                             <svg class="icon" width="12" height="16" aria-hidden="true" focusable="false">
                                 <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-slider-arrow"></use>
                             </svg>
@@ -1041,9 +1022,9 @@
                                 <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-contact-us"></use>
                             </svg>
                         </span>
-                        <span class="section-label__text"><?php echo esc_html( okko_text( 'request_label', 'Contact' ) ); ?></span>
+                        <span class="section-label__text"><?php echo esc_html( okko_text( 'request_label', __( 'Contact', 'okko' ) ) ); ?></span>
                     </span>
-                    <h2 class="title"><?php echo esc_html( okko_text( 'request_title', 'Call us or send a request' ) ); ?></h2>
+                    <h2 class="title"><?php echo esc_html( okko_text( 'request_title', __( 'Call us or send a request', 'okko' ) ) ); ?></h2>
                 </div>
                 <?php get_template_part( 'template-parts/request-card' ); ?>
             </div>

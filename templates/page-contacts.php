@@ -11,9 +11,9 @@ get_header();
 			<?php
 			$contact_phone = okko_language_field( 'contact_phone', '+49 160 97322294', 'option' );
 			$contact_phone_number = preg_replace( '/\s+/', '', $contact_phone );
-			$hero_call_label = okko_text( 'hero_call_label', 'Call' );
-			$hero_desktop_image = okko_img( 'hero_desktop_image', get_template_directory_uri() . '/assets/img/hero/contacts.webp', 'Three OKKO-Service mechanics laughing together in the workshop' );
-			$hero_mobile_image = okko_img( 'hero_mobile_image', get_template_directory_uri() . '/assets/img/hero/contacts-mb.webp', 'Three OKKO-Service mechanics laughing together in the workshop' );
+			$hero_call_label = okko_text( 'hero_call_label', __( 'Call', 'okko' ) );
+			$hero_desktop_image = okko_img( 'hero_desktop_image', get_template_directory_uri() . '/assets/img/hero/contacts.webp', __( 'Three OKKO-Service mechanics laughing together in the workshop', 'okko' ) );
+			$hero_mobile_image = okko_img( 'hero_mobile_image', get_template_directory_uri() . '/assets/img/hero/contacts-mb.webp', __( 'Three OKKO-Service mechanics laughing together in the workshop', 'okko' ) );
 			?>
 			<div class="hero__frame">
 				<picture class="hero__picture">
@@ -24,7 +24,7 @@ get_header();
 				</picture>
 				<div class="hero__container">
 					<div class="hero__card card card--sm">
-						<h1 class="hero__title title"><?php echo esc_html( okko_text( 'hero_title', 'Branches & Contacts' ) ); ?></h1>
+						<h1 class="hero__title title"><?php echo esc_html( okko_text( 'hero_title', __( 'Branches & Contacts', 'okko' ) ) ); ?></h1>
 						<div class="hero__actions">
 							<a class="hero__button btn btn--yellow btn--full" href="tel:<?php echo esc_attr( $contact_phone_number ); ?>"
 								aria-label="<?php echo esc_attr( $hero_call_label . ' ' . $contact_phone ); ?>">
@@ -50,17 +50,17 @@ get_header();
 					$contact_phone_number = preg_replace( '/\s+/', '', $contact_phone );
 					?>
 					<a class="card request__call card--dark" href="tel:<?php echo esc_attr( $contact_phone_number ); ?>"
-						aria-label="<?php echo esc_attr( 'Call ' . $contact_phone ); ?>">
-						<span class="badge"><?php echo esc_html( okko_text( 'request_call_badge', 'Faster — by phone' ) ); ?></span>
+						aria-label="<?php echo esc_attr( sprintf( __( 'Call %s', 'okko' ), $contact_phone ) ); ?>">
+						<span class="badge"><?php echo esc_html( okko_text( 'request_call_badge', __( 'Faster — by phone', 'okko' ) ) ); ?></span>
 						<span class="request__number title title--third"><?php echo esc_html( $contact_phone ); ?></span>
 						<span class="text text--muted">
-							<?php echo nl2br( esc_html( okko_text( 'request_call_text', 'Not all drivers fill out forms from the cab. Give us a call — we’re available 24/7.' ) ) ); ?>
+							<?php echo nl2br( esc_html( okko_text( 'request_call_text', __( 'Not all drivers fill out forms from the cab. Give us a call — we’re available 24/7.', 'okko' ) ) ) ); ?>
 						</span>
 					</a>
 					<div class="card request__next">
-						<h2 class="title title--third"><?php echo esc_html( okko_text( 'request_next_title', 'What happens next' ) ); ?></h2>
+						<h2 class="title title--third"><?php echo esc_html( okko_text( 'request_next_title', __( 'What happens next', 'okko' ) ) ); ?></h2>
 						<p class="text text--muted">
-							<?php echo nl2br( esc_html( okko_text( 'request_next_text', 'We’ll call you back during business hours, arrange the date and time of your visit, tell you what to bring, and give you an estimate of how long the repair will take.' ) ) ); ?>
+							<?php echo nl2br( esc_html( okko_text( 'request_next_text', __( 'We’ll call you back during business hours, arrange the date and time of your visit, tell you what to bring, and give you an estimate of how long the repair will take.', 'okko' ) ) ) ); ?>
 						</p>
 					</div>
 				</div>
