@@ -1211,3 +1211,15 @@ msgstr "Nemokami gėrimai mūsų klientams."
 #: footer.php:350
 msgid "Terms and Conditions"
 msgstr "Bendrosios sąlygos"
+
+#: 404.php
+msgid "Page not found"
+msgstr "Puslapis nerastas"
+
+#: 404.php
+msgid "The page may have been moved or deleted, or the address was typed incorrectly."
+msgstr "Puslapis galėjo būti perkeltas ar ištrintas arba adresas įvestas neteisingai."
+
+#: 404.php
+msgid "Go to homepage"
+msgstr "Į pagrindinį puslapį"

@@ -36,3 +36,13 @@ function okko_enqueue_legal() {
     wp_enqueue_style( 'okko-legal', get_template_directory_uri() . '/assets/css/legal.css', array(), filemtime( $path ) );
 }
 add_action( 'wp_enqueue_scripts', 'okko_enqueue_legal' );
+
+function okko_enqueue_404() {
+    if ( ! is_404() ) {
+        return;
+    }
+
+    $path = get_template_directory() . '/assets/css/404.css';
+    wp_enqueue_style( 'okko-404', get_template_directory_uri() . '/assets/css/404.css', array(), filemtime( $path ) );
+}
+add_action( 'wp_enqueue_scripts', 'okko_enqueue_404' );

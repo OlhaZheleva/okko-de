@@ -1203,3 +1203,15 @@ msgstr ""
 #: footer.php:350
 msgid "Terms and Conditions"
 msgstr ""
+
+#: 404.php
+msgid "Page not found"
+msgstr ""
+
+#: 404.php
+msgid "The page may have been moved or deleted, or the address was typed incorrectly."
+msgstr ""
+
+#: 404.php
+msgid "Go to homepage"
+msgstr ""

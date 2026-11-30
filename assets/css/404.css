@@ -1,0 +1,91 @@
+/* 404 page (404.php) */
+
+.notfound {
+  padding-top: calc(var(--header-height, 0rem) + 0.5rem);
+  padding-bottom: var(--section-py);
+}
+
+.notfound__container {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.notfound__card {
+  align-items: flex-start;
+}
+
+.notfound__code {
+  font-size: 6rem;
+  font-weight: 700;
+  line-height: 0.85;
+  letter-spacing: -0.03em;
+  color: var(--color-blue);
+}
+
+.notfound__title {
+  font-size: var(--fz-h2);
+}
+
+.notfound__text {
+  max-width: 32rem;
+  line-height: 1.4;
+}
+
+.notfound__actions {
+  display: grid;
+  gap: 0.5rem;
+  width: 100%;
+  margin-top: 0.5rem;
+}
+
+.notfound__button--ghost {
+  border-color: var(--color-lavender);
+  color: var(--color-dark);
+}
+
+.notfound__call {
+  justify-content: flex-end;
+}
+
+.notfound__call .text {
+  line-height: 1.4;
+}
+
+.notfound__call-button {
+  margin-top: auto;
+}
+
+@media (min-width: 37.56125em) {
+  .notfound__actions {
+    display: flex;
+    flex-wrap: wrap;
+    width: auto;
+  }
+}
+
+@media (min-width: 48.06125em) {
+  .notfound__code {
+    font-size: 10rem;
+  }
+  .notfound__title {
+    font-size: var(--fz-h1);
+  }
+}
+
+@media (min-width: 62.06125em) {
+  .notfound__container {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+  .notfound__card {
+    min-height: 32rem;
+    justify-content: center;
+  }
+}
+
+@media (any-hover: hover) {
+  .notfound__button--ghost:hover {
+    border-color: var(--color-blue);
+    color: var(--color-blue);
+  }
+}
