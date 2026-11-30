@@ -343,7 +343,7 @@
                             aria-label="<?php esc_attr_e( 'Privacy policy', 'okko' ); ?>"><?php esc_html_e( 'Privacy policy', 'okko' ); ?></a>
                     </li>
                     <li>
-                        <a class="footer__legal-link link text text--caption" href="<?php echo esc_url(okko_page_url_by_path('/Cookie/')); ?>" aria-label="<?php esc_attr_e( 'Cookie', 'okko' ); ?>"><?php esc_html_e( 'Cookie', 'okko' ); ?></a>
+                        <a class="footer__legal-link link text text--caption" href="<?php echo esc_url(okko_page_url_by_path('/cookie/')); ?>" aria-label="<?php esc_attr_e( 'Cookie', 'okko' ); ?>"><?php esc_html_e( 'Cookie', 'okko' ); ?></a>
                     </li>
                 </ul>
             </div>

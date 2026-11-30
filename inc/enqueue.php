@@ -22,3 +22,17 @@ function okko_load_textdomain() {
     load_theme_textdomain( 'okko', get_template_directory() . '/languages' );
 }
 add_action( 'after_setup_theme', 'okko_load_textdomain' );
+
+function okko_enqueue_legal() {
+    if ( ! is_page() || is_front_page() ) {
+        return;
+    }
+    $template = get_page_template_slug();
+    if ( 'templates/page-legal.php' !== $template && '' !== $template ) {
+        return;
+    }
+
+    $path = get_template_directory() . '/assets/css/legal.css';
+    wp_enqueue_style( 'okko-legal', get_template_directory_uri() . '/assets/css/legal.css', array(), filemtime( $path ) );
+}
+add_action( 'wp_enqueue_scripts', 'okko_enqueue_legal' );
