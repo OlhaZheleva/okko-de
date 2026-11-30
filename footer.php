@@ -345,6 +345,10 @@
                     <li>
                         <a class="footer__legal-link link text text--caption" href="<?php echo esc_url(okko_page_url_by_path('/cookie/')); ?>" aria-label="<?php esc_attr_e( 'Cookie', 'okko' ); ?>"><?php esc_html_e( 'Cookie', 'okko' ); ?></a>
                     </li>
+                    <li>
+                        <a class="footer__legal-link link text text--caption" href="<?php echo esc_url(okko_page_url_by_path('/terms-and-conditions/')); ?>"
+                            aria-label="<?php esc_attr_e( 'Terms and Conditions', 'okko' ); ?>"><?php esc_html_e( 'Terms and Conditions', 'okko' ); ?></a>
+                    </li>
                 </ul>
             </div>
             <img data-att-watcher="" data-att-watcher-once="" class="footer__logo reveal"

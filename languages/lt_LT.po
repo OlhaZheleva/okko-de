@@ -1207,3 +1207,7 @@ msgstr "Švaru ir patogu vairuotojams."
 #: templates/page-waiting.php:47 templates/page-waiting.php:120
 msgid "Free drinks for our customers."
 msgstr "Nemokami gėrimai mūsų klientams."
+
+#: footer.php:350
+msgid "Terms and Conditions"
+msgstr "Bendrosios sąlygos"

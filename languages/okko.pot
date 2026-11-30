@@ -1199,3 +1199,7 @@ msgstr ""
 #: templates/page-waiting.php:47 templates/page-waiting.php:120
 msgid "Free drinks for our customers."
 msgstr ""
+
+#: footer.php:350
+msgid "Terms and Conditions"
+msgstr ""

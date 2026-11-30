@@ -58,7 +58,7 @@
 }
 
 .legal__content :is(strong, b) {
-  font-weight: 600;
+  font-weight: 700;
 }
 
 .legal__content a {
