@@ -9,6 +9,20 @@ function okko_text( $name, $fallback = '', $post_id = false ) {
     return ( $v !== null && $v !== '' && $v !== false ) ? $v : $fallback;
 }
 
+function okko_messenger_links() {
+    $phone = okko_text( 'contact_phone', '', 'option' );
+    $whatsapp_number = okko_text( 'contact_whatsapp', '', 'option' );
+    $viber_number = okko_text( 'contact_viber', '', 'option' );
+
+    $whatsapp_number = preg_replace( '/\D+/', '', (string) ( $whatsapp_number ?: $phone ) );
+    $viber_number = preg_replace( '/\D+/', '', (string) ( $viber_number ?: $phone ) );
+
+    return array(
+        'whatsapp' => $whatsapp_number ? 'https://wa.me/' . $whatsapp_number : '',
+        'viber'    => $viber_number ? 'viber://chat?number=%2B' . $viber_number : '',
+    );
+}
+
 function okko_section_is_visible( $name, $post_id = false ) {
     if ( ! function_exists( 'get_field' ) ) {
         return true;

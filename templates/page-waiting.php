@@ -70,11 +70,11 @@ get_header();
                     <?php else : ?>
                     <div class="facilities__tile">
                         <picture>
-                            <source media="(max-width: 600px)" srcset="./assets/img/waiting/parking-600.webp"
+                            <source media="(max-width: 600px)" srcset="<?php echo esc_url( get_template_directory_uri() . '/assets/img/waiting/parking-600.webp' ); ?>"
                                 type="image/webp">
                             <img class="facilities__image ibg" width="853" height="1280"
                                 alt="<?php esc_attr_e( 'Truck parking on the OKKO-Service premises', 'okko' ); ?>" loading="lazy"
-                                src="./assets/img/waiting/parking.webp">
+                                src="<?php echo esc_url( get_template_directory_uri() . '/assets/img/waiting/parking.webp' ); ?>">
                         </picture>
                         <div class="facilities__body">
                             <h2 class="facilities__title title"><?php esc_html_e( 'Parking', 'okko' ); ?></h2>
@@ -83,11 +83,11 @@ get_header();
                     </div>
                     <div class="facilities__tile">
                         <picture>
-                            <source media="(max-width: 600px)" srcset="./assets/img/waiting/lounge-600.webp"
+                            <source media="(max-width: 600px)" srcset="<?php echo esc_url( get_template_directory_uri() . '/assets/img/waiting/lounge-600.webp' ); ?>"
                                 type="image/webp">
                             <img class="facilities__image ibg" width="853" height="1280"
                                 alt="<?php esc_attr_e( 'Lounge area for drivers at OKKO-Service', 'okko' ); ?>" loading="lazy"
-                                src="./assets/img/waiting/lounge.webp">
+                                src="<?php echo esc_url( get_template_directory_uri() . '/assets/img/waiting/lounge.webp' ); ?>">
                         </picture>
                         <div class="facilities__body">
                             <h2 class="facilities__title title"><?php esc_html_e( 'Rest Area', 'okko' ); ?></h2>
@@ -96,11 +96,11 @@ get_header();
                     </div>
                     <div class="facilities__tile">
                         <picture>
-                            <source media="(max-width: 600px)" srcset="./assets/img/waiting/shower-600.webp"
+                            <source media="(max-width: 600px)" srcset="<?php echo esc_url( get_template_directory_uri() . '/assets/img/waiting/shower-600.webp' ); ?>"
                                 type="image/webp">
                             <img class="facilities__image ibg" width="1280" height="854"
                                 alt="<?php esc_attr_e( 'Shower room for drivers at OKKO-Service', 'okko' ); ?>" loading="lazy"
-                                src="./assets/img/waiting/shower.webp">
+                                src="<?php echo esc_url( get_template_directory_uri() . '/assets/img/waiting/shower.webp' ); ?>">
                         </picture>
                         <div class="facilities__body">
                             <h2 class="facilities__title title"><?php esc_html_e( 'Shower', 'okko' ); ?></h2>
@@ -109,11 +109,11 @@ get_header();
                     </div>
                     <div class="facilities__tile">
                         <picture>
-                            <source media="(max-width: 600px)" srcset="./assets/img/waiting/kitchen-600.webp"
+                            <source media="(max-width: 600px)" srcset="<?php echo esc_url( get_template_directory_uri() . '/assets/img/waiting/kitchen-600.webp' ); ?>"
                                 type="image/webp">
                             <img class="facilities__image ibg" width="1280" height="853"
                                 alt="<?php esc_attr_e( 'Kitchen with coffee for drivers at OKKO-Service', 'okko' ); ?>" loading="lazy"
-                                src="./assets/img/waiting/kitchen.webp">
+                                src="<?php echo esc_url( get_template_directory_uri() . '/assets/img/waiting/kitchen.webp' ); ?>">
                         </picture>
                         <div class="facilities__body">
                             <h2 class="facilities__title title"><?php esc_html_e( 'Coffee', 'okko' ); ?></h2>

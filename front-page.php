@@ -155,7 +155,7 @@
                         <?php echo nl2br( esc_html( okko_text( 'breakdown_text', __( 'We provide roadside assistance across Europe: Luxembourg, France, Switzerland, Belgium, the Netherlands, Spain, and Italy.', 'okko' ) ) ) ); ?>
                     </p>
                     <div class="breakdown__actions">
-                        <?php $breakdown_info_link = okko_link( 'breakdown_info_link', home_url( '/' ), __( 'How it works', 'okko' ) ); ?>
+                        <?php $breakdown_info_link = okko_link( 'breakdown_info_link', okko_static_url( 'roadside.html' ), __( 'How it works', 'okko' ) ); ?>
                         <a class="breakdown__button btn btn--blue" href="<?php echo esc_url( $breakdown_info_link['url'] ); ?>" aria-label="<?php echo esc_attr( $breakdown_info_link['title'] ); ?>">
                             <svg class="icon" width="20" height="20" aria-hidden="true" focusable="false">
                                 <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-question"></use>
@@ -313,7 +313,7 @@
                             <?php
                             $service_title = get_sub_field( 'title' );
                             $service_link = get_sub_field( 'link' );
-                            $service_link_url = is_array( $service_link ) && ! empty( $service_link['url'] ) ? $service_link['url'] : home_url( '/' );
+                            $service_link_url = is_array( $service_link ) && ! empty( $service_link['url'] ) ? $service_link['url'] : okko_static_url( 'services.html' );
                             $service_link_title = is_array( $service_link ) && ! empty( $service_link['title'] ) ? $service_link['title'] : __( 'Learn more', 'okko' );
                             $service_link_target = is_array( $service_link ) && ! empty( $service_link['target'] ) ? $service_link['target'] : '_self';
                             ?>
@@ -345,7 +345,7 @@
                             <h3 class="title title--third"><?php esc_html_e( 'Electronics repair and programming', 'okko' ); ?></h3>
                             <p class="text text--muted"><?php esc_html_e( 'Control units, CPC, EBS, Actros keys, wiring, chip tuning', 'okko' ); ?></p>
                         </div>
-                        <a class="vehicles__button btn btn--blue btn--full" href="<?php echo esc_url( home_url( '/' ) ); ?>"
+                        <a class="vehicles__button btn btn--blue btn--full" href="<?php echo esc_url( okko_static_url( 'electronics.html' ) ); ?>"
                             aria-label="<?php esc_attr_e( 'Learn more: Electronics repair and programming', 'okko' ); ?>">
                             <svg class="icon" width="20" height="20" aria-hidden="true" focusable="false">
                                 <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-question"></use>
@@ -358,7 +358,7 @@
                             <h3 class="title title--third"><?php esc_html_e( 'Computer diagnostics', 'okko' ); ?></h3>
                             <p class="text text--muted"><?php esc_html_e( 'Fault code reading and troubleshooting of control units', 'okko' ); ?></p>
                         </div>
-                        <a class="vehicles__button btn btn--blue btn--full" href="<?php echo esc_url( home_url( '/' ) ); ?>"
+                        <a class="vehicles__button btn btn--blue btn--full" href="<?php echo esc_url( okko_static_url( 'diagnostics.html' ) ); ?>"
                             aria-label="<?php esc_attr_e( 'Learn more: Computer diagnostics', 'okko' ); ?>">
                             <svg class="icon" width="20" height="20" aria-hidden="true" focusable="false">
                                 <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-question"></use>
@@ -371,7 +371,7 @@
                             <h3 class="title title--third"><?php esc_html_e( 'Engine repair', 'okko' ); ?></h3>
                             <p class="text text--muted"><?php esc_html_e( 'Maintenance, oil and filter changes, injectors, camshaft, cylinder head', 'okko' ); ?></p>
                         </div>
-                        <a class="vehicles__button btn btn--blue btn--full" href="<?php echo esc_url( home_url( '/' ) ); ?>"
+                        <a class="vehicles__button btn btn--blue btn--full" href="<?php echo esc_url( okko_static_url( 'engine.html' ) ); ?>"
                             aria-label="<?php esc_attr_e( 'Learn more: Engine repair', 'okko' ); ?>">
                             <svg class="icon" width="20" height="20" aria-hidden="true" focusable="false">
                                 <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-question"></use>
@@ -384,7 +384,7 @@
                             <h3 class="title title--third"><?php esc_html_e( 'Brake repair', 'okko' ); ?></h3>
                             <p class="text text--muted"><?php esc_html_e( 'Brake systems for trucks and trailers', 'okko' ); ?></p>
                         </div>
-                        <a class="vehicles__button btn btn--blue btn--full" href="<?php echo esc_url( home_url( '/' ) ); ?>"
+                        <a class="vehicles__button btn btn--blue btn--full" href="<?php echo esc_url( okko_static_url( 'brakes.html' ) ); ?>"
                             aria-label="<?php esc_attr_e( 'Learn more: Brake repair', 'okko' ); ?>">
                             <svg class="icon" width="20" height="20" aria-hidden="true" focusable="false">
                                 <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-question"></use>
@@ -397,7 +397,7 @@
                             <h3 class="title title--third"><?php esc_html_e( 'Chassis diagnostics and repair', 'okko' ); ?></h3>
                             <p class="text text--muted"><?php esc_html_e( 'Suspension, axles, steering', 'okko' ); ?></p>
                         </div>
-                        <a class="vehicles__button btn btn--blue btn--full" href="<?php echo esc_url( home_url( '/' ) ); ?>"
+                        <a class="vehicles__button btn btn--blue btn--full" href="<?php echo esc_url( okko_static_url( 'suspension.html' ) ); ?>"
                             aria-label="<?php esc_attr_e( 'Learn more: Chassis diagnostics and repair', 'okko' ); ?>">
                             <svg class="icon" width="20" height="20" aria-hidden="true" focusable="false">
                                 <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-question"></use>
@@ -410,7 +410,7 @@
                             <h3 class="title title--third"><?php esc_html_e( 'Gearbox, clutch and transmission', 'okko' ); ?></h3>
                             <p class="text text--muted"><?php esc_html_e( 'Gearbox, clutch, driveshaft, gearbox oil', 'okko' ); ?></p>
                         </div>
-                        <a class="vehicles__button btn btn--blue btn--full" href="<?php echo esc_url( home_url( '/' ) ); ?>"
+                        <a class="vehicles__button btn btn--blue btn--full" href="<?php echo esc_url( okko_static_url( 'transmission.html' ) ); ?>"
                             aria-label="<?php esc_attr_e( 'Learn more: Gearbox, clutch and transmission', 'okko' ); ?>">
                             <svg class="icon" width="20" height="20" aria-hidden="true" focusable="false">
                                 <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-question"></use>
@@ -423,7 +423,7 @@
                             <h3 class="title title--third"><?php esc_html_e( 'Pneumatics', 'okko' ); ?></h3>
                             <p class="text text--muted"><?php esc_html_e( 'Truck and trailer air systems', 'okko' ); ?></p>
                         </div>
-                        <a class="vehicles__button btn btn--blue btn--full" href="<?php echo esc_url( home_url( '/' ) ); ?>"
+                        <a class="vehicles__button btn btn--blue btn--full" href="<?php echo esc_url( okko_static_url( 'pneumatics.html' ) ); ?>"
                             aria-label="<?php esc_attr_e( 'Learn more: Pneumatics', 'okko' ); ?>">
                             <svg class="icon" width="20" height="20" aria-hidden="true" focusable="false">
                                 <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-question"></use>
@@ -432,7 +432,7 @@
                         </a>
                     </li>
                     <li class="vehicles__item">
-                        <a class="vehicles__all card" href="<?php echo esc_url( home_url( '/' ) ); ?>" aria-label="<?php esc_attr_e( 'View all 19 services', 'okko' ); ?>">
+                        <a class="vehicles__all card" href="<?php echo esc_url( okko_static_url( 'services.html' ) ); ?>" aria-label="<?php esc_attr_e( 'View all 19 services', 'okko' ); ?>">
                             <svg class="icon" width="46" height="46" aria-hidden="true" focusable="false">
                                 <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-eye-scan"></use>
                             </svg>
@@ -501,14 +501,14 @@
                     </ul>
                     <div data-att-watcher="" data-att-watcher-once="" data-att-watcher-threshold="0.1"
                         class="complex__actions reveal">
-                        <?php $complex_about_link = okko_link( 'complex_about_link', home_url( '/' ), __( 'About us', 'okko' ) ); ?>
+                        <?php $complex_about_link = okko_link( 'complex_about_link', okko_static_url( 'about.html' ), __( 'About us', 'okko' ) ); ?>
                         <a class="btn btn--blue btn--full" href="<?php echo esc_url( $complex_about_link['url'] ); ?>" aria-label="<?php echo esc_attr( $complex_about_link['title'] ); ?>" target="<?php echo esc_attr( $complex_about_link['target'] ); ?>">
                             <svg class="icon" width="20" height="20" aria-hidden="true" focusable="false">
                                 <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-about"></use>
                             </svg>
                             <span><?php echo esc_html( $complex_about_link['title'] ); ?></span>
                         </a>
-                        <?php $complex_fleet_link = okko_link( 'complex_fleet_link', home_url( '/' ), __( 'For companies', 'okko' ) ); ?>
+                        <?php $complex_fleet_link = okko_link( 'complex_fleet_link', okko_static_url( 'fleet.html' ), __( 'For companies', 'okko' ) ); ?>
                         <a class="btn btn--yellow btn--full" href="<?php echo esc_url( $complex_fleet_link['url'] ); ?>" aria-label="<?php echo esc_attr( $complex_fleet_link['title'] ); ?>" target="<?php echo esc_attr( $complex_fleet_link['target'] ); ?>">
                             <svg class="icon" width="20" height="20" aria-hidden="true" focusable="false">
                                 <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-suitcase"></use>
@@ -782,7 +782,7 @@
                     </li>
                     <?php endif; ?>
                 </ul>
-                <?php $amenities_link = okko_link( 'amenities_link', home_url( '/' ), __( 'Learn more', 'okko' ) ); ?>
+                <?php $amenities_link = okko_link( 'amenities_link', okko_static_url( 'waiting.html' ), __( 'Learn more', 'okko' ) ); ?>
                 <a data-att-watcher="" data-att-watcher-once="" data-att-watcher-threshold="0.1"
                     class="amenities__button btn btn--blue btn--full reveal" href="<?php echo esc_url( $amenities_link['url'] ); ?>"
                     aria-label="<?php echo esc_attr( $amenities_link['title'] . ': ' . okko_text( 'amenities_title', __( 'A place to wait', 'okko' ) ) ); ?>" target="<?php echo esc_attr( $amenities_link['target'] ); ?>">

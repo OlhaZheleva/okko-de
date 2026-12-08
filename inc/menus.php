@@ -152,6 +152,70 @@ function okko_home_url() {
 	return function_exists( 'pll_home_url' ) ? pll_home_url() : home_url( '/' );
 }
 
+function okko_service_url( $slug ) {
+	static $cache = array();
+
+	$slug = sanitize_title( $slug );
+	if ( isset( $cache[ $slug ] ) ) {
+		return $cache[ $slug ];
+	}
+
+	$services = get_posts( array(
+		'post_type'        => 'service',
+		'post_status'      => 'publish',
+		'name'             => $slug,
+		'numberposts'      => 1,
+		'fields'           => 'ids',
+		'suppress_filters' => false,
+		'lang'             => '',
+	) );
+
+	$service_id = ! empty( $services ) ? (int) $services[0] : 0;
+	if ( $service_id && function_exists( 'pll_get_post' ) ) {
+		$translated_id = pll_get_post( $service_id );
+		if ( $translated_id ) {
+			$service_id = (int) $translated_id;
+		}
+	}
+
+	$url = $service_id ? get_permalink( $service_id ) : '';
+	$cache[ $slug ] = $url ? $url : okko_template_page_url( 'templates/page-services.php', '/services/' );
+
+	return $cache[ $slug ];
+}
+
+function okko_static_url( $html_file ) {
+	static $cache = array();
+
+	$file = strtolower( basename( (string) $html_file ) );
+	if ( isset( $cache[ $file ] ) ) {
+		return $cache[ $file ];
+	}
+
+	$slug = pathinfo( $file, PATHINFO_FILENAME );
+	$page_templates = array(
+		'roadside' => 'templates/page-roadside.php',
+		'fleet'    => 'templates/page-fleet.php',
+		'about'    => 'templates/page-about.php',
+		'contacts' => 'templates/page-contacts.php',
+		'waiting'  => 'templates/page-waiting.php',
+		'booking'  => 'templates/page-booking.php',
+	);
+
+	if ( 'index.html' === $file ) {
+		$url = okko_home_url();
+	} elseif ( 'services.html' === $file ) {
+		$url = okko_template_page_url( 'templates/page-services.php', '/services/' );
+	} elseif ( isset( $page_templates[ $slug ] ) ) {
+		$url = okko_template_page_url( $page_templates[ $slug ], '/' . $slug . '/' );
+	} else {
+		$url = okko_service_url( $slug );
+	}
+
+	$cache[ $file ] = $url;
+	return $cache[ $file ];
+}
+
 // "Book Now" button: Theme settings → Header (header_book_link / _de / _lt), else the Booking page of the current language.
 // No fallback from DE/LT to the EN field: the EN link would lead to the English page.
 function okko_header_book_link() {

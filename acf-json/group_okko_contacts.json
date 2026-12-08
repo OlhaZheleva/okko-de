@@ -25,6 +25,36 @@
             }
         },
         {
+            "key": "field_okko_contacts_contact_whatsapp",
+            "label": "WhatsApp number",
+            "name": "contact_whatsapp",
+            "type": "text",
+            "instructions": "International format, e.g. +49 160 97322294. Leave empty to use the main phone number.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "placeholder": "+49 160 97322294"
+        },
+        {
+            "key": "field_okko_contacts_contact_viber",
+            "label": "Viber number",
+            "name": "contact_viber",
+            "type": "text",
+            "instructions": "International format, e.g. +49 160 97322294. Leave empty to use the main phone number.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            },
+            "placeholder": "+49 160 97322294"
+        },
+        {
             "key": "field_okko_contacts_contact_phone_caption",
             "label": "Phone caption (EN)",
             "name": "contact_phone_caption",

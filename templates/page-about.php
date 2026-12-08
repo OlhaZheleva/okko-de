@@ -177,21 +177,21 @@ get_header();
 					<?php else : ?>
 					<div class="team__tile">
 						<picture>
-							<source media="(max-width: 600px)" srcset="./assets/img/about/team-600.webp"
+							<source media="(max-width: 600px)" srcset="<?php echo esc_url( get_template_directory_uri() . '/assets/img/about/team-600.webp' ); ?>"
 								type="image/webp">
 							<img class="team__image ibg" width="636" height="424"
 								alt="<?php esc_attr_e( 'OKKO-Service mechanics team in work overalls in the workshop', 'okko' ); ?>" loading="lazy"
-								src="./assets/img/about/team.webp">
+								src="<?php echo esc_url( get_template_directory_uri() . '/assets/img/about/team.webp' ); ?>">
 						</picture>
 						<h2 class="team__tile-title title"><?php esc_html_e( 'Team', 'okko' ); ?></h2>
 					</div>
 					<div class="team__tile">
 						<picture>
-							<source media="(max-width: 600px)" srcset="./assets/img/about/equipment-600.webp"
+							<source media="(max-width: 600px)" srcset="<?php echo esc_url( get_template_directory_uri() . '/assets/img/about/equipment-600.webp' ); ?>"
 								type="image/webp">
 							<img class="team__image ibg" width="636" height="424"
 								alt="<?php esc_attr_e( 'Mechanics repairing a car transporter truck in the service bay', 'okko' ); ?>" loading="lazy"
-								src="./assets/img/about/equipment.webp">
+								src="<?php echo esc_url( get_template_directory_uri() . '/assets/img/about/equipment.webp' ); ?>">
 						</picture>
 						<h2 class="team__tile-title title"><?php esc_html_e( 'Equipment and Service Bays', 'okko' ); ?></h2>
 					</div>

@@ -16,21 +16,6 @@
     <title>OKKO | <?php wp_title(); ?><?php if (wp_title('', false)) {
           echo ' | ';
       } ?><?php bloginfo('name'); ?></title>
-    <link rel="modulepreload" crossorigin href="<?php echo get_template_directory_uri(); ?>/assets/js/common.min.js">
-    <link rel="modulepreload" crossorigin
-        href="<?php echo get_template_directory_uri(); ?>/assets/js/main.min.js?v=1792417478693">
-    <link rel="modulepreload" crossorigin
-        href="<?php echo get_template_directory_uri(); ?>/assets/js/heromap.min.js?v=1792417478693">
-    <link rel="modulepreload" crossorigin
-        href="<?php echo get_template_directory_uri(); ?>/assets/js/advantages.min.js?v=1792417478693">
-    <script type="module" crossorigin=""
-        src="<?php echo get_template_directory_uri(); ?>/assets/js/main.min.js?v=1792417478693"></script>
-    <script type="module" crossorigin=""
-        src="<?php echo get_template_directory_uri(); ?>/assets/js/heromap.min.js?v=1792417478693"></script>
-    <script type="module" crossorigin=""
-        src="<?php echo get_template_directory_uri(); ?>/assets/js/advantages.min.js?v=1792417478693"></script>
-    <link rel="stylesheet" crossorigin=""
-        href="<?php echo get_template_directory_uri(); ?>/assets/css/style.min.css?v=1792417478693">
     <?php wp_head(); ?>
 </head>
 
@@ -74,34 +59,34 @@
                             <?php else : ?>
                             <ul class="menu__list">
                                 <li class="menu__item menu__item--sub">
-                                    <a href="/services/" class="menu__link" aria-label="<?php esc_attr_e( 'Services', 'okko' ); ?>"
+                                    <a href="<?php echo esc_url( okko_static_url( 'services.html' ) ); ?>" class="menu__link" aria-label="<?php esc_attr_e( 'Services', 'okko' ); ?>"
                                         aria-expanded="false" aria-controls="header-services"><?php esc_html_e( 'Services', 'okko' ); ?></a>
                                     <ul class="menu__sub" id="header-services" hidden>
                                         <li>
-                                            <a href="/engine/" class="menu__sublink" aria-label="<?php esc_attr_e( 'Engine Repair', 'okko' ); ?>"><?php esc_html_e( 'Engine Repair', 'okko' ); ?></a>
+                                            <a href="<?php echo esc_url( okko_static_url( 'engine.html' ) ); ?>" class="menu__sublink" aria-label="<?php esc_attr_e( 'Engine Repair', 'okko' ); ?>"><?php esc_html_e( 'Engine Repair', 'okko' ); ?></a>
                                         </li>
                                         <li>
-                                            <a href="/suspension/" class="menu__sublink"
+                                            <a href="<?php echo esc_url( okko_static_url( 'suspension.html' ) ); ?>" class="menu__sublink"
                                                 aria-label="<?php esc_attr_e( 'Suspension Diagnostics and Repair', 'okko' ); ?>"><?php esc_html_e( 'Suspension Diagnostics and Repair', 'okko' ); ?></a>
                                         </li>
                                         <li>
-                                            <a href="/transmission/" class="menu__sublink"
+                                            <a href="<?php echo esc_url( okko_static_url( 'transmission.html' ) ); ?>" class="menu__sublink"
                                                 aria-label="<?php esc_attr_e( 'Gearboxes, Clutches and Transmissions', 'okko' ); ?>"><?php esc_html_e( 'Gearboxes, Clutches and Transmissions', 'okko' ); ?></a>
                                         </li>
                                         <li>
-                                            <a href="/pneumatics/" class="menu__sublink"
+                                            <a href="<?php echo esc_url( okko_static_url( 'pneumatics.html' ) ); ?>" class="menu__sublink"
                                                 aria-label="<?php esc_attr_e( 'Pneumatics', 'okko' ); ?>"><?php esc_html_e( 'Pneumatics', 'okko' ); ?></a>
                                         </li>
                                         <li>
-                                            <a href="/hydraulics/" class="menu__sublink"
+                                            <a href="<?php echo esc_url( okko_static_url( 'hydraulics.html' ) ); ?>" class="menu__sublink"
                                                 aria-label="<?php esc_attr_e( 'Hydraulics', 'okko' ); ?>"><?php esc_html_e( 'Hydraulics', 'okko' ); ?></a>
                                         </li>
                                         <li>
-                                            <a href="/cooling/" class="menu__sublink"
+                                            <a href="<?php echo esc_url( okko_static_url( 'cooling.html' ) ); ?>" class="menu__sublink"
                                                 aria-label="<?php esc_attr_e( 'Cooling System', 'okko' ); ?>"><?php esc_html_e( 'Cooling System', 'okko' ); ?></a>
                                         </li>
                                         <li>
-                                            <a href="/services/" class="menu__all btn btn--blue"
+                                            <a href="<?php echo esc_url( okko_static_url( 'services.html' ) ); ?>" class="menu__all btn btn--blue"
                                                 aria-label="<?php esc_attr_e( 'View all services', 'okko' ); ?>">
                                                 <svg class="icon" width="20" height="20" aria-hidden="true"
                                                     focusable="false">
@@ -115,21 +100,22 @@
                                     </ul>
                                 </li>
                                 <li class="menu__item">
-                                    <a href="/roadside/" class="menu__link" aria-label="<?php esc_attr_e( '24/7 Assistance', 'okko' ); ?>"><?php esc_html_e( '24/7 Assistance', 'okko' ); ?></a>
+                                    <a href="<?php echo esc_url( okko_static_url( 'roadside.html' ) ); ?>" class="menu__link" aria-label="<?php esc_attr_e( '24/7 Assistance', 'okko' ); ?>"><?php esc_html_e( '24/7 Assistance', 'okko' ); ?></a>
                                 </li>
                                 <li class="menu__item">
-                                    <a href="/fleet/" class="menu__link" aria-label="<?php esc_attr_e( 'For Businesses', 'okko' ); ?>"><?php esc_html_e( 'For Businesses', 'okko' ); ?></a>
+                                    <a href="<?php echo esc_url( okko_static_url( 'fleet.html' ) ); ?>" class="menu__link" aria-label="<?php esc_attr_e( 'For Businesses', 'okko' ); ?>"><?php esc_html_e( 'For Businesses', 'okko' ); ?></a>
                                 </li>
                                 <li class="menu__item">
-                                    <a href="/about/" class="menu__link" aria-label="<?php esc_attr_e( 'About Us', 'okko' ); ?>"><?php esc_html_e( 'About Us', 'okko' ); ?></a>
+                                    <a href="<?php echo esc_url( okko_static_url( 'about.html' ) ); ?>" class="menu__link" aria-label="<?php esc_attr_e( 'About Us', 'okko' ); ?>"><?php esc_html_e( 'About Us', 'okko' ); ?></a>
                                 </li>
                                 <li class="menu__item">
-                                    <a href="/contacts/" class="menu__link" aria-label="<?php esc_attr_e( 'Contacts', 'okko' ); ?>"><?php esc_html_e( 'Contacts', 'okko' ); ?></a>
+                                    <a href="<?php echo esc_url( okko_static_url( 'contacts.html' ) ); ?>" class="menu__link" aria-label="<?php esc_attr_e( 'Contacts', 'okko' ); ?>"><?php esc_html_e( 'Contacts', 'okko' ); ?></a>
                                 </li>
                             </ul>
                             <?php endif; ?>
                         </nav>
                         <a href="<?php echo esc_url( $header_book['url'] ); ?>" class="menu__book btn"<?php echo $header_book['target'] ? ' target="' . esc_attr( $header_book['target'] ) . '" rel="noopener"' : ''; ?>><?php echo esc_html( $header_book['title'] ); ?></a>
+                        <?php get_template_part( 'template-parts/messengers', null, array( 'variant' => 'menu' ) ); ?>
                     </div>
                 </div>
             </div>

@@ -1,23 +1,14 @@
 <?php
 
 function okko_service_page_url( $template ) {
-    $pages = get_posts( array(
-        'post_type' => 'page',
-        'post_status' => 'publish',
-        'numberposts' => 1,
-        'meta_key' => '_wp_page_template',
-        'meta_value' => $template,
-        'suppress_filters' => false,
-        'lang' => '',
-    ) );
-    if ( empty( $pages ) ) {
-        return home_url( '/' );
-    }
-    $page_id = $pages[0]->ID;
-    if ( function_exists( 'pll_get_post' ) ) {
-        $page_id = pll_get_post( $page_id );
-    }
-    return $page_id ? ( get_permalink( $page_id ) ?: home_url( '/' ) ) : home_url( '/' );
+    $fallbacks = array(
+        'templates/page-roadside.php' => '/roadside/',
+        'templates/page-booking.php'  => '/booking/',
+    );
+
+    return isset( $fallbacks[ $template ] )
+        ? okko_template_page_url( $template, $fallbacks[ $template ] )
+        : okko_home_url();
 }
 
 // Override switches default to off, so an unsaved value means "Default".

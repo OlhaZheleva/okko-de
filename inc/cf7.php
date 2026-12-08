@@ -150,7 +150,7 @@ function okko_cf7_enqueue_assets() {
 	}
 	$directory = get_template_directory();
 	$uri = get_template_directory_uri();
-	wp_enqueue_style( 'okko-request-form', $uri . '/assets/css/request-form.css', array( 'contact-form-7' ), filemtime( $directory . '/assets/css/request-form.css' ) );
+	wp_enqueue_style( 'okko-request-form', $uri . '/assets/css/request-form.css', array( 'contact-form-7', 'okko-style' ), filemtime( $directory . '/assets/css/request-form.css' ) );
 	wp_enqueue_script( 'okko-request-form', $uri . '/assets/js/request-form.js', array(), filemtime( $directory . '/assets/js/request-form.js' ), true );
 }
 add_action( 'wp_enqueue_scripts', 'okko_cf7_enqueue_assets', 20 );
