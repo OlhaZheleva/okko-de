@@ -170,6 +170,11 @@ msgstr ""
 msgid "%s to OKKO-Service Perl (opens in a new tab)"
 msgstr ""
 
+#: front-page.php:125
+#, php-format
+msgid "%1$s to %2$s (opens in a new tab)"
+msgstr ""
+
 #: front-page.php:126
 msgid ""
 "Advanced\n"

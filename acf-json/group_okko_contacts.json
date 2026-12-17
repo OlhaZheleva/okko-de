@@ -318,6 +318,105 @@
             "conditional_logic": 0,
             "wrapper": { "width": "", "class": "", "id": "" },
             "return_format": "array"
+        },
+        {
+            "key": "field_okko_contacts_tab_contact2",
+            "label": "Map: 2nd branch",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_okko_contacts_contact2_note",
+            "label": "",
+            "name": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "message": "The lower pin on the home page map (France). While the address is empty, the pin is hidden.",
+            "new_lines": "wpautop",
+            "esc_html": 0
+        },
+        {
+            "key": "field_okko_contacts_contact2_name",
+            "label": "Branch name",
+            "name": "contact2_name",
+            "type": "text",
+            "instructions": "E.g. OKKO-Service Metz. Empty — OKKO-Service.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": { "width": "50", "class": "", "id": "" }
+        },
+        {
+            "key": "field_okko_contacts_contact2_phone",
+            "label": "Phone",
+            "name": "contact2_phone",
+            "type": "text",
+            "instructions": "Empty — the phone line is not shown.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": { "width": "50", "class": "", "id": "" },
+            "placeholder": "+33 …"
+        },
+        {
+            "key": "field_okko_contacts_contact2_address",
+            "label": "Address",
+            "name": "contact2_address",
+            "type": "text",
+            "instructions": "Required to show the pin.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": { "width": "", "class": "", "id": "" }
+        },
+        {
+            "key": "field_okko_contacts_contact2_lat",
+            "label": "Latitude",
+            "name": "contact2_lat",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": { "width": "50", "class": "", "id": "" },
+            "placeholder": "49.1193"
+        },
+        {
+            "key": "field_okko_contacts_contact2_lng",
+            "label": "Longitude",
+            "name": "contact2_lng",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": { "width": "50", "class": "", "id": "" },
+            "placeholder": "6.1757"
+        },
+        {
+            "key": "field_okko_contacts_contact2_photo",
+            "label": "Photo",
+            "name": "contact2_photo",
+            "type": "image",
+            "instructions": "306×156 on screen, upload 612×312. Empty — the default workshop photo.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all",
+            "mime_types": "webp, jpg, jpeg, png"
+        },
+        {
+            "key": "field_okko_contacts_contact2_directions_link",
+            "label": "Directions button",
+            "name": "contact2_directions_link",
+            "type": "link",
+            "instructions": "Optional. Empty — Google Maps route to the coordinates (or the address).",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "return_format": "array"
         }
     ],
     "location": [
@@ -338,5 +437,5 @@
     "active": true,
     "description": "",
     "show_in_rest": 0,
-    "modified": 1793884242
+    "modified": 1797522204
 }

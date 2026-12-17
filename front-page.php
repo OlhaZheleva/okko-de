@@ -18,6 +18,45 @@
                 $contact_directions = $directions_fallback;
             }
             $contact_directions_title = ! empty( $contact_directions['title'] ) ? $contact_directions['title'] : __( 'Get directions', 'okko' );
+            $branches = [
+                'upper' => [
+                    'name' => 'OKKO-Service Perl',
+                    'address' => $contact_address,
+                    'lat' => $contact_lat,
+                    'lng' => $contact_lng,
+                    'phone' => $contact_phone,
+                    'phone_number' => $contact_phone_number,
+                    'photo' => null,
+                    'directions' => $contact_directions,
+                    'directions_title' => $contact_directions_title,
+                ],
+            ];
+            $contact2_address = okko_text( 'contact2_address', '', 'option' );
+            if ( $contact2_address ) {
+                $contact2_name = okko_text( 'contact2_name', 'OKKO-Service', 'option' );
+                $contact2_phone = okko_text( 'contact2_phone', '', 'option' );
+                $contact2_lat = okko_text( 'contact2_lat', '', 'option' );
+                $contact2_lng = okko_text( 'contact2_lng', '', 'option' );
+                $contact2_photo = okko_text( 'contact2_photo', '', 'option' );
+                $contact2_directions = okko_text( 'contact2_directions_link', '', 'option' );
+                if ( ! is_array( $contact2_directions ) || empty( $contact2_directions['url'] ) ) {
+                    $contact2_destination = $contact2_lat && $contact2_lng ? $contact2_lat . ',' . $contact2_lng : $contact2_address;
+                    $contact2_directions = [
+                        'url' => add_query_arg( [ 'api' => '1', 'destination' => rawurlencode( $contact2_destination ) ], 'https://www.google.com/maps/dir/' ),
+                    ];
+                }
+                $branches['lower'] = [
+                    'name' => $contact2_name,
+                    'address' => $contact2_address,
+                    'lat' => $contact2_lat,
+                    'lng' => $contact2_lng,
+                    'phone' => $contact2_phone,
+                    'phone_number' => preg_replace( '/[^0-9+]/', '', $contact2_phone ),
+                    'photo' => is_array( $contact2_photo ) && ! empty( $contact2_photo['url'] ) ? $contact2_photo : null,
+                    'directions' => $contact2_directions,
+                    'directions_title' => ! empty( $contact2_directions['title'] ) ? $contact2_directions['title'] : __( 'Get directions', 'okko' ),
+                ];
+            }
             $map_language = okko_language_code();
             $map_path = '/assets/img/home/map-' . $map_language . '.svg';
             if ( ! file_exists( get_template_directory() . $map_path ) ) {
@@ -31,96 +70,62 @@
                 <div class="heromap__map-img">
                     <img fetchpriority="high" src="<?php echo esc_url( get_template_directory_uri() . $map_path ); ?>" width="1145" height="1034"
                         alt="<?php esc_attr_e( 'Map of Europe with OKKO-Service branches', 'okko' ); ?>">
-                    <button class="heromap__pin heromap__pin--upper" type="button" aria-expanded="false"
-                        aria-controls="heromap-branch-upper" aria-label="OKKO-Service Perl"></button>
-                    <button class="heromap__pin heromap__pin--lower" type="button" aria-expanded="false"
-                        aria-controls="heromap-branch-lower" aria-label="OKKO-Service Perl"></button>
+                    <?php foreach ( $branches as $branch_key => $branch ) : ?>
+                    <button class="heromap__pin heromap__pin--<?php echo esc_attr( $branch_key ); ?>" type="button" aria-expanded="false"
+                        aria-controls="heromap-branch-<?php echo esc_attr( $branch_key ); ?>" aria-label="<?php echo esc_attr( $branch['name'] ); ?>"></button>
+                    <?php endforeach; ?>
                 </div>
             </div>
-            <div class="heromap__branch" id="heromap-branch-upper" role="dialog"
-                aria-labelledby="heromap-branch-upper-title" hidden>
+            <?php foreach ( $branches as $branch_key => $branch ) : ?>
+            <div class="heromap__branch" id="heromap-branch-<?php echo esc_attr( $branch_key ); ?>" role="dialog"
+                aria-labelledby="heromap-branch-<?php echo esc_attr( $branch_key ); ?>-title" hidden>
                 <button class="heromap__close" type="button" aria-label="<?php esc_attr_e( 'Close', 'okko' ); ?>">
                     <svg class="icon" width="6" height="7" aria-hidden="true" focusable="false">
-                        <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-close"></use>
+                        <use href="<?php echo esc_url( get_template_directory_uri() . '/assets/img/spritemap.svg#sprite-close' ); ?>"></use>
                     </svg>
                 </button>
                 <picture>
-                    <source media="(max-width: 600px)" srcset="<?php echo get_template_directory_uri(); ?>/assets/img/common/branch-perl-600.webp"
+                    <?php if ( ! $branch['photo'] ) : ?>
+                    <source media="(max-width: 600px)" srcset="<?php echo esc_url( get_template_directory_uri() . '/assets/img/common/branch-perl-600.webp' ); ?>"
                         type="image/webp">
-                    <img class="heromap__photo" width="306" height="156" alt="OKKO-Service Perl" loading="lazy"
-                        src="<?php echo get_template_directory_uri(); ?>/assets/img/common/branch-perl.webp">
+                    <?php endif; ?>
+                    <img class="heromap__photo" width="306" height="156" alt="<?php echo esc_attr( ! empty( $branch['photo']['alt'] ) ? $branch['photo']['alt'] : $branch['name'] ); ?>" loading="lazy"
+                        src="<?php echo esc_url( $branch['photo'] ? $branch['photo']['url'] : get_template_directory_uri() . '/assets/img/common/branch-perl.webp' ); ?>">
                 </picture>
                 <div class="heromap__info">
-                    <p class="heromap__name" id="heromap-branch-upper-title">OKKO-Service Perl</p>
+                    <p class="heromap__name" id="heromap-branch-<?php echo esc_attr( $branch_key ); ?>-title"><?php echo esc_html( $branch['name'] ); ?></p>
                     <div class="heromap__contacts">
                         <p class="heromap__contact">
                             <span class="heromap__icon">
                                 <svg class="icon" width="16" height="16" aria-hidden="true" focusable="false">
-                                    <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-pin-small"></use>
+                                    <use href="<?php echo esc_url( get_template_directory_uri() . '/assets/img/spritemap.svg#sprite-pin-small' ); ?>"></use>
                                 </svg>
                             </span>
                             <span class="heromap__value">
-                                <?php echo esc_html( $contact_address ); ?>
+                                <?php echo esc_html( $branch['address'] ); ?>
+                                <?php if ( 'upper' === $branch_key || ( $branch['lat'] && $branch['lng'] ) ) : ?>
                                 <br>
-                                <?php echo esc_html( $contact_lat . ', ' . $contact_lng ); ?>
+                                <?php echo esc_html( $branch['lat'] . ', ' . $branch['lng'] ); ?>
+                                <?php endif; ?>
                             </span>
                         </p>
-                        <a class="heromap__contact" href="tel:<?php echo esc_attr( $contact_phone_number ); ?>" aria-label="<?php echo esc_attr( sprintf( __( 'Call %s', 'okko' ), $contact_phone ) ); ?>">
+                        <?php if ( 'upper' === $branch_key || $branch['phone'] ) : ?>
+                        <a class="heromap__contact" href="tel:<?php echo esc_attr( $branch['phone_number'] ); ?>" aria-label="<?php echo esc_attr( sprintf( __( 'Call %s', 'okko' ), $branch['phone'] ) ); ?>">
                             <span class="heromap__icon">
                                 <svg class="icon" width="16" height="16" aria-hidden="true" focusable="false">
-                                    <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-phone"></use>
+                                    <use href="<?php echo esc_url( get_template_directory_uri() . '/assets/img/spritemap.svg#sprite-phone' ); ?>"></use>
                                 </svg>
                             </span>
-                            <span class="heromap__value"><?php echo esc_html( $contact_phone ); ?></span>
+                            <span class="heromap__value"><?php echo esc_html( $branch['phone'] ); ?></span>
                         </a>
+                        <?php endif; ?>
                     </div>
                     <a class="heromap__route btn btn--yellow btn--full"
-                        href="<?php echo esc_url( $contact_directions['url'] ); ?>" target="_blank"
-                        rel="noopener" aria-label="<?php echo esc_attr( sprintf( __( '%s to OKKO-Service Perl (opens in a new tab)', 'okko' ), $contact_directions_title ) ); ?>"><?php echo esc_html( $contact_directions_title ); ?></a>
+                        href="<?php echo esc_url( $branch['directions']['url'] ); ?>" target="_blank"
+                        rel="noopener" aria-label="<?php echo esc_attr( 'upper' === $branch_key ? sprintf( __( '%s to OKKO-Service Perl (opens in a new tab)', 'okko' ), $branch['directions_title'] ) : sprintf( __( '%1$s to %2$s (opens in a new tab)', 'okko' ), $branch['directions_title'], $branch['name'] ) ); ?>"><?php echo esc_html( $branch['directions_title'] ); ?></a>
                 </div>
             </div>
-            <div class="heromap__branch" id="heromap-branch-lower" role="dialog"
-                aria-labelledby="heromap-branch-lower-title" hidden>
-                <button class="heromap__close" type="button" aria-label="<?php esc_attr_e( 'Close', 'okko' ); ?>">
-                    <svg class="icon" width="6" height="7" aria-hidden="true" focusable="false">
-                        <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-close"></use>
-                    </svg>
-                </button>
-                <picture>
-                    <source media="(max-width: 600px)" srcset="<?php echo get_template_directory_uri(); ?>/assets/img/common/branch-perl-600.webp"
-                        type="image/webp">
-                    <img class="heromap__photo" width="306" height="156" alt="OKKO-Service Perl" loading="lazy"
-                        src="<?php echo get_template_directory_uri(); ?>/assets/img/common/branch-perl.webp">
-                </picture>
-                <div class="heromap__info">
-                    <p class="heromap__name" id="heromap-branch-lower-title">OKKO-Service Perl</p>
-                    <div class="heromap__contacts">
-                        <p class="heromap__contact">
-                            <span class="heromap__icon">
-                                <svg class="icon" width="16" height="16" aria-hidden="true" focusable="false">
-                                    <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-pin-small"></use>
-                                </svg>
-                            </span>
-                            <span class="heromap__value">
-                                <?php echo esc_html( $contact_address ); ?>
-                                <br>
-                                <?php echo esc_html( $contact_lat . ', ' . $contact_lng ); ?>
-                            </span>
-                        </p>
-                        <a class="heromap__contact" href="tel:<?php echo esc_attr( $contact_phone_number ); ?>" aria-label="<?php echo esc_attr( sprintf( __( 'Call %s', 'okko' ), $contact_phone ) ); ?>">
-                            <span class="heromap__icon">
-                                <svg class="icon" width="16" height="16" aria-hidden="true" focusable="false">
-                                    <use href="<?php echo get_template_directory_uri(); ?>/assets/img/spritemap.svg#sprite-phone"></use>
-                                </svg>
-                            </span>
-                            <span class="heromap__value"><?php echo esc_html( $contact_phone ); ?></span>
-                        </a>
-                    </div>
-                    <a class="heromap__route btn btn--yellow btn--full"
-                        href="<?php echo esc_url( $contact_directions['url'] ); ?>" target="_blank"
-                        rel="noopener" aria-label="<?php echo esc_attr( sprintf( __( '%s to OKKO-Service Perl (opens in a new tab)', 'okko' ), $contact_directions_title ) ); ?>"><?php echo esc_html( $contact_directions_title ); ?></a>
-                </div>
-            </div>
+            <?php endforeach; ?>
             <div class="heromap__backdrop" hidden></div>
             <div class="heromap__container">
                 <h1 class="heromap__title title title--hero"><?php echo nl2br( esc_html( okko_text( 'hero_title', __( "Advanced\ntruck\nelectronics", 'okko' ) ) ) ); ?></h1>

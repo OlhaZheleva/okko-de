@@ -173,6 +173,11 @@ msgstr "%s anrufen"
 msgid "%s to OKKO-Service Perl (opens in a new tab)"
 msgstr "%s zu OKKO-Service Perl (öffnet in neuem Tab)"
 
+#: front-page.php:125
+#, php-format
+msgid "%1$s to %2$s (opens in a new tab)"
+msgstr "%1$s zu %2$s (öffnet in einem neuen Tab)"
+
 #: front-page.php:126
 msgid ""
 "Advanced\n"

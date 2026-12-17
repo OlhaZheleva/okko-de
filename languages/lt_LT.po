@@ -173,6 +173,11 @@ msgstr "Skambinti %s"
 msgid "%s to OKKO-Service Perl (opens in a new tab)"
 msgstr "%s iki OKKO-Service Perl (atsidaro naujame skirtuke)"
 
+#: front-page.php:125
+#, php-format
+msgid "%1$s to %2$s (opens in a new tab)"
+msgstr "%1$s į %2$s (atsidaro naujame skirtuke)"
+
 #: front-page.php:126
 msgid ""
 "Advanced\n"
