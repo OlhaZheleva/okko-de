@@ -19,6 +19,7 @@ add_image_size('161-234', 161, 234, false);
 
 require_once get_template_directory() . '/inc/acf.php';
 require_once get_template_directory() . '/inc/acf-helpers.php';
+require_once get_template_directory() . '/inc/popup-banner.php';
 require_once get_template_directory() . '/inc/menus.php';
 require_once get_template_directory() . '/inc/cpt.php';
 require_once get_template_directory() . '/inc/services.php';

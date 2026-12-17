@@ -68,6 +68,21 @@ function okko_enqueue_messengers() {
 }
 add_action( 'wp_enqueue_scripts', 'okko_enqueue_messengers' );
 
+function okko_enqueue_popup_banner() {
+    if ( ! okko_popup_banner_data() ) {
+        return;
+    }
+
+    $directory = get_template_directory();
+    $uri = get_template_directory_uri();
+    $style_path = $directory . '/assets/css/popup-banner.css';
+    $script_path = $directory . '/assets/js/popup-banner.js';
+
+    wp_enqueue_style( 'okko-popup-banner', $uri . '/assets/css/popup-banner.css', array( 'okko-style' ), filemtime( $style_path ) );
+    wp_enqueue_script( 'okko-popup-banner', $uri . '/assets/js/popup-banner.js', array(), filemtime( $script_path ), array( 'in_footer' => true, 'strategy' => 'defer' ) );
+}
+add_action( 'wp_enqueue_scripts', 'okko_enqueue_popup_banner' );
+
 function okko_enqueue_legal() {
     if ( ! is_page() || is_front_page() ) {
         return;

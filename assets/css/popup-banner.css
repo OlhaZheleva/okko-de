@@ -1,0 +1,98 @@
+.popup-banner {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+}
+
+.popup-banner[hidden] {
+  display: none;
+}
+
+.popup-banner__overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(21, 21, 34, 0.8);
+  -webkit-backdrop-filter: blur(0.75rem);
+  backdrop-filter: blur(0.75rem);
+  cursor: pointer;
+}
+
+.popup-banner__dialog {
+  position: relative;
+  width: min(19.5rem, 100%, (100dvh - 7rem) * 312 / 555);
+  margin-top: 3.25rem;
+}
+
+.popup-banner__dialog:focus {
+  outline: none;
+}
+
+.popup-banner__img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-tile);
+}
+
+.popup-banner__close {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 0.25rem);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 1.25rem;
+  border: 0;
+  border-radius: var(--radius-button);
+  background: var(--color-orange);
+  color: var(--color-dark);
+  cursor: pointer;
+}
+
+.popup-banner__close:focus-visible {
+  outline: 0.125rem solid var(--color-white-pure);
+  outline-offset: 0.125rem;
+}
+
+html.popup-banner-open {
+  overflow: hidden;
+}
+
+@media (any-hover: hover) {
+  .popup-banner__close:hover {
+    background: var(--color-orange-hover);
+  }
+}
+
+@media (min-width: 48.06125em) {
+  .popup-banner__overlay {
+    -webkit-backdrop-filter: blur(1.25rem);
+    backdrop-filter: blur(1.25rem);
+  }
+
+  .popup-banner__dialog {
+    width: min(66.625rem, 100%, (100dvh - 3rem) * 1066 / 600);
+    margin-top: 0;
+  }
+
+  .popup-banner__close {
+    top: 1.5rem;
+    right: 1.5rem;
+    bottom: auto;
+    padding: 1.25rem 1.75rem;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .popup-banner:not([hidden]) {
+    animation: popup-banner-fade-in 0.2s ease;
+  }
+
+  @keyframes popup-banner-fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+}

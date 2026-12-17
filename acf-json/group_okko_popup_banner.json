@@ -1,0 +1,191 @@
+{
+    "key": "group_okko_popup_banner",
+    "title": "Options: Popup banner",
+    "fields": [
+        {
+            "key": "field_okko_popup_banner_popup_banner_enabled",
+            "label": "Show the popup",
+            "name": "popup_banner_enabled",
+            "type": "true_false",
+            "instructions": "Shown once per browser session on the first page a visitor opens. A language without a desktop banner shows no popup.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "default_value": 0,
+            "ui": 1
+        },
+        {
+            "key": "field_okko_popup_banner_popup_banner_hide_after",
+            "label": "Stop showing after",
+            "name": "popup_banner_hide_after",
+            "type": "date_picker",
+            "instructions": "The popup is not shown after this date. Empty — no limit.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "display_format": "d.m.Y",
+            "return_format": "Y-m-d",
+            "first_day": 1
+        },
+        {
+            "key": "field_okko_popup_banner_tab_en",
+            "label": "EN",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_okko_popup_banner_popup_banner_image_desktop",
+            "label": "Banner — desktop",
+            "name": "popup_banner_image_desktop",
+            "type": "image",
+            "instructions": "1066×600 on screen, upload 2132×1200. Empty — no popup in this language.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": { "width": "50", "class": "", "id": "" },
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all",
+            "mime_types": "webp, jpg, jpeg, png"
+        },
+        {
+            "key": "field_okko_popup_banner_popup_banner_image_mobile",
+            "label": "Banner — mobile",
+            "name": "popup_banner_image_mobile",
+            "type": "image",
+            "instructions": "312×555 on screen, upload 624×1110. Empty — the desktop banner of this language.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": { "width": "50", "class": "", "id": "" },
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all",
+            "mime_types": "webp, jpg, jpeg, png"
+        },
+        {
+            "key": "field_okko_popup_banner_popup_banner_link",
+            "label": "Banner link",
+            "name": "popup_banner_link",
+            "type": "link",
+            "instructions": "Optional. The banner image becomes a link.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "return_format": "array"
+        },
+        {
+            "key": "field_okko_popup_banner_tab_de",
+            "label": "DE",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_okko_popup_banner_popup_banner_image_desktop_de",
+            "label": "Banner — desktop",
+            "name": "popup_banner_image_desktop_de",
+            "type": "image",
+            "instructions": "1066×600 on screen, upload 2132×1200. Empty — no popup in this language.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": { "width": "50", "class": "", "id": "" },
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all",
+            "mime_types": "webp, jpg, jpeg, png"
+        },
+        {
+            "key": "field_okko_popup_banner_popup_banner_image_mobile_de",
+            "label": "Banner — mobile",
+            "name": "popup_banner_image_mobile_de",
+            "type": "image",
+            "instructions": "312×555 on screen, upload 624×1110. Empty — the desktop banner of this language.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": { "width": "50", "class": "", "id": "" },
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all",
+            "mime_types": "webp, jpg, jpeg, png"
+        },
+        {
+            "key": "field_okko_popup_banner_popup_banner_link_de",
+            "label": "Banner link",
+            "name": "popup_banner_link_de",
+            "type": "link",
+            "instructions": "Optional. The banner image becomes a link.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "return_format": "array"
+        },
+        {
+            "key": "field_okko_popup_banner_tab_lt",
+            "label": "LT",
+            "name": "",
+            "type": "tab",
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_okko_popup_banner_popup_banner_image_desktop_lt",
+            "label": "Banner — desktop",
+            "name": "popup_banner_image_desktop_lt",
+            "type": "image",
+            "instructions": "1066×600 on screen, upload 2132×1200. Empty — no popup in this language.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": { "width": "50", "class": "", "id": "" },
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all",
+            "mime_types": "webp, jpg, jpeg, png"
+        },
+        {
+            "key": "field_okko_popup_banner_popup_banner_image_mobile_lt",
+            "label": "Banner — mobile",
+            "name": "popup_banner_image_mobile_lt",
+            "type": "image",
+            "instructions": "312×555 on screen, upload 624×1110. Empty — the desktop banner of this language.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": { "width": "50", "class": "", "id": "" },
+            "return_format": "array",
+            "preview_size": "medium",
+            "library": "all",
+            "mime_types": "webp, jpg, jpeg, png"
+        },
+        {
+            "key": "field_okko_popup_banner_popup_banner_link_lt",
+            "label": "Banner link",
+            "name": "popup_banner_link_lt",
+            "type": "link",
+            "instructions": "Optional. The banner image becomes a link.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "return_format": "array"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "options_page",
+                "operator": "==",
+                "value": "theme-settings"
+            }
+        ]
+    ],
+    "menu_order": 2,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": [],
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1797506926
+}

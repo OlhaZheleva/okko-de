@@ -151,9 +151,17 @@ msgstr "Slapukai"
 msgid "Map of Europe with OKKO-Service branches"
 msgstr "Europos žemėlapis su OKKO-Service filialais"
 
-#: front-page.php:42 front-page.php:84 templates/page-booking.php:48 templates/page-booking.php:90
+#: front-page.php:42 front-page.php:84 templates/page-booking.php:48 templates/page-booking.php:90 template-parts/popup-banner.php:4
 msgid "Close"
 msgstr "Uždaryti"
+
+#: template-parts/popup-banner.php:3
+msgid "Announcement"
+msgstr "Pranešimas"
+
+#: template-parts/popup-banner.php:10
+msgid "New OKKO service centre in France opening soon"
+msgstr "Netrukus atidaromas naujas OKKO serviso centras Prancūzijoje"
 
 #: front-page.php:68 front-page.php:110 front-page.php:134 front-page.php:166 header.php:47 template-parts/sections/service-breakdown.php:31 template-parts/sections/service-hero.php:27 template-parts/sections/service-sidebar.php:18 templates/page-about.php:36 templates/page-about.php:105 templates/page-booking.php:74 templates/page-booking.php:116 templates/page-booking.php:141 templates/page-booking.php:158 templates/page-contacts.php:53 templates/page-fleet.php:32 templates/page-roadside.php:33 templates/page-roadside.php:242 templates/page-services.php:33 templates/page-services.php:295 templates/page-waiting.php:139
 #, php-format
