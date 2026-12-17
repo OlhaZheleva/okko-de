@@ -1223,3 +1223,7 @@ msgstr ""
 #: 404.php
 msgid "Go to homepage"
 msgstr ""
+
+#: footer.php
+msgid "Cookie settings"
+msgstr ""

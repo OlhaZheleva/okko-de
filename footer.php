@@ -101,8 +101,15 @@
                     </li>
                 </ul>
             </address>
-            <div class="footer__map" data-footer-map="<?php echo esc_url($contact_map_url); ?>"
-                data-footer-map-title="<?php echo esc_attr(sprintf(__('Map: OKKO-Service, %s', 'okko'), okko_language_field('contact_address', 'Trierer Str. 51, 66706 Perl', 'option'))); ?>"></div>
+            <?php
+            // Map iframe is printed server-side (not injected by main.min.js) so Real Cookie Banner's
+            // content blocker can find it in the HTML and hold it back until the visitor consents.
+            ?>
+            <div class="footer__map">
+                <iframe src="<?php echo esc_url($contact_map_url); ?>"
+                    title="<?php echo esc_attr(sprintf(__('Map: OKKO-Service, %s', 'okko'), okko_language_field('contact_address', 'Trierer Str. 51, 66706 Perl', 'option'))); ?>"
+                    width="636" height="400" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
             <a class="footer__directions btn btn--yellow btn--full"
                 href="<?php echo esc_url($contact_directions_link['url']); ?>"
                 target="<?php echo esc_attr($contact_directions_link['target']); ?>" rel="noopener noreferrer"
@@ -348,6 +355,15 @@
                     <li>
                         <a class="footer__legal-link link text text--caption" href="<?php echo esc_url(okko_page_url_by_path('/cookie/')); ?>" aria-label="<?php esc_attr_e( 'Cookie', 'okko' ); ?>"><?php esc_html_e( 'Cookie', 'okko' ); ?></a>
                     </li>
+                    <?php if ( shortcode_exists( 'rcb-consent' ) ) : ?>
+                        <li>
+                            <?php
+                            // Real Cookie Banner: reopens the consent dialog (withdraw / change consent, Art. 7(3) GDPR).
+                            $okko_cookie_settings_text = str_replace( array( '"', '[', ']' ), '', __( 'Cookie settings', 'okko' ) );
+                            echo do_shortcode( '[rcb-consent type="change" tag="a" class="footer__legal-link link text text--caption" text="' . $okko_cookie_settings_text . '"]' );
+                            ?>
+                        </li>
+                    <?php endif; ?>
                     <li>
                         <a class="footer__legal-link link text text--caption" href="<?php echo esc_url(okko_page_url_by_path('/terms-and-conditions/')); ?>"
                             aria-label="<?php esc_attr_e( 'Terms and Conditions', 'okko' ); ?>"><?php esc_html_e( 'Terms and Conditions', 'okko' ); ?></a>

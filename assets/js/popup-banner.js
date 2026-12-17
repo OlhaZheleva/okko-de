@@ -10,13 +10,47 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 
   const dialog = banner.querySelector('[role="dialog"]');
-  const previousFocus = document.activeElement;
-  const secure = location.protocol === 'https:' ? '; Secure' : '';
+  let previousFocus = null;
+  let shown = false;
 
-  document.cookie = 'okko_popup_banner_seen=1; path=/; SameSite=Lax' + secure;
-  banner.hidden = false;
-  document.documentElement.classList.add('popup-banner-open');
-  dialog.focus({ preventScroll: true });
+  function showBanner() {
+    if (shown || !banner.isConnected) return;
+    shown = true;
+    const secure = location.protocol === 'https:' ? '; Secure' : '';
+
+    previousFocus = document.activeElement;
+    document.cookie = 'okko_popup_banner_seen=1; path=/; SameSite=Lax' + secure;
+    banner.hidden = false;
+    document.documentElement.classList.add('popup-banner-open');
+    dialog.focus({ preventScroll: true });
+    document.addEventListener('keydown', onKeydown);
+  }
+
+  // Real Cookie Banner: show the popup only after the visitor has decided in the cookie banner,
+  // so the two dialogs never overlap. Without the plugin the popup shows immediately.
+  function hasCookieDecision() {
+    const manager = window.rcbConsentManager;
+    return !!(manager && typeof manager.getUserDecision === 'function' && manager.getUserDecision(true));
+  }
+
+  function waitForCookieDecision() {
+    if (hasCookieDecision()) {
+      showBanner();
+      return;
+    }
+    // Fired by Real Cookie Banner after every decision (accept, reject, custom) and on page load when a decision exists.
+    document.addEventListener('RCB/OptIn/All', showBanner, { once: true });
+  }
+
+  const cookieBannerActive = !!window.consentApi || !!document.querySelector('script[src*="/real-cookie-banner/"]');
+
+  if (!cookieBannerActive) {
+    showBanner();
+  } else if (window.consentApi) {
+    waitForCookieDecision();
+  } else {
+    window.addEventListener('consentApi', waitForCookieDecision, { once: true });
+  }
 
   function closeBanner() {
     banner.hidden = true;
@@ -53,5 +87,4 @@ document.addEventListener('DOMContentLoaded', function () {
   banner.querySelectorAll('[data-popup-banner-close]').forEach(function (element) {
     element.addEventListener('click', closeBanner);
   });
-  document.addEventListener('keydown', onKeydown);
 });

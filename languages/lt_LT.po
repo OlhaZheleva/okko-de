@@ -1231,3 +1231,7 @@ msgstr "Puslapis galėjo būti perkeltas ar ištrintas arba adresas įvestas net
 #: 404.php
 msgid "Go to homepage"
 msgstr "Į pagrindinį puslapį"
+
+#: footer.php
+msgid "Cookie settings"
+msgstr "Slapukų nustatymai"

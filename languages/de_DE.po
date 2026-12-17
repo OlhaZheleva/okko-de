@@ -1231,3 +1231,7 @@ msgstr "Die Seite wurde möglicherweise verschoben oder gelöscht, oder die Adre
 #: 404.php
 msgid "Go to homepage"
 msgstr "Zur Startseite"
+
+#: footer.php
+msgid "Cookie settings"
+msgstr "Cookie-Einstellungen"
