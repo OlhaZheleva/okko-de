@@ -141,7 +141,7 @@ msgid "Privacy policy"
 msgstr ""
 
 #: footer.php:346 footer.php:346
-msgid "Cookie"
+msgid "Cookie policy"
 msgstr ""
 
 #: front-page.php:33 templates/page-booking.php:39

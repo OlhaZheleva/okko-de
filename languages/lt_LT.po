@@ -144,8 +144,8 @@ msgid "Privacy policy"
 msgstr "Privatumo politika"
 
 #: footer.php:346 footer.php:346
-msgid "Cookie"
-msgstr "Slapukai"
+msgid "Cookie policy"
+msgstr "Slapukų pranešimas"
 
 #: front-page.php:33 templates/page-booking.php:39
 msgid "Map of Europe with OKKO-Service branches"
