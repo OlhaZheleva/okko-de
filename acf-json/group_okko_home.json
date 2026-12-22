@@ -65,13 +65,27 @@
             "endpoint": 0
         },
         {
+            "key": "field_okko_home_home_show_breakdown",
+            "label": "Show Broken down on the road?",
+            "name": "home_show_breakdown",
+            "type": "true_false",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "default_value": 1,
+            "ui": 1,
+            "ui_on_text": "Shown",
+            "ui_off_text": "Hidden"
+        },
+        {
             "key": "field_okko_home_breakdown_title",
             "label": "Title",
             "name": "breakdown_title",
             "type": "text",
             "instructions": "",
             "required": 0,
-            "conditional_logic": 0,
+            "conditional_logic": [[{ "field": "field_okko_home_home_show_breakdown", "operator": "==", "value": "1" }]],
             "wrapper": { "width": "", "class": "", "id": "" }
         },
         {
@@ -81,7 +95,7 @@
             "type": "text",
             "instructions": "",
             "required": 0,
-            "conditional_logic": 0,
+            "conditional_logic": [[{ "field": "field_okko_home_home_show_breakdown", "operator": "==", "value": "1" }]],
             "wrapper": { "width": "", "class": "", "id": "" }
         },
         {
@@ -91,7 +105,7 @@
             "type": "textarea",
             "instructions": "",
             "required": 0,
-            "conditional_logic": 0,
+            "conditional_logic": [[{ "field": "field_okko_home_home_show_breakdown", "operator": "==", "value": "1" }]],
             "wrapper": { "width": "", "class": "", "id": "" },
             "new_lines": "br"
         },
@@ -102,7 +116,7 @@
             "type": "link",
             "instructions": "",
             "required": 0,
-            "conditional_logic": 0,
+            "conditional_logic": [[{ "field": "field_okko_home_home_show_breakdown", "operator": "==", "value": "1" }]],
             "wrapper": { "width": "", "class": "", "id": "" },
             "return_format": "array"
         },
@@ -113,7 +127,7 @@
             "type": "text",
             "instructions": "",
             "required": 0,
-            "conditional_logic": 0,
+            "conditional_logic": [[{ "field": "field_okko_home_home_show_breakdown", "operator": "==", "value": "1" }]],
             "wrapper": { "width": "", "class": "", "id": "" }
         },
         {
@@ -123,7 +137,7 @@
             "type": "repeater",
             "instructions": "",
             "required": 0,
-            "conditional_logic": 0,
+            "conditional_logic": [[{ "field": "field_okko_home_home_show_breakdown", "operator": "==", "value": "1" }]],
             "wrapper": { "width": "", "class": "", "id": "" },
             "layout": "block",
             "button_label": "Add Item",
@@ -171,13 +185,27 @@
             "endpoint": 0
         },
         {
+            "key": "field_okko_home_home_show_advantages",
+            "label": "Show Advantages",
+            "name": "home_show_advantages",
+            "type": "true_false",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "default_value": 1,
+            "ui": 1,
+            "ui_on_text": "Shown",
+            "ui_off_text": "Hidden"
+        },
+        {
             "key": "field_okko_home_advantages_title",
             "label": "Title",
             "name": "advantages_title",
             "type": "text",
             "instructions": "",
             "required": 0,
-            "conditional_logic": 0,
+            "conditional_logic": [[{ "field": "field_okko_home_home_show_advantages", "operator": "==", "value": "1" }]],
             "wrapper": { "width": "", "class": "", "id": "" }
         },
         {
@@ -187,7 +215,7 @@
             "type": "repeater",
             "instructions": "",
             "required": 0,
-            "conditional_logic": 0,
+            "conditional_logic": [[{ "field": "field_okko_home_home_show_advantages", "operator": "==", "value": "1" }]],
             "wrapper": { "width": "", "class": "", "id": "" },
             "layout": "block",
             "button_label": "Add Advantage",
@@ -258,13 +286,27 @@
             "endpoint": 0
         },
         {
+            "key": "field_okko_home_home_show_services",
+            "label": "Show Services",
+            "name": "home_show_services",
+            "type": "true_false",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "default_value": 1,
+            "ui": 1,
+            "ui_on_text": "Shown",
+            "ui_off_text": "Hidden"
+        },
+        {
             "key": "field_okko_home_services_title",
             "label": "Title",
             "name": "services_title",
             "type": "text",
             "instructions": "",
             "required": 0,
-            "conditional_logic": 0,
+            "conditional_logic": [[{ "field": "field_okko_home_home_show_services", "operator": "==", "value": "1" }]],
             "wrapper": { "width": "", "class": "", "id": "" }
         },
         {
@@ -274,7 +316,7 @@
             "type": "text",
             "instructions": "",
             "required": 0,
-            "conditional_logic": 0,
+            "conditional_logic": [[{ "field": "field_okko_home_home_show_services", "operator": "==", "value": "1" }]],
             "wrapper": { "width": "", "class": "", "id": "" }
         },
         {
@@ -284,7 +326,7 @@
             "type": "repeater",
             "instructions": "",
             "required": 0,
-            "conditional_logic": 0,
+            "conditional_logic": [[{ "field": "field_okko_home_home_show_services", "operator": "==", "value": "1" }]],
             "wrapper": { "width": "", "class": "", "id": "" },
             "layout": "block",
             "button_label": "Add Service",
@@ -336,7 +378,7 @@
             "type": "link",
             "instructions": "",
             "required": 0,
-            "conditional_logic": 0,
+            "conditional_logic": [[{ "field": "field_okko_home_home_show_services", "operator": "==", "value": "1" }]],
             "wrapper": { "width": "", "class": "", "id": "" },
             "return_format": "array"
         },
@@ -349,13 +391,27 @@
             "endpoint": 0
         },
         {
+            "key": "field_okko_home_home_show_complex",
+            "label": "Show Complex Repairs",
+            "name": "home_show_complex",
+            "type": "true_false",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "default_value": 1,
+            "ui": 1,
+            "ui_on_text": "Shown",
+            "ui_off_text": "Hidden"
+        },
+        {
             "key": "field_okko_home_complex_desktop_image",
             "label": "Desktop Image",
             "name": "complex_desktop_image",
             "type": "image",
             "instructions": "",
             "required": 0,
-            "conditional_logic": 0,
+            "conditional_logic": [[{ "field": "field_okko_home_home_show_complex", "operator": "==", "value": "1" }]],
             "wrapper": { "width": "50", "class": "", "id": "" },
             "return_format": "array",
             "preview_size": "medium",
@@ -368,7 +424,7 @@
             "type": "image",
             "instructions": "",
             "required": 0,
-            "conditional_logic": 0,
+            "conditional_logic": [[{ "field": "field_okko_home_home_show_complex", "operator": "==", "value": "1" }]],
             "wrapper": { "width": "50", "class": "", "id": "" },
             "return_format": "array",
             "preview_size": "medium",
@@ -381,7 +437,7 @@
             "type": "text",
             "instructions": "",
             "required": 0,
-            "conditional_logic": 0,
+            "conditional_logic": [[{ "field": "field_okko_home_home_show_complex", "operator": "==", "value": "1" }]],
             "wrapper": { "width": "50", "class": "", "id": "" }
         },
         {
@@ -391,7 +447,7 @@
             "type": "text",
             "instructions": "",
             "required": 0,
-            "conditional_logic": 0,
+            "conditional_logic": [[{ "field": "field_okko_home_home_show_complex", "operator": "==", "value": "1" }]],
             "wrapper": { "width": "50", "class": "", "id": "" }
         },
         {
@@ -401,7 +457,7 @@
             "type": "textarea",
             "instructions": "",
             "required": 0,
-            "conditional_logic": 0,
+            "conditional_logic": [[{ "field": "field_okko_home_home_show_complex", "operator": "==", "value": "1" }]],
             "wrapper": { "width": "", "class": "", "id": "" },
             "new_lines": "br"
         },
@@ -412,7 +468,7 @@
             "type": "repeater",
             "instructions": "",
             "required": 0,
-            "conditional_logic": 0,
+            "conditional_logic": [[{ "field": "field_okko_home_home_show_complex", "operator": "==", "value": "1" }]],
             "wrapper": { "width": "", "class": "", "id": "" },
             "layout": "block",
             "button_label": "Add Feature",
@@ -463,7 +519,7 @@
             "type": "link",
             "instructions": "",
             "required": 0,
-            "conditional_logic": 0,
+            "conditional_logic": [[{ "field": "field_okko_home_home_show_complex", "operator": "==", "value": "1" }]],
             "wrapper": { "width": "50", "class": "", "id": "" },
             "return_format": "array"
         },
@@ -474,7 +530,7 @@
             "type": "link",
             "instructions": "",
             "required": 0,
-            "conditional_logic": 0,
+            "conditional_logic": [[{ "field": "field_okko_home_home_show_complex", "operator": "==", "value": "1" }]],
             "wrapper": { "width": "50", "class": "", "id": "" },
             "return_format": "array"
         },
@@ -487,13 +543,27 @@
             "endpoint": 0
         },
         {
+            "key": "field_okko_home_home_show_stats",
+            "label": "Show Statistics",
+            "name": "home_show_stats",
+            "type": "true_false",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "default_value": 1,
+            "ui": 1,
+            "ui_on_text": "Shown",
+            "ui_off_text": "Hidden"
+        },
+        {
             "key": "field_okko_home_stats_items",
             "label": "Statistics",
             "name": "stats_items",
             "type": "repeater",
             "instructions": "",
             "required": 0,
-            "conditional_logic": 0,
+            "conditional_logic": [[{ "field": "field_okko_home_home_show_stats", "operator": "==", "value": "1" }]],
             "wrapper": { "width": "", "class": "", "id": "" },
             "layout": "block",
             "button_label": "Add Statistic",
@@ -552,14 +622,42 @@
             "endpoint": 0
         },
         {
+            "key": "field_okko_home_home_show_brands",
+            "label": "Show Brands",
+            "name": "home_show_brands",
+            "type": "true_false",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "default_value": 1,
+            "ui": 1,
+            "ui_on_text": "Shown",
+            "ui_off_text": "Hidden"
+        },
+        {
             "key": "field_okko_home_brands_title",
             "label": "Brands Heading",
             "name": "brands_title",
             "type": "text",
             "instructions": "",
             "required": 0,
-            "conditional_logic": 0,
+            "conditional_logic": [[{ "field": "field_okko_home_home_show_brands", "operator": "==", "value": "1" }]],
             "wrapper": { "width": "", "class": "", "id": "" }
+        },
+        {
+            "key": "field_okko_home_home_show_amenities",
+            "label": "Show Amenities",
+            "name": "home_show_amenities",
+            "type": "true_false",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "default_value": 1,
+            "ui": 1,
+            "ui_on_text": "Shown",
+            "ui_off_text": "Hidden"
         },
         {
             "key": "field_okko_home_amenities_title",
@@ -568,7 +666,7 @@
             "type": "text",
             "instructions": "",
             "required": 0,
-            "conditional_logic": 0,
+            "conditional_logic": [[{ "field": "field_okko_home_home_show_amenities", "operator": "==", "value": "1" }]],
             "wrapper": { "width": "", "class": "", "id": "" }
         },
         {
@@ -578,7 +676,7 @@
             "type": "text",
             "instructions": "",
             "required": 0,
-            "conditional_logic": 0,
+            "conditional_logic": [[{ "field": "field_okko_home_home_show_amenities", "operator": "==", "value": "1" }]],
             "wrapper": { "width": "", "class": "", "id": "" }
         },
         {
@@ -588,7 +686,7 @@
             "type": "textarea",
             "instructions": "",
             "required": 0,
-            "conditional_logic": 0,
+            "conditional_logic": [[{ "field": "field_okko_home_home_show_amenities", "operator": "==", "value": "1" }]],
             "wrapper": { "width": "", "class": "", "id": "" },
             "new_lines": "br"
         },
@@ -599,7 +697,7 @@
             "type": "repeater",
             "instructions": "",
             "required": 0,
-            "conditional_logic": 0,
+            "conditional_logic": [[{ "field": "field_okko_home_home_show_amenities", "operator": "==", "value": "1" }]],
             "wrapper": { "width": "", "class": "", "id": "" },
             "layout": "block",
             "button_label": "Add Amenity",
@@ -671,7 +769,7 @@
             "type": "link",
             "instructions": "",
             "required": 0,
-            "conditional_logic": 0,
+            "conditional_logic": [[{ "field": "field_okko_home_home_show_amenities", "operator": "==", "value": "1" }]],
             "wrapper": { "width": "", "class": "", "id": "" },
             "return_format": "array"
         },
@@ -684,13 +782,27 @@
             "endpoint": 0
         },
         {
+            "key": "field_okko_home_home_show_reviews",
+            "label": "Show Reviews",
+            "name": "home_show_reviews",
+            "type": "true_false",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "default_value": 1,
+            "ui": 1,
+            "ui_on_text": "Shown",
+            "ui_off_text": "Hidden"
+        },
+        {
             "key": "field_okko_home_reviews_title",
             "label": "Title",
             "name": "reviews_title",
             "type": "text",
             "instructions": "",
             "required": 0,
-            "conditional_logic": 0,
+            "conditional_logic": [[{ "field": "field_okko_home_home_show_reviews", "operator": "==", "value": "1" }]],
             "wrapper": { "width": "", "class": "", "id": "" }
         },
         {
@@ -700,7 +812,7 @@
             "type": "text",
             "instructions": "",
             "required": 0,
-            "conditional_logic": 0,
+            "conditional_logic": [[{ "field": "field_okko_home_home_show_reviews", "operator": "==", "value": "1" }]],
             "wrapper": { "width": "", "class": "", "id": "" }
         },
         {
@@ -710,7 +822,7 @@
             "type": "textarea",
             "instructions": "",
             "required": 0,
-            "conditional_logic": 0,
+            "conditional_logic": [[{ "field": "field_okko_home_home_show_reviews", "operator": "==", "value": "1" }]],
             "wrapper": { "width": "", "class": "", "id": "" },
             "new_lines": "br"
         },
@@ -721,7 +833,7 @@
             "type": "repeater",
             "instructions": "",
             "required": 0,
-            "conditional_logic": 0,
+            "conditional_logic": [[{ "field": "field_okko_home_home_show_reviews", "operator": "==", "value": "1" }]],
             "wrapper": { "width": "", "class": "", "id": "" },
             "layout": "block",
             "button_label": "Add Review",
@@ -788,13 +900,27 @@
             "endpoint": 0
         },
         {
+            "key": "field_okko_home_home_show_request",
+            "label": "Show Request Form",
+            "name": "home_show_request",
+            "type": "true_false",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": { "width": "", "class": "", "id": "" },
+            "default_value": 1,
+            "ui": 1,
+            "ui_on_text": "Shown",
+            "ui_off_text": "Hidden"
+        },
+        {
             "key": "field_okko_home_request_label",
             "label": "Section Label",
             "name": "request_label",
             "type": "text",
             "instructions": "",
             "required": 0,
-            "conditional_logic": 0,
+            "conditional_logic": [[{ "field": "field_okko_home_home_show_request", "operator": "==", "value": "1" }]],
             "wrapper": { "width": "50", "class": "", "id": "" }
         },
         {
@@ -804,7 +930,7 @@
             "type": "text",
             "instructions": "",
             "required": 0,
-            "conditional_logic": 0,
+            "conditional_logic": [[{ "field": "field_okko_home_home_show_request", "operator": "==", "value": "1" }]],
             "wrapper": { "width": "50", "class": "", "id": "" }
         }
     ],
@@ -818,5 +944,5 @@
     "active": true,
     "description": "",
     "show_in_rest": 0,
-    "modified": 1795517187
+    "modified": 1797965400
 }

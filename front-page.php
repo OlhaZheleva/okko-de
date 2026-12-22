@@ -143,6 +143,7 @@
                 </div>
             </div>
         </section>
+        <?php if ( okko_show( 'home_show_breakdown' ) ) : ?>
         <section data-att-breakdown="" class="breakdown">
             <div class="breakdown__container">
                 <div data-att-watcher="" data-att-watcher-once="" data-att-watcher-threshold="0.1"
@@ -229,6 +230,8 @@
                 </div>
             </div>
         </section>
+        <?php endif; ?>
+        <?php if ( okko_show( 'home_show_advantages' ) ) : ?>
         <section data-att-advantages="" class="advantages">
             <div class="advantages__container">
                 <h2 data-att-watcher="" data-att-watcher-once="" data-att-watcher-threshold="0.1"
@@ -297,6 +300,8 @@
                 </ul>
             </div>
         </section>
+        <?php endif; ?>
+        <?php if ( okko_show( 'home_show_services' ) ) : ?>
         <section data-att-vehicles="" class="vehicles">
             <div class="vehicles__container">
                 <div data-att-watcher="" data-att-watcher-once="" data-att-watcher-threshold="0.1"
@@ -448,6 +453,8 @@
                 </ul>
             </div>
         </section>
+        <?php endif; ?>
+        <?php if ( okko_show( 'home_show_complex' ) ) : ?>
         <section data-att-complex="" class="complex">
             <?php
             $complex_desktop_image = okko_img( 'complex_desktop_image', get_template_directory_uri() . '/assets/img/home/complex-repairs.webp', __( 'Mechanic repairing a truck at OKKO-Service', 'okko' ) );
@@ -524,6 +531,8 @@
                 </div>
             </div>
         </section>
+        <?php endif; ?>
+        <?php if ( okko_show( 'home_show_stats' ) ) : ?>
         <div data-att-numbers="" class="numbers">
             <div class="numbers__container">
                 <ul data-att-watcher="" data-att-watcher-once="" data-att-watcher-threshold="0.1"
@@ -581,6 +590,8 @@
                 </ul>
             </div>
         </div>
+        <?php endif; ?>
+        <?php if ( okko_show( 'home_show_brands' ) ) : ?>
         <section data-att-brands="" class="brands">
             <div class="brands__container">
                 <h2 data-att-watcher="" data-att-watcher-once="" data-att-watcher-threshold="0.1"
@@ -654,6 +665,8 @@
                 </ul>
             </div>
         </section>
+        <?php endif; ?>
+        <?php if ( okko_show( 'home_show_amenities' ) ) : ?>
         <section data-att-amenities="" class="amenities">
             <div class="amenities__container">
                 <div data-att-watcher="" data-att-watcher-once="" data-att-watcher-threshold="0.1"
@@ -798,6 +811,8 @@
                 </a>
             </div>
         </section>
+        <?php endif; ?>
+        <?php if ( okko_show( 'home_show_reviews' ) ) : ?>
         <section data-att-reviews="" class="reviews">
             <div class="reviews__container">
                 <div data-att-watcher="" data-att-watcher-once="" data-att-watcher-threshold="0.1"
@@ -1017,6 +1032,8 @@
                 </div>
             </div>
         </section>
+        <?php endif; ?>
+        <?php if ( okko_show( 'home_show_request' ) ) : ?>
         <section data-att-request="" class="request request--wide">
             <div class="request__container">
                 <div data-att-watcher="" data-att-watcher-once="" data-att-watcher-threshold="0.1"
@@ -1034,6 +1051,7 @@
                 <?php get_template_part( 'template-parts/request-card' ); ?>
             </div>
         </section>
+        <?php endif; ?>
     </div>
 </main>
 <?php get_footer(); ?>
