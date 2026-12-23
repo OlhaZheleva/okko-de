@@ -851,7 +851,7 @@
                                     $review_comment = get_sub_field( 'comment' ) ?: ( $review_fallbacks[ $review_index ] ?? $review_fallbacks[0] );
                                     $review_avatar = get_sub_field( 'avatar' );
                                     $review_avatar_url = is_array( $review_avatar ) && ! empty( $review_avatar['url'] ) ? $review_avatar['url'] : get_template_directory_uri() . '/assets/img/home/review-avatar.webp';
-                                    $review_avatar_alt = is_array( $review_avatar ) && ! empty( $review_avatar['alt'] ) ? $review_avatar['alt'] : 'Natalia K.';
+                                    $review_avatar_alt = $review_author;
                                     ?>
                                     <li class="reviews__slide swiper-slide">
                                         <figure class="reviews__card card card--flat">
